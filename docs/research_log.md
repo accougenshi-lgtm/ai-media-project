@@ -124,3 +124,8 @@ Takeaways for us: (1) build a series identity (e.g. "things moving that you neve
 - Caution on health claims: JPL said on 2026-10-29 that Voyager 1 had a communications pause (silent ~Oct 19–20, a thruster group went offline and backups took over, fault protection). A UNN (Ukraine) report says the probe has stopped sending science data; I found no NASA confirmation. CNN says 2 of 10 instruments still run. **Do not state current instrument/science status in the Short** unless a JPL page dated after 11-14 is verified. https://science.nasa.gov/blogs/voyager/2026/10/29/nasas-voyager-1-conserves-power-resolves-brief-communications-pause/
 - Voyager 2 is not expected to reach a light-day until ~2035 (Space.com via search, unverified).
 - No new ideas added: this was search snippets only, with no outlier view counts.
+
+## 2026-11-28 10 AM research
+- yt-dlp/YouTube is still blocked from the server; no new view counts, so no new ideas were added.
+- K2-18b status checked for the EP009 sleep video ch 10: the April 2025 DMS/DMDS hint (3σ) faced swift pushback (Science; arXiv:2501.18477, 2505.10539). A 2026 preprint (arXiv:2605.17803) still defends the ocean idea. Present it as unresolved. Details are in docs/factcheck_ep009.md.
+- Publishing blocker: the EP010 vidIQ publish stalled on an approval prompt 3 times (no reply). Owner action needed.
