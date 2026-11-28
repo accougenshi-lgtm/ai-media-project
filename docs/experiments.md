@@ -92,3 +92,10 @@ Format per day: date · what changed · numbers (48h / 7d) · lesson · next cha
   - Overlap risk: clip Short ehqacZVfdMQ "Voyager 1 Is 24 Billion km Away and Still Listening" went out 11-24 15:30. EP010 uses a different angle (the light-day milestone, the 2-day reply time, 18,000 days, Pale Blue Dot) and different visuals. It must not reuse EP003 fact 35 wording.
   - The old "Still Listening" title may now be shaky because of the Oct comms pause. Leave it; don't repeat that claim.
   - Variable under test: statement title (same arm as EP007 and EP008). No other change to the format.
+
+## 2026-11-28 11 AM strategy
+- Data (vidiq_user_channels, free, 2026-11-28 16:53 UTC): **12 subs, 9,375 views, 14 videos**. vs 11-27 16:53: +2 subs, **+2,864 views/24 h** (prev day +847, so about 3.4× faster), +2 videos (EP007 Fri 15:30, EP008 Sat 09:30).
+- Traction: views are clearly speeding up. EP006, EP007 and EP008 went live during this window, but there is no per-video split, so I can't credit any single video, and the title test (question EP006 vs statement EP007/EP008) still can't be scored. No checkpoints recorded (credits 0 until 12-22; YouTube blocked).
+- Underperforming / weakness: **publishing is stalled.** The EP010 vidIQ publish waited on an approval prompt 3× with no answer, so the Sat 15:30 slot is likely missed and no Sunday Shorts are queued. The sleep slot has been empty for 4 days.
+- Fix: the owner should approve or allow `vidiq_social_post_publish` (asked in chat). Backup: Metricool createScheduledPost (blogId 8280441), which needs the same approval. Meanwhile, keep building EP009 (fact-check is at ch 2–7 + 10).
+- Today's plan: no new render until publishing works, since rendered Shorts would just pile up. Next in rank: #5 "What if all 8 billion people stood in one place?". It stays the statement-title arm unless a question title is chosen to balance the test (EP006 is the only question so far): **next Short uses a question title** to get a second data point.
