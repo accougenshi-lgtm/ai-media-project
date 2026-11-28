@@ -49,3 +49,12 @@ Built in chunks; every fact used in the script must have a row here. Status: cha
 | Several reanalyses found the evidence insufficient: Welbanks et al.; a NIRISS+NIRSpec+MIRI joint analysis; Taylor (Oxford) found no clear features | Science https://www.science.org/content/article/claim-alien-life-distant-world-meets-swift-scientific-pushback ; arXiv:2501.18477 ; arXiv:2505.10539 ; Universe Today https://www.universetoday.com/articles/how-the-evidence-for-alien-life-on-k2-18-b-evaporated ; Astronomy https://www.astronomy.com/science/new-study-revisits-signs-of-life-on-k2-18-b/ | |
 | NASA: confirming a biosignature needs follow-up and multiple lines of evidence | NASA statement 18 Apr 2025 (via search) | |
 | The debate is still open: a 2026 preprint (arXiv:2605.17803) argues photochemistry supports the ocean ("hycean") idea | arXiv:2605.17803 | Script: "unresolved; most astronomers are not convinced yet" |
+
+## Ch 7 — The TRAPPIST-1 family
+| Claim | Source | Note |
+|---|---|---|
+| Seven Earth-sized planets around TRAPPIST-1, a small cool star about 8% of the Sun's mass, ~40 light-years away (12 pc ≈ 39 ly); announced 2017 | Gillon et al., Nature 2017, arXiv:1703.01424 | |
+| Their years run from 1.5 to about 19 days (1.51 … 12.35 days; h = 18.77 d) | Gillon 2017; Luger et al., Nature Astronomy 2017, arXiv:1703.04166 | |
+| All seven are linked in a resonant chain (each set of three neighbours has a simple rhythm); possibly the longest known | Luger 2017 https://ui.adsabs.harvard.edu/abs/2017NatAs...1E.129L/abstract ; arXiv:2110.03340 | Gentle image: "like dancers keeping time" (metaphor, flagged as such) |
+| JWST: TRAPPIST-1 b is most likely bare rock with no thick atmosphere | NASA Webb TRAPPIST-1 e page https://science.nasa.gov/missions/webb/nasa-webb-looks-at-earth-sized-habitable-zone-exoplanet-trappist-1-e | TRAPPIST-1 c is not sourced here yet: TODO |
+| TRAPPIST-1 e (habitable zone), 2025: four JWST transits suggest it has lost its original atmosphere; a nitrogen-rich secondary atmosphere is possible but unconfirmed; stellar flares muddy the data; ~20 transits planned | NASA (same); EarthSky https://earthsky.org/space/exoplanet-trappist-1e-exoplanets-james-webb-space-telescope-astrobiology/ ; Universe Today; ApJL Sep–Nov 2025 (3 papers) | Script: "still a mystery; more looks are coming" |
