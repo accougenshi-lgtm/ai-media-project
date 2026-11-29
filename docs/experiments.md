@@ -99,3 +99,8 @@ Format per day: date · what changed · numbers (48h / 7d) · lesson · next cha
 - Underperforming / weakness: **publishing is stalled.** The EP010 vidIQ publish waited on an approval prompt 3× with no answer, so the Sat 15:30 slot is likely missed and no Sunday Shorts are queued. The sleep slot has been empty for 4 days.
 - Fix: the owner should approve or allow `vidiq_social_post_publish` (asked in chat). Backup: Metricool createScheduledPost (blogId 8280441), which needs the same approval. Meanwhile, keep building EP009 (fact-check is at ch 2–7 + 10).
 - Today's plan: no new render until publishing works, since rendered Shorts would just pile up. Next in rank: #5 "What if all 8 billion people stood in one place?". It stays the statement-title arm unless a question title is chosen to balance the test (EP006 is the only question so far): **next Short uses a question title** to get a second data point.
+
+## 2026-11-29 (blocks 11-28 22:23 → 11-29 22:23 UTC arrived together after repeated worker restarts; handled as one)
+- vidiq_user_channels 2026-11-29 22:23 UTC: **12 subs, 10,540 views, 15 videos**. Change vs 11-28 16:53 (~29.5 h): +0 subs, +1,165 views (slower than the previous +2,864/24 h), +1 video.
+- The +1 video is NOT EP010: its vidIQ post 4c08f37f is still `draft` (0 attempts). I can't identify the 15th video from here (YouTube blocked, no credits); possibly an owner upload. Not guessed.
+- EP010's Sat 11-28 15:30 slot was missed. Sun 11-29 Shorts and the sleep slots are also empty. Blocker unchanged: the publish approval prompt goes unanswered, and the session restarts while it is pending.
