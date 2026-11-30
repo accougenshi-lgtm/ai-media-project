@@ -101,3 +101,13 @@ Built in chunks; every fact used in the script must have a row here. Status: cha
   - Fact 45 flare comparison: "far stronger, for a star their size" is a hedged, qualitative claim. TODO: source it (e.g. NASA "red dwarf flares").
   - Fact 46: "a wobble of a few tens of cm/s" (Faria et al. 2022: K ≈ 39 cm/s). TODO: verify before render, or cut the sentence.
   - Tau Ceti and Epsilon Eridani dropped.
+
+## Ch 9: Rogue Planets (facts 49–55, written 2026-11-30)
+| Claim | Source | Note |
+|---|---|---|
+| Rogue planets can be ejected by close encounters | Standard picture; ejection simulations (Space.com JuMBOs article https://www.space.com/jumbos-rogue-orion-nebula-star-systems) | "may have" |
+| Found by microlensing; brightening lasts hours to a day | NASA Roman rogue planets page https://science.nasa.gov/mission/roman-space-telescope/rogue-planets/ | Verify the duration wording on that page before render |
+| 2023 study: ~20× more rogue planets than stars; trillions | NASA release "New Study Reveals NASA's Roman Could Find 400 Earth-Mass Rogue Planets" https://www.nasa.gov/missions/roman-space-telescope/new-study-reveals-nasas-roman-could-find-400-earth-mass-rogue-planets (Sumi et al. 2023 / Koshimoto, arXiv:2303.08280; Bennett quote) | |
+| 2023 JWST Orion "JuMBOs", ~40 pairs of Jupiter-mass objects | Live Science; Physics World https://physicsworld.com/a/pairs-of-rogue-planets-found-wandering-in-the-orion-nebula/ | "dozens" |
+| Doubts: Luhman 2024, background objects; simulations; nature still debated | Live Science https://www.livescience.com/space/astronomy/mysterious-rogue-objects-discovered-by-james-webb-telescope-may-not-actually-exist-new-simulations-hint ; arXiv:2504.15519 | |
+| Roman launch by May 2027; hundreds of rogues, ~400 Earth-mass | NASA (same); Johnson et al. 2020 (OSU https://news.osu.edu/rogue-planets-could-outnumber-the-stars) | |

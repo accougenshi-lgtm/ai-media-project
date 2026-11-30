@@ -117,3 +117,19 @@ Fact forty six: Proxima has a second, smaller planet too, called Proxima d, anno
 Fact forty seven: A little farther away, about six light years from us, is Barnard's Star. It is the closest single star to the Sun, one without any stellar companion. For a long time, astronomers wondered whether it had planets, and searched it again and again. In two thousand and twenty four, they confirmed one. And in two thousand and twenty five, they confirmed three more.
 
 Fact forty eight: All four of Barnard's Star's planets are small and rocky, each with less than about a third of the mass of Earth. They circle very close to their dim star, too close to be in its warm zone. They are probably hot, bare little worlds. But they are our neighbours, and it is lovely to know they are there, keeping their quiet orbits, just next door.
+
+## Rogue Planets
+
+Fact forty nine: Not every planet has a star. Some drift alone through the darkness between the stars, belonging to no sun at all. Astronomers call them rogue planets, or free floating planets. Without a star nearby, they have no daytime. Just a long, endless night, with the distant stars all around.
+
+Fact fifty: Many rogue planets may have started out like ordinary planets, circling a star. But a close pass by a neighbouring planet, or another star, can fling a world out of its home system altogether. Once it is thrown loose, there is nothing to bring it back. It simply travels on, out into the galaxy, on a journey that may never end.
+
+Fact fifty one: Rogue planets are very hard to find, because they give off almost no light of their own. One of the best ways to spot them is microlensing. When a rogue planet drifts in front of a distant star, its gravity briefly bends and brightens that star's light, for just a few hours, or a day. A tiny flicker from a world we cannot otherwise see.
+
+Fact fifty two: A study published in two thousand and twenty three suggests rogue planets may be astonishingly common. Its authors estimate that our galaxy may hold around twenty times more rogue planets than stars. If that is right, there could be trillions of these lonely worlds, wandering quietly through the Milky Way.
+
+Fact fifty three: In two thousand and twenty three, the James Webb Space Telescope looked deep into the Orion Nebula and spotted something strange. Dozens of pairs of objects, each about the mass of Jupiter, floating freely, apparently in twos, with no star to circle. They were nicknamed JuMBOs, for Jupiter mass binary objects, and nobody knew how such pairs could form.
+
+Fact fifty four: Since then, other astronomers have taken a careful second look. Some argue that many of the JuMBOs may not be planet pairs at all, but faint, distant background objects that just happened to line up in the picture. The question is still being argued, kindly, back and forth. It is a good reminder that the most exciting discoveries are often the ones that need checking most.
+
+Fact fifty five: NASA's Nancy Grace Roman Space Telescope, due to launch by May two thousand and twenty seven, is expected to search for rogue planets using microlensing. One study estimates it could find hundreds of them, including around four hundred worlds about the mass of Earth. A whole hidden population, waiting to flicker briefly into view.
