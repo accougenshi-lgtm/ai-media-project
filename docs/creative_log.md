@@ -18,3 +18,6 @@
 | 2026-11-26 | EP007 original: You're Moving 1.3 Million km/h Right Now 🌍 (k4kiK-XLHQA, sched 11-27 15:30) | short_v2, motion theme (cosmoinmotion study), statement title; spin/orbit/galaxy/CMB + why you can't feel it (0.06% g) | Dropped "2 million" (Local Group, not you); beat drift fixed via difflib alignment |
 | 2026-11-26 | EP008 original: A Nearby Star Is Orbiting the Galaxy Backwards ⭐ (BPbXi4GOKks, sched 11-28 09:30) | short_v2, motion theme #2 (statement title), Kapteyn's Star 293 km/s, Moon-width in 215 yr, ω Cen theory flagged as debated | Counter missed its word when STT wrote "290" → counter matches digits too |
 | 2026-11-30 | EP010 Voyager 1 one light-day (aPMhh24Ysnw, sched 11-30 09:30; moved from missed 11-28 15:30) | original Short, statement title; NASA PD images + deepfield painting | publish stalled 3× on approval, owner unblocked 11-30 |
+| 2026-11-30 | EP011 They Blamed the Pigeons (p5Gk3YuB9vk, sched 11-30 15:30) | story-hook test #1; self-made CMB illustration | owner approved publish 11-30 |
+| 2026-11-30 | EP012 Little Green Men (05BUmPXWf0A, sched 12-01 09:30) | story-hook test #2 | owner approved publish 11-30 |
+| 2026-11-30 | EP013 Turn Voyager Around (HgB9plv1z8s, sched 12-01 15:30) | story-hook test #3 | owner approved publish 11-30 |
