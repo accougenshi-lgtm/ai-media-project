@@ -110,3 +110,10 @@ Format per day: date · what changed · numbers (48h / 7d) · lesson · next cha
 - Change: hook style only. Titles stay statement-style; same length (~30 s), voice, mix and visual style. Runs for 2 days (Mon 11-30 15:30 to Tue 12-01). Comparison: the fact-first Shorts EP007, EP008, EP010.
 - Videos: EP011 Penzias & Wilson (pigeons → CMB). Next: Jocelyn Bell Burnell "LGM-1" → pulsar; Sagan turns Voyager's camera → Pale Blue Dot.
 - Result: pending. Per-video numbers are needed (credits 0 until 12-22), so ask the owner for a Studio screenshot or use Metricool.
+
+## 2026-11-30 11 AM strategy
+- vidiq_user_channels at 16:53 UTC: **13 subs, 10,815 views, 16 videos**. vs 11-29 22:23 (18.5 h): +1 sub, +275 views (~360/day, slowest yet), +1 video (EP010 Voyager went public at 09:30 CT).
+- Underperforming: the view rate fell from ~2,900/day (11-27→28, 3 Shorts in ~24 h) to ~360/day after 2 days with no new uploads (11-28 PM → 11-30 AM). Consistent with "the Shorts feed rewards frequent fresh uploads", but N=3 days and channel-level only, so not proven.
+- Weakness: publishing depends on someone answering an approval prompt, so slots go empty. **Fix:** the owner approves "publish EP011–EP013" (drafts ready), or allows vidiq_social_post_publish in permissions. No new Shorts get rendered until the 3 queued ones are out.
+- Today's work: EP009 sleep script (now ~3,100 words, ch 1–7; target ~13K). Next: ch 8 Neighbours, ch 9 Rogue planets (needs sourcing), ch 10 Water worlds.
+- Test running: story hook (EP011–013) vs fact-first (EP007/008/010). Score at 72 h with a Studio screenshot.
