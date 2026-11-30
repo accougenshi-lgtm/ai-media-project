@@ -129,3 +129,8 @@ Takeaways for us: (1) build a series identity (e.g. "things moving that you neve
 - yt-dlp/YouTube is still blocked from the server; no new view counts, so no new ideas were added.
 - K2-18b status checked for the EP009 sleep video ch 10: the April 2025 DMS/DMDS hint (3σ) faced swift pushback (Science; arXiv:2501.18477, 2505.10539). A 2026 preprint (arXiv:2605.17803) still defends the ocean idea. Present it as unresolved. Details are in docs/factcheck_ep009.md.
 - Publishing blocker: the EP010 vidIQ publish stalled on an approval prompt 3 times (no reply). Owner action needed.
+
+## 2026-11-30 10 AM research
+- The YouTube/yt-dlp block persists, so no outlier data and no new ideas this session.
+- Used the time to close fact-check TODOs for the EP009 sleep script (details in docs/factcheck_ep009.md): 51 Peg b, hot-Jupiter rate ~1%, ~half of Sun-like stars in multiples, 55 Cnc e period 18 h.
+- Note for strategy: the story-hook test (EP011–EP013) needs per-video data. It can only be scored with a Studio screenshot from the owner or after vidIQ credits return on 12-22.

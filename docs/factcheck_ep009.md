@@ -89,3 +89,8 @@ Built in chunks; every fact used in the script must have a row here. Status: cha
   - Kepler-16b: "a little smaller than Saturn" (~0.75 R_J ≈ Saturn's 0.84 R_J ✓). The Tatooine/Star Wars name is avoided.
   - "Many stars live in pairs" is the standard multiplicity finding (≈ half of Sun-like stars). Verify a NASA source before render.
   - The triple-star item is dropped.
+- 2026-11-30 research: closed TODOs
+  - Fact 11, 51 Peg b: ~0.44–0.47 M_J ("about half"), period 4.23 d ✓. Sources: INAF top-20 catalogue https://edu.inaf.it/wp-content/uploads/2015/05/top20.pdf ; Princeton data page.
+  - Fact 18, hot Jupiters "a small fraction": Doppler surveys give 1.2% ± 0.38% of Sun-like stars (Wright et al. 2012, via arXiv:1205.2273 context; arXiv:1912.01699). Kepler gives 2–3× lower (Moe & Kratter 2019) ✓.
+  - Fact 31, "many stars in pairs": almost half of Sun-like stars are in multiple systems (Raghavan et al. 2010, cited in arXiv:1606.07102 and arXiv:1912.01699) ✓.
+  - Fact 20, 55 Cnc e: period 0.7365 d ≈ 18 h ("less than a day") ✓ (Dawson & Fabrycky 2010; arXiv:1807.11925).
