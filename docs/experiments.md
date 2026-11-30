@@ -104,3 +104,9 @@ Format per day: date · what changed · numbers (48h / 7d) · lesson · next cha
 - vidiq_user_channels 2026-11-29 22:23 UTC: **12 subs, 10,540 views, 15 videos**. Change vs 11-28 16:53 (~29.5 h): +0 subs, +1,165 views (slower than the previous +2,864/24 h), +1 video.
 - The +1 video is NOT EP010: its vidIQ post 4c08f37f is still `draft` (0 attempts). I can't identify the 15th video from here (YouTube blocked, no credits); possibly an owner upload. Not guessed.
 - EP010's Sat 11-28 15:30 slot was missed. Sun 11-29 Shorts and the sleep slots are also empty. Blocker unchanged: the publish approval prompt goes unanswered, and the session restarts while it is pending.
+
+## 2026-11-30 Test: person-first story hook (owner request)
+- Hypothesis: opening on a person's problem and holding back the reveal ("two scientists couldn't stop a hiss" → it's the Big Bang) beats our fact-first hook on swipe-away and APV.
+- Change: hook style only. Titles stay statement-style; same length (~30 s), voice, mix and visual style. Runs for 2 days (Mon 11-30 15:30 to Tue 12-01). Comparison: the fact-first Shorts EP007, EP008, EP010.
+- Videos: EP011 Penzias & Wilson (pigeons → CMB). Next: Jocelyn Bell Burnell "LGM-1" → pulsar; Sagan turns Voyager's camera → Pale Blue Dot.
+- Result: pending. Per-video numbers are needed (credits 0 until 12-22), so ask the owner for a Studio screenshot or use Metricool.

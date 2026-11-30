@@ -2,7 +2,7 @@
 word-level alignment (single source of truth) → shots ≤2.4 s with continuous motion, vignette, grain, real NASA media →
 token-bound captions/headers/counters (ASS) → 5-stem mix (VO, bed, sensory cue, hard SFX, micro SFX) → −14 LUFS / −1 dBTP → checks.
   python pipeline/short_v2.py <storyboard.json> <out.mp4>
-Storyboard: {"key":"Bb","loop":true,"beats":[{"text","header","bg":{"nasa":id}|{"paint":kind},"anchor"?,"counter"?:{"to":57,"word":"seven"},
+Storyboard: {"key":"Bb","loop":true,"beats":[{"text","header","bg":{"nasa":id}|{"paint":kind}|{"file":path},"anchor"?,"counter"?:{"to":57,"word":"seven"},
              "sfx"?:"impact"|"whoosh","cue"?:{"tone_hz":466.16,"ms":2500,"label":"..."}}]}"""
 import os, sys, json, re, pathlib, subprocess, random, numpy as np, soundfile as sf
 os.environ.setdefault("HF_HUB_DISABLE_XET", "1")   # xet CAS downloads fail behind the proxy (2026-11-26)
@@ -109,6 +109,7 @@ def shots(beats, al, dur, work):
     for i, (b, a) in enumerate(zip(beats, al)):
         t0 = 0 if i == 0 else a["start"]; t1 = al[i + 1]["start"] if i + 1 < len(al) else dur
         if "nasa" in b["bg"]: src = nasa(b["bg"]["nasa"])
+        elif "file" in b["bg"]: src = ROOT / b["bg"]["file"]   # self-made image (log it in assets/pd/credits.json)
         else:
             src = work / f"p{i}.png"; se.OW, se.OH = 1188, 2112; se.paint(b["bg"]["paint"], seed=40 + i).save(src)
         n = max(1, int(np.ceil((t1 - t0) / 2.4)))  # ≤2.4 s per visual state

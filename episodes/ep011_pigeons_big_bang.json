@@ -1,0 +1,58 @@
+{
+ "key": "D",
+ "loop": true,
+ "beats": [
+  {
+   "text": "In 1964, two radio scientists in New Jersey had a problem: their giant antenna would not stop hissing.",
+   "header": "1964 · New Jersey (pictured: a NASA dish)",
+   "bg": {
+    "nasa": "PIA23682"
+   },
+   "anchor": "62 years ago",
+   "sfx": "impact"
+  },
+  {
+   "text": "They pointed it at New York City. Still the hiss. They pointed it at empty sky. Still the hiss.",
+   "header": "Pointed at the city · pointed at the sky",
+   "bg": {
+    "nasa": "PIA23682"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "So they blamed the pigeons nesting inside it, scrubbed out the mess, and sent the birds away.",
+   "header": "Suspect number one: pigeons",
+   "bg": {
+    "paint": "horizon"
+   }
+  },
+  {
+   "text": "The hiss stayed, the same from every direction, day and night.",
+   "header": "Not the city. Not the galaxy. Not the birds.",
+   "bg": {
+    "paint": "deepfield"
+   }
+  },
+  {
+   "text": "It was the leftover glow of the Big Bang, light that has been travelling for almost fourteen billion years.",
+   "header": "Cosmic microwave background (illustration)",
+   "bg": {
+    "file": "assets/selfmade/cmb_style_illustration.png"
+   },
+   "anchor": "the oldest light there is",
+   "counter": {
+    "to": 14,
+    "word": "fourteen"
+   },
+   "sfx": "impact"
+  },
+  {
+   "text": "It earned them a Nobel Prize, and it all started with a noise nobody could fix, so",
+   "header": "Penzias & Wilson · Nobel Prize 1978",
+   "bg": {
+    "file": "assets/selfmade/cmb_style_illustration.png"
+   },
+   "anchor": "Nobel Prize in Physics, 1978"
+  }
+ ]
+}

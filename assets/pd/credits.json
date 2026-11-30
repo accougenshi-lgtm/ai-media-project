@@ -118,5 +118,20 @@
   "used_in": "EP010",
   "source": "https://images.nasa.gov/details/PIA00452",
   "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-27"
+ },
+ {
+  "file": "assets/cache/PIA23682.jpg",
+  "nasa_id": "PIA23682",
+  "title": "DSS43 70-m antenna, Canberra (NASA/JPL)",
+  "used_in": "EP011",
+  "source": "https://images.nasa.gov/details/PIA23682",
+  "license": "NASA, public domain; fetched 2026-11-30"
+ },
+ {
+  "file": "assets/selfmade/cmb_style_illustration.png",
+  "title": "CMB-style sky map illustration (procedural, not real data)",
+  "used_in": "EP011",
+  "source": "self-made 2026-11-30 (numpy Gaussian random field, seed 1964)",
+  "license": "self-made"
  }
 ]
