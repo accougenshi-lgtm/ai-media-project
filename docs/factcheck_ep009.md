@@ -76,3 +76,7 @@ Built in chunks; every fact used in the script must have a row here. Status: cha
     - Tidal locking is typical, not proven for every hot Jupiter: the script says "usually".
     - Hot Jupiters are rare, roughly 1% of Sun-like stars (verify, e.g. Wright et al. 2012); the script says "a small fraction".
     - "~1,000 °C" is converted from NASA's "nearly 2,000 °F" (≈1,093 °C) ✓.
+- 2026-11-30: ch 4 "Lava and Diamond Worlds" written (facts 19–24).
+  - 55 Cnc e "less than a day" (period ≈ 0.74 d, standard; confirm on the NASA catalogue).
+  - "Well over 1,000 °C" (consistent with the ~1,500 °C measured).
+  - CoRoT-7b dropped (not sourced).

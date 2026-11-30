@@ -47,3 +47,17 @@ Fact sixteen: That blue does not come from oceans. It comes from a hazy sky full
 Fact seventeen: One hot Jupiter, called WASP twelve b, is slowly falling into its star. Each orbit takes a little less time than the one before. Its year is getting shorter by about twenty nine thousandths of a second, every year. That sounds like nothing, but it adds up. Astronomers estimate it has a few million years left, before it spirals in. Exactly why it is falling so quickly is still a puzzle.
 
 Fact eighteen: Hot Jupiters are rare. They were among the first planets found because they are so easy to notice. A big planet, close to its star, makes a deep shadow and a strong wobble. But only a small fraction of stars seem to have one. They are the loud, bright guests at a party, the first ones you notice, even though most of the room is quieter.
+
+## Lava and Diamond Worlds
+
+Fact nineteen: Some planets are not giants at all, but rocky worlds, a little bigger than Earth, circling so close to their stars that their surfaces are thought to be molten. Oceans of lava, glowing faintly, under a sky that never gets dark. Astronomers call them lava worlds. They are among the hottest rocky places we know of.
+
+Fact twenty: One of the best known is fifty five Cancri e. It goes around its star in less than a day. Its dayside is well over a thousand degrees Celsius. For years, people wondered if it had any air at all, or if its atmosphere had long since been blasted away by its star.
+
+Fact twenty one: In two thousand and twenty four, the James Webb Space Telescope looked at fifty five Cancri e, and found signs that it does have an atmosphere after all. Probably carbon dioxide, or carbon monoxide. The dayside measured about fifteen hundred degrees Celsius, cooler than expected for a bare rock, as if a thick sky were spreading some of the heat around. Some of that air may be breathed out, slowly, by the lava ocean below.
+
+Fact twenty two: You may have heard fifty five Cancri e called the diamond planet. That idea came from a study in two thousand and twelve, which suggested that, if its star were rich in carbon, a large part of the planet might be made of diamond. It is a lovely thought. But later measurements of the star raised doubts, and today it is best thought of as an idea, rather than a finding.
+
+Fact twenty three: On a lava world called K2 one four one b, scientists have imagined a very strange kind of weather. About two thirds of the planet is in permanent daylight. There, the heat may be strong enough to turn rock itself into vapour. Winds faster than five thousand kilometres an hour may carry that rock vapour to the dark side, where it cools, and falls back down, as a kind of rocky rain.
+
+Fact twenty four: On Earth, water goes round and round, from ocean to cloud to rain, and back to the ocean. On K2 one four one b, scientists predict a similar cycle, only with rock. Evaporating on the dayside, raining down on the night side, and flowing back as lava. The same quiet pattern as our own weather, just much, much hotter.
