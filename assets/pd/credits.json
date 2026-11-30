@@ -133,5 +133,13 @@
   "used_in": "EP011",
   "source": "self-made 2026-11-30 (numpy Gaussian random field, seed 1964)",
   "license": "self-made"
+ },
+ {
+  "file": "assets/cache/PIA21085.jpg",
+  "nasa_id": "PIA21085",
+  "title": "Pulsar Artist Concept (NASA/JPL-Caltech)",
+  "used_in": "EP012",
+  "source": "https://images.nasa.gov/details/PIA21085",
+  "license": "NASA, public domain; fetched 2026-11-30"
  }
 ]

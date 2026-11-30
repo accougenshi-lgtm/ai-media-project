@@ -1,0 +1,55 @@
+{
+ "key": "D",
+ "loop": true,
+ "beats": [
+  {
+   "text": "In 1967, a student in Cambridge spotted a tiny smudge on her chart paper. She called it a bit of scruff.",
+   "header": "Cambridge · 1967 · Jocelyn Bell",
+   "bg": {
+    "paint": "deepfield"
+   },
+   "anchor": "59 years ago",
+   "sfx": "impact"
+  },
+  {
+   "text": "It kept coming back from the same patch of sky, ticking once every one and a third seconds.",
+   "header": "1.33 s between pulses",
+   "bg": {
+    "paint": "nebula"
+   },
+   "anchor": "steadier than any clock she owned",
+   "sfx": "whoosh"
+  },
+  {
+   "text": "The team checked their wiring, and half-jokingly named it Little Green Men One.",
+   "header": "Nickname: LGM-1",
+   "bg": {
+    "paint": "galaxy"
+   }
+  },
+  {
+   "text": "Then she found a second one, in a different part of the sky. Two sets of aliens using the same odd signal seemed very unlikely.",
+   "header": "Signal #2 · another part of the sky",
+   "bg": {
+    "paint": "deepfield"
+   }
+  },
+  {
+   "text": "It was a pulsar: a dead star about the size of a city, spinning and sweeping a radio beam past Earth like a lighthouse.",
+   "header": "Pulsar · spinning neutron star (illustration)",
+   "bg": {
+    "nasa": "PIA21085"
+   },
+   "anchor": "a star squeezed to about 20 km across",
+   "sfx": "impact"
+  },
+  {
+   "text": "Her supervisor shared a Nobel Prize for it. She wasn't included, but decades later she won one of science's biggest prizes and gave all the money away, and it all began",
+   "header": "Nobel 1974 · Breakthrough Prize 2018",
+   "bg": {
+    "paint": "nebula"
+   },
+   "anchor": "$3 million, donated to student scholarships"
+  }
+ ]
+}
