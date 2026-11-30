@@ -89,3 +89,19 @@ Fact thirty four: One of the strangest planets of all circles two dead stars. It
 Fact thirty five: The Hubble Space Telescope helped confirm that planet in two thousand and three, and its age is astonishing. It is thought to be about twelve point seven billion years old. That is almost three times the age of the Earth, and not so very much younger than the universe itself. It formed when the galaxy was young, and it has been circling quietly ever since.
 
 Fact thirty six: So when you picture another world, you need not picture a single sun overhead. There may be skies with two suns, or with a dim, dead star and a faint white ember. The galaxy is old, and very large, and it seems to have tried almost every arrangement it could think of.
+
+## The TRAPPIST One Family
+
+Fact thirty seven: About forty light years away is a small, cool, reddish star called TRAPPIST one. It is only about eight percent of the mass of our Sun, barely large enough to be a star at all. And in two thousand and seventeen, astronomers announced that it has seven planets, all roughly the size of Earth.
+
+Fact thirty eight: The TRAPPIST one planets are packed in very close. The nearest takes only about a day and a half to go around its star. The farthest takes about nineteen days. All seven of them would fit comfortably inside the orbit of Mercury, with room to spare. A whole family of worlds, gathered close around a small, dim fire.
+
+Fact thirty nine: Their orbits are linked together in a kind of rhythm. For every few laps one planet makes, its neighbour makes a set number of laps too, and the pattern carries all the way out, from the innermost world to the outermost. Astronomers call it a resonant chain, and it may be the longest one known. Seven planets, keeping time with each other, like dancers moving to the same slow music.
+
+Fact forty: Because the star is so small and cool, its warm, gentle zone, where liquid water might be possible, is very close in. Several of the TRAPPIST one planets circle within or near that zone. That made the system one of the most exciting places to look, when the James Webb Space Telescope began its work.
+
+Fact forty one: Webb looked first at the innermost planet, TRAPPIST one b, measuring the faint heat glowing from its surface. The answer so far is that it is most likely bare rock, with no thick atmosphere to speak of. A small, dry, sunlit stone. Not the answer everyone hoped for, but a real answer, and that is how science moves forward.
+
+Fact forty two: Then Webb turned to TRAPPIST one e, one of the planets in the warm zone. The early results, published in two thousand and twenty five, suggest it has probably lost the first atmosphere it was born with. It may have built up a new one since, perhaps rich in nitrogen, a little like Earth's. But the star's frequent flares make the signal hard to read, and nobody can say yet.
+
+Fact forty three: So the question of TRAPPIST one e is still open. Astronomers plan to watch it pass in front of its star many more times, about twenty in all, gathering a little more light each time. It is a slow, patient kind of looking. Somewhere in that faint light is the answer, waiting to be gently teased out.

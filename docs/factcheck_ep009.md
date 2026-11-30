@@ -94,3 +94,6 @@ Built in chunks; every fact used in the script must have a row here. Status: cha
   - Fact 18, hot Jupiters "a small fraction": Doppler surveys give 1.2% ± 0.38% of Sun-like stars (Wright et al. 2012, via arXiv:1205.2273 context; arXiv:1912.01699). Kepler gives 2–3× lower (Moe & Kratter 2019) ✓.
   - Fact 31, "many stars in pairs": almost half of Sun-like stars are in multiple systems (Raghavan et al. 2010, cited in arXiv:1606.07102 and arXiv:1912.01699) ✓.
   - Fact 20, 55 Cnc e: period 0.7365 d ≈ 18 h ("less than a day") ✓ (Dawson & Fabrycky 2010; arXiv:1807.11925).
+- 2026-11-30: ch 7 "TRAPPIST-1 Family" written (facts 37–43), all from the ch 7 table.
+  - "All seven fit inside Mercury's orbit": the outermost planet, h, is at ≈0.062 AU vs Mercury's 0.387 AU ✓ (Gillon 2017 semi-major axes).
+  - TRAPPIST-1 c is not mentioned.
