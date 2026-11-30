@@ -80,3 +80,8 @@ Built in chunks; every fact used in the script must have a row here. Status: cha
   - 55 Cnc e "less than a day" (period ≈ 0.74 d, standard; confirm on the NASA catalogue).
   - "Well over 1,000 °C" (consistent with the ~1,500 °C measured).
   - CoRoT-7b dropped (not sourced).
+- 2026-11-30: ch 5 "Puffy and Strange" written (facts 25–30). Still to verify before render:
+  - WASP-107b "roughly Jupiter-wide" and its "oval orbit". The source says tidal heating from a non-circular orbit, so eccentric is ✓; check the radius ≈0.94 R_J on NASA.
+  - Saturn floats (density 0.687 g/cm³ < 1, NASA).
+  - TrES-2b "glows faintly red": CfA release: "it glows a faint red" (verify the wording).
+  - Kepler-51 dropped.

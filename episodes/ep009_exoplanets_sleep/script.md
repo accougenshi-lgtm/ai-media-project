@@ -61,3 +61,17 @@ Fact twenty two: You may have heard fifty five Cancri e called the diamond plane
 Fact twenty three: On a lava world called K2 one four one b, scientists have imagined a very strange kind of weather. About two thirds of the planet is in permanent daylight. There, the heat may be strong enough to turn rock itself into vapour. Winds faster than five thousand kilometres an hour may carry that rock vapour to the dark side, where it cools, and falls back down, as a kind of rocky rain.
 
 Fact twenty four: On Earth, water goes round and round, from ocean to cloud to rain, and back to the ocean. On K2 one four one b, scientists predict a similar cycle, only with rock. Evaporating on the dayside, raining down on the night side, and flowing back as lava. The same quiet pattern as our own weather, just much, much hotter.
+
+## Puffy and Strange
+
+Fact twenty five: Some planets are so light for their size that astronomers call them super puffs. One of them is WASP one zero seven b. It is roughly as wide as Jupiter, but it has only about a tenth of Jupiter's density. Our own Saturn is light enough that it would float in a big enough bath of water. WASP one zero seven b is far lighter still. A world like a great, warm cloud.
+
+Fact twenty six: For a long time, nobody knew why WASP one zero seven b was so puffed up. In two thousand and twenty four, two teams using the James Webb Space Telescope found a clue. There was much less methane in its sky than expected. And that pointed to an interior much hotter than anyone had thought.
+
+Fact twenty seven: The likely source of that heat is the planet's orbit. WASP one zero seven b travels around its star on a slightly stretched, oval path. As it swings closer and then farther away, the star's gravity squeezes and relaxes it, over and over, like a hand gently kneading dough. That constant kneading warms the inside of the planet, and keeps it swollen.
+
+Fact twenty eight: The same studies suggest that WASP one zero seven b has only a small solid core, less than about five times the mass of Earth, wrapped in a vast, soft envelope of gas. That is a surprise, because a planet with a small core was not expected to gather so much gas. It is one more reminder that planets do not always follow the rules we wrote for them.
+
+Fact twenty nine: There is a planet called TrES two b that is darker than coal. It reflects less than one percent of the light that falls on it. Darker than black paint. In two thousand and eleven, astronomers found it by measuring the tiniest change in its brightness as it went around its star, a change of just a few parts in a million.
+
+Fact thirty: No one is quite sure why TrES two b is so dark. It is a giant, hot planet, and something in its atmosphere seems to swallow almost all the light. Even so, it is not completely black. It is so hot that it glows, very faintly, a deep dull red, like the last embers of a fire. A dark, warm world, quietly glowing in the night.
