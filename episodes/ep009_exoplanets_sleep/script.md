@@ -29,3 +29,21 @@ Fact eight: Fewer than a hundred exoplanets have been photographed directly. It 
 Fact nine: Each method has its own blind spots. Transits only work when a planet's orbit happens to line up with our view. The wobble method finds heavy planets close to their stars most easily. Direct imaging favours young, warm, giant planets far from their stars. So the list we have is not a fair sample of the galaxy. It is a list of the planets that were easiest to notice.
 
 Fact ten: Even so, the numbers suggest that planets are common. Many studies now point to most stars having at least one planet. If that is true, then on a clear night, when you look up at the stars, you are also looking at a great many unseen worlds. Every faint point of light, perhaps, with its own small family, circling quietly in the dark.
+
+## Hot Jupiters
+
+Fact eleven: The very first planet found around a Sun-like star was a surprise in another way, too. Fifty one Pegasi b is a giant, about half the mass of Jupiter, but it circles its star in just over four days. Our Jupiter takes twelve years. No one had expected a giant planet to sit so close to its star, and for a while some astronomers doubted it could be real. It was. And it was only the first of many.
+
+Fact twelve: Planets like that are now called hot Jupiters. They are gas giants, huddled so close to their stars that their skies are hotter than any oven. Most of them are thought to have formed farther out, where it was cooler, and then drifted inward over time. How and why they made that long journey is still being worked out, slowly, one planet at a time.
+
+Fact thirteen: There is a hot Jupiter called WASP seventy six b, where it may rain iron. Its daytime side is so hot that metals turn to vapour. Fierce winds carry that iron vapour around to the cooler night side, where it may condense into droplets and fall. Nobody has seen the rain itself. It was read, gently, from the starlight passing through the planet's sky. But it is hard to picture a stranger kind of weather.
+
+Fact fourteen: Hot Jupiters usually keep one face turned toward their star, all the time, the way our Moon keeps one face toward Earth. So one side is always day, and the other is always night. There are no sunsets that move across the sky. Just a permanent noon on one side, a permanent midnight on the other, and powerful winds rushing between them.
+
+Fact fifteen: About sixty three light years away is a planet called HD one eight nine seven three three b. In two thousand and thirteen, the Hubble Space Telescope measured its colour, and it was a deep, rich blue. One of the very first times the true colour of a planet around another star had ever been seen. From far away, it might look a little like Earth. But it is nothing like home.
+
+Fact sixteen: That blue does not come from oceans. It comes from a hazy sky full of tiny glassy particles, made of silicates, the stuff of sand and glass. Its daytime temperature is around a thousand degrees Celsius, and its winds may reach around seven thousand kilometres an hour. Some scientists think it may even rain glass there, sideways, carried by the wind. A beautiful blue world, and a very good place not to visit.
+
+Fact seventeen: One hot Jupiter, called WASP twelve b, is slowly falling into its star. Each orbit takes a little less time than the one before. Its year is getting shorter by about twenty nine thousandths of a second, every year. That sounds like nothing, but it adds up. Astronomers estimate it has a few million years left, before it spirals in. Exactly why it is falling so quickly is still a puzzle.
+
+Fact eighteen: Hot Jupiters are rare. They were among the first planets found because they are so easy to notice. A big planet, close to its star, makes a deep shadow and a strong wobble. But only a small fraction of stars seem to have one. They are the loud, bright guests at a party, the first ones you notice, even though most of the room is quieter.

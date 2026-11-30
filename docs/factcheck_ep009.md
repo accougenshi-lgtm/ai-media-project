@@ -70,3 +70,9 @@ Built in chunks; every fact used in the script must have a row here. Status: cha
 ## Script progress
 - 2026-11-30: `episodes/ep009_exoplanets_sleep/script.md` has "Settling In" plus ch 2 "How We Find Them" (facts 1–10, ~1,050 words).
 - Ch 2 facts 4, 6, 7 and 9 (Doppler shift, density from size + mass, how microlensing works, detection biases) are standard textbook physics. Fact 10, "most stars have at least one planet": Cassan et al., Nature 2012 (microlensing: "on average, every star has at least one planet"). NASA uses the same line ("there are more planets than stars"). **TODO:** confirm the NASA page before render.
+- 2026-11-30: ch 3 "Hot Jupiters" written (facts 11–18).
+  - Additional sourcing needed before render:
+    - 51 Peg b: ~0.5 Jupiter mass and a ~4.2-day orbit (NASA exoplanet catalogue).
+    - Tidal locking is typical, not proven for every hot Jupiter: the script says "usually".
+    - Hot Jupiters are rare, roughly 1% of Sun-like stars (verify, e.g. Wright et al. 2012); the script says "a small fraction".
+    - "~1,000 °C" is converted from NASA's "nearly 2,000 °F" (≈1,093 °C) ✓.
