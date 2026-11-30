@@ -97,3 +97,7 @@ Built in chunks; every fact used in the script must have a row here. Status: cha
 - 2026-11-30: ch 7 "TRAPPIST-1 Family" written (facts 37–43), all from the ch 7 table.
   - "All seven fit inside Mercury's orbit": the outermost planet, h, is at ≈0.062 AU vs Mercury's 0.387 AU ✓ (Gillon 2017 semi-major axes).
   - TRAPPIST-1 c is not mentioned.
+- 2026-11-30: ch 8 "Nearby Neighbours" written (facts 44–48).
+  - Fact 45 flare comparison: "far stronger, for a star their size" is a hedged, qualitative claim. TODO: source it (e.g. NASA "red dwarf flares").
+  - Fact 46: "a wobble of a few tens of cm/s" (Faria et al. 2022: K ≈ 39 cm/s). TODO: verify before render, or cut the sentence.
+  - Tau Ceti and Epsilon Eridani dropped.

@@ -105,3 +105,15 @@ Fact forty one: Webb looked first at the innermost planet, TRAPPIST one b, measu
 Fact forty two: Then Webb turned to TRAPPIST one e, one of the planets in the warm zone. The early results, published in two thousand and twenty five, suggest it has probably lost the first atmosphere it was born with. It may have built up a new one since, perhaps rich in nitrogen, a little like Earth's. But the star's frequent flares make the signal hard to read, and nobody can say yet.
 
 Fact forty three: So the question of TRAPPIST one e is still open. Astronomers plan to watch it pass in front of its star many more times, about twenty in all, gathering a little more light each time. It is a slow, patient kind of looking. Somewhere in that faint light is the answer, waiting to be gently teased out.
+
+## Nearby Neighbours
+
+Fact forty four: The closest star to the Sun is a small red dwarf called Proxima Centauri. And it has a planet in its warm zone. Proxima b was announced in two thousand and sixteen. It has at least about the mass of Earth, and its whole year lasts only about eleven days. It is the nearest known planet beyond our solar system.
+
+Fact forty five: Whether Proxima b could be a gentle place is still uncertain. Its star is small, but restless. Red dwarfs like Proxima often throw out sudden flares, bursts of light and energy far stronger, for a star their size, than anything our Sun usually does. A planet that close might have its air stripped away, little by little, over a very long time. Or it might not. We simply do not know yet.
+
+Fact forty six: Proxima has a second, smaller planet too, called Proxima d, announced in two thousand and twenty two. It has only about a quarter of the mass of Earth, and it goes around its star in just five days, closer in than the warm zone. Finding something that small, around another star, meant measuring a wobble of the star of just a few tens of centimetres per second. About the speed of a slow stroll.
+
+Fact forty seven: A little farther away, about six light years from us, is Barnard's Star. It is the closest single star to the Sun, one without any stellar companion. For a long time, astronomers wondered whether it had planets, and searched it again and again. In two thousand and twenty four, they confirmed one. And in two thousand and twenty five, they confirmed three more.
+
+Fact forty eight: All four of Barnard's Star's planets are small and rocky, each with less than about a third of the mass of Earth. They circle very close to their dim star, too close to be in its warm zone. They are probably hot, bare little worlds. But they are our neighbours, and it is lovely to know they are there, keeping their quiet orbits, just next door.
