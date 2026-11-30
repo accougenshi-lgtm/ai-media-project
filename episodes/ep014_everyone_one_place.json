@@ -1,0 +1,60 @@
+{
+ "key": "D",
+ "loop": true,
+ "beats": [
+  {
+   "text": "Every person alive on Earth could stand together inside the smallest state in America.",
+   "header": "8.3 billion people · 2026",
+   "bg": {
+    "nasa": "GSFC_20171208_Archive_e001386"
+   },
+   "sfx": "impact"
+  },
+  {
+   "text": "Pack us in like a busy concert, about four people per square metre.",
+   "header": "4 people per m² · tight crowd",
+   "bg": {
+    "paint": "horizon"
+   },
+   "anchor": "a quarter of a square metre each",
+   "sfx": "whoosh"
+  },
+  {
+   "text": "Eight point three billion of us would fill about two thousand square kilometres.",
+   "header": "≈ 2,075 km²",
+   "bg": {
+    "paint": "earth_moon"
+   },
+   "anchor": "a square about 45 km on each side",
+   "counter": {
+    "to": 2000,
+    "word": "thousand"
+   },
+   "sfx": "impact"
+  },
+  {
+   "text": "That's a square about forty five kilometres across. Everyone alive would fit inside Rhode Island, the smallest US state, with room to spare.",
+   "header": "Rhode Island land 2,678 km² (pictured: US East Coast from the ISS)",
+   "bg": {
+    "nasa": "iss074e0209280"
+   },
+   "anchor": "only 77% of Rhode Island"
+  },
+  {
+   "text": "You could walk from one side of humanity to the other in about nine hours.",
+   "header": "45 km at walking pace ≈ 9 h",
+   "bg": {
+    "paint": "horizon"
+   },
+   "anchor": "one long day's hike"
+  },
+  {
+   "text": "And that crowd would cover about one seventy thousandth of Earth's land. So the next time the world feels crowded, remember",
+   "header": "≈ 1/70,000 of Earth's land",
+   "bg": {
+    "nasa": "GSFC_20171208_Archive_e001386"
+   },
+   "anchor": "the rest is empty space"
+  }
+ ]
+}

@@ -141,5 +141,21 @@
   "used_in": "EP012",
   "source": "https://images.nasa.gov/details/PIA21085",
   "license": "NASA, public domain; fetched 2026-11-30"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e001386.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e001386",
+  "title": "Blue Marble 2012 (NASA GSFC)",
+  "used_in": "EP014",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001386",
+  "license": "NASA, public domain; fetched 2026-11-30"
+ },
+ {
+  "file": "assets/cache/iss074e0209280.jpg",
+  "nasa_id": "iss074e0209280",
+  "title": "Wintry landscape from Delaware to Rhode Island (NASA ISS)",
+  "used_in": "EP014",
+  "source": "https://images.nasa.gov/details/iss074e0209280",
+  "license": "NASA, public domain; fetched 2026-11-30"
  }
 ]
