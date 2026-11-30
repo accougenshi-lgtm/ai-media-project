@@ -75,3 +75,17 @@ Fact twenty eight: The same studies suggest that WASP one zero seven b has only 
 Fact twenty nine: There is a planet called TrES two b that is darker than coal. It reflects less than one percent of the light that falls on it. Darker than black paint. In two thousand and eleven, astronomers found it by measuring the tiniest change in its brightness as it went around its star, a change of just a few parts in a million.
 
 Fact thirty: No one is quite sure why TrES two b is so dark. It is a giant, hot planet, and something in its atmosphere seems to swallow almost all the light. Even so, it is not completely black. It is so hot that it glows, very faintly, a deep dull red, like the last embers of a fire. A dark, warm world, quietly glowing in the night.
+
+## Many Suns
+
+Fact thirty one: Our Sun is a single star, but many stars are not. A great many live in pairs, circling each other in a slow, endless dance. For a long time, people wondered whether a planet could survive in a place like that, with two suns pulling at it from different directions.
+
+Fact thirty two: In two thousand and eleven, the Kepler spacecraft gave a clear answer. It found a planet called Kepler sixteen b, about two hundred light years away, circling not one star, but two. It goes around both of them together, once every two hundred and twenty nine days. It was the first clear case of a planet seen orbiting a pair of stars.
+
+Fact thirty three: Kepler sixteen b is a cold world of gas, a little smaller than Saturn, and nothing like the desert planets of the movies. But if you could float in its sky, you would see two suns. Some evenings, they would set one after the other, two soft lights slipping down below the clouds, one, and then the second, a little later.
+
+Fact thirty four: One of the strangest planets of all circles two dead stars. It is called P S R B sixteen twenty minus twenty six b. Its two companions are a pulsar, the spinning remains of an exploded star, and a white dwarf, the cooling ember of another. The planet circles both of them together, deep inside an ancient cluster of stars called Messier four.
+
+Fact thirty five: The Hubble Space Telescope helped confirm that planet in two thousand and three, and its age is astonishing. It is thought to be about twelve point seven billion years old. That is almost three times the age of the Earth, and not so very much younger than the universe itself. It formed when the galaxy was young, and it has been circling quietly ever since.
+
+Fact thirty six: So when you picture another world, you need not picture a single sun overhead. There may be skies with two suns, or with a dim, dead star and a faint white ember. The galaxy is old, and very large, and it seems to have tried almost every arrangement it could think of.

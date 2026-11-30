@@ -85,3 +85,7 @@ Built in chunks; every fact used in the script must have a row here. Status: cha
   - Saturn floats (density 0.687 g/cm³ < 1, NASA).
   - TrES-2b "glows faintly red": CfA release: "it glows a faint red" (verify the wording).
   - Kepler-51 dropped.
+- 2026-11-30: ch 6 "Many Suns" written (facts 31–36).
+  - Kepler-16b: "a little smaller than Saturn" (~0.75 R_J ≈ Saturn's 0.84 R_J ✓). The Tatooine/Star Wars name is avoided.
+  - "Many stars live in pairs" is the standard multiplicity finding (≈ half of Sun-like stars). Verify a NASA source before render.
+  - The triple-star item is dropped.
