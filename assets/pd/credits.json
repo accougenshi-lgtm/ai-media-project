@@ -99,7 +99,7 @@
   "file": "assets/cache/PIA17049.jpg",
   "nasa_id": "PIA17049",
   "title": "Voyager in Space Artist Concept (NASA/JPL-Caltech)",
-  "used_in": "EP010",
+  "used_in": "EP010, EP013",
   "source": "https://images.nasa.gov/details/PIA17049",
   "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-27"
  },
@@ -115,7 +115,7 @@
   "file": "assets/cache/PIA00452.jpg",
   "nasa_id": "PIA00452",
   "title": "Solar System Portrait - Earth as Pale Blue Dot (NASA/JPL)",
-  "used_in": "EP010",
+  "used_in": "EP010, EP013",
   "source": "https://images.nasa.gov/details/PIA00452",
   "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-27"
  },

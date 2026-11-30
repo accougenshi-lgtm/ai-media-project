@@ -1,0 +1,54 @@
+{
+ "key": "D",
+ "loop": true,
+ "beats": [
+  {
+   "text": "For years, an astronomer kept asking NASA for one strange favour: turn the spacecraft around.",
+   "header": "Carl Sagan · Voyager imaging team",
+   "bg": {
+    "nasa": "PIA17049"
+   },
+   "sfx": "impact"
+  },
+  {
+   "text": "It wasn't part of the mission plan. The spacecraft had finished its tour of the planets and was heading out for good.",
+   "header": "After Saturn, 1980 · heading out (painting)",
+   "bg": {
+    "paint": "saturn"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "Finally, on Valentine's Day, 1990, from more than six billion kilometres away, Voyager 1 looked back.",
+   "header": "14 Feb 1990 · 6.4 billion km",
+   "bg": {
+    "paint": "deepfield"
+   },
+   "anchor": "about 43 times farther than the Sun",
+   "sfx": "impact"
+  },
+  {
+   "text": "It took sixty pictures of the planets. Thirty-four minutes later, its cameras were switched off forever.",
+   "header": "60 frames · cameras off at 05:22 GMT",
+   "bg": {
+    "paint": "deepfield"
+   },
+   "anchor": "the last pictures it ever took"
+  },
+  {
+   "text": "In one of them is a tiny speck, smaller than a single pixel. That speck is Earth. Everyone you have ever known is on it.",
+   "header": "Pale Blue Dot · Earth = 0.12 pixel",
+   "bg": {
+    "nasa": "PIA00452"
+   },
+   "anchor": "a crescent 0.12 pixel across"
+  },
+  {
+   "text": "Sagan called it a pale blue dot, and we only have it because one person kept asking, so",
+   "header": "Voyager 1 · 1990 · NASA/JPL",
+   "bg": {
+    "nasa": "PIA00452"
+   }
+  }
+ ]
+}
