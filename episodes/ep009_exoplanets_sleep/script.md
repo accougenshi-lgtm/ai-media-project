@@ -1,0 +1,31 @@
+## Settling In
+
+Hello, and welcome. Tonight, we are going to leave our own solar system behind, slowly and gently, and visit some of the strangest worlds that astronomers have ever found. Planets around other stars. Worlds of lava and glass, worlds with two suns, and worlds so light and puffy they would almost float.
+
+If you enjoy these calm journeys, a like or a subscribe helps other sleepy minds find their way here. And if you would like, tell me in the comments where you are listening from tonight. It is always lovely to know who is drifting off with us.
+
+Now, let the room go dim. Let your breathing slow down on its own. You do not need to remember any of this. The planets will still be out there in the morning, circling their stars, whether you hear about them or not. If you fall asleep along the way, that just means it worked.
+
+Let us begin with a simple question. How do you find a planet you cannot see?
+
+## How We Find Them
+
+Fact one: Astronomers have now confirmed more than six thousand planets orbiting other stars. These are called exoplanets. Each one has to be checked carefully, usually more than once, and written up in a scientific paper before it joins the official list. Six thousand worlds, and the list keeps growing quietly, a few at a time, week after week.
+
+Fact two: The first planets ever confirmed around another star were found in nineteen ninety two, and they were not around an ordinary star at all. They circle a pulsar, the tiny spinning remains of a star that exploded long ago. The pulsar flashes with astonishing regularity, and the astronomers noticed that its rhythm was very slightly uneven. That small wobble in the timing was caused by planets, tugging gently as they went around.
+
+Fact three: The first planet found around a star like our Sun was discovered in nineteen ninety five, by Michel Mayor and Didier Queloz in Geneva. It circles a star called fifty one Pegasi. They did not see the planet itself. They saw the star moving, very slightly, back and forth, as the planet pulled on it. Many years later, that discovery earned them a share of the Nobel Prize.
+
+Fact four: That method is called the wobble method, or radial velocity. A star and its planet both circle a shared centre, so as the planet goes around, the star sways a tiny amount toward us, and then away. When it moves toward us, its light is squeezed very slightly bluer. When it moves away, its light is stretched a little redder. By watching those tiny colour shifts, astronomers can weigh a planet they will never see.
+
+Fact five: The most successful way of finding planets is to wait for a shadow. When a planet passes in front of its star, it blocks a tiny fraction of the starlight, and the star dims, just a little, for a few hours. This is called a transit. About three in every four known exoplanets were found this way. Spacecraft like Kepler and TESS have watched hundreds of thousands of stars, patiently, waiting for those small, regular dips.
+
+Fact six: A transit can tell you a planet's size. A bigger planet blocks more light, so the star dims a little more. And if you also measure the wobble of the same star, you can find the planet's weight. Put the two together, size and weight, and you can work out its density. That simple step tells astronomers whether a world is made of rock, or of gas, or of something stranger.
+
+Fact seven: Some planets are found by the way they bend light. If a star drifts in front of a much more distant star, its gravity acts like a lens, and the faraway star briefly brightens. If the nearer star has a planet, the planet can add its own small, sharp flicker to that brightening. This is called microlensing. Several hundred planets have been found this way, many of them seen only once, in an event that will never repeat.
+
+Fact eight: Fewer than a hundred exoplanets have been photographed directly. It is very hard, because a planet is so faint, and its star is so bright and so close beside it. Imagine trying to see a firefly, sitting right next to a lighthouse, from many kilometres away. Astronomers have to block out the starlight with great care, before the tiny dot of the planet can be seen at all.
+
+Fact nine: Each method has its own blind spots. Transits only work when a planet's orbit happens to line up with our view. The wobble method finds heavy planets close to their stars most easily. Direct imaging favours young, warm, giant planets far from their stars. So the list we have is not a fair sample of the galaxy. It is a list of the planets that were easiest to notice.
+
+Fact ten: Even so, the numbers suggest that planets are common. Many studies now point to most stars having at least one planet. If that is true, then on a clear night, when you look up at the stars, you are also looking at a great many unseen worlds. Every faint point of light, perhaps, with its own small family, circling quietly in the dark.
