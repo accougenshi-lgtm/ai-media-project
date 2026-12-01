@@ -161,3 +161,19 @@ Fact sixty five: There is another empty region, close to stars. Planets the size
 Fact sixty six: And there may be a mystery much closer to home. In two thousand and sixteen, two astronomers, Konstantin Batygin and Michael Brown, noticed that several small, icy objects far beyond Neptune have oddly lined up orbits. They suggested that an unseen planet, perhaps around ten times the mass of Earth, might be shepherding them, far out in the dark.
 
 Fact sixty seven: That planet, if it exists, has been nicknamed Planet Nine. No one has seen it. Some astronomers think the lined up orbits might just be chance, or a trick of where telescopes happened to look. So for now it is only an idea. But it is a lovely thought, that our own solar system might still be hiding a world we have never seen.
+
+## Drifting Off
+
+We have travelled a long way tonight. Past worlds of lava and glass, past planets with two suns, and planets with none at all. Past a family of seven small worlds, keeping time around a dim red star. Past oceans we have never seen, and skies we have only read in faint starlight.
+
+You do not need to hold on to any of it. The names, the numbers, the distances. Let them drift away, like small lights going out, one by one, as a ship moves further from the shore.
+
+All of those worlds are still out there, right now. Circling quietly, in the dark, as they have for millions and billions of years. Some of them are turning their night sides toward their stars as you breathe. Some are waiting for a sunrise that will never come. None of them are in any hurry.
+
+And here, on our own small planet, the night is turning too. Slowly, gently, the Earth carries you around towards morning. There is nothing you need to do. Nothing to remember. Just the slow breath in, and the slow breath out.
+
+Somewhere far away, a planet is passing in front of its star, and the star dims, just a little, for a few quiet hours. And then it brightens again.
+
+Rest now. The planets will keep their orbits. The stars will keep shining. And the universe will still be full of wonders in the morning.
+
+Goodnight.
