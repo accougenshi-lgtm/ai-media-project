@@ -117,3 +117,4 @@ Format per day: date · what changed · numbers (48h / 7d) · lesson · next cha
 - Weakness: publishing depends on someone answering an approval prompt, so slots go empty. **Fix:** the owner approves "publish EP011–EP013" (drafts ready), or allows vidiq_social_post_publish in permissions. No new Shorts get rendered until the 3 queued ones are out.
 - Today's work: EP009 sleep script (now ~3,100 words, ch 1–7; target ~13K). Next: ch 8 Neighbours, ch 9 Rogue planets (needs sourcing), ch 10 Water worlds.
 - Test running: story hook (EP011–013) vs fact-first (EP007/008/010). Score at 72 h with a Studio screenshot.
+- 2026-12-01 02:23 UTC (20:23 CT) daily check: 13 subs, 10,815 views (no change since 16:53 UTC; probably count lag), 17 videos (EP011 went public at 15:30 CT). EP012/EP013 are scheduled for Tue; the EP014 draft is waiting for publish after the 08:00 UTC cap reset.
