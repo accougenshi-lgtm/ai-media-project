@@ -111,3 +111,7 @@ Built in chunks; every fact used in the script must have a row here. Status: cha
 | 2023 JWST Orion "JuMBOs", ~40 pairs of Jupiter-mass objects | Live Science; Physics World https://physicsworld.com/a/pairs-of-rogue-planets-found-wandering-in-the-orion-nebula/ | "dozens" |
 | Doubts: Luhman 2024, background objects; simulations; nature still debated | Live Science https://www.livescience.com/space/astronomy/mysterious-rogue-objects-discovered-by-james-webb-telescope-may-not-actually-exist-new-simulations-hint ; arXiv:2504.15519 | |
 | Roman launch by May 2027; hundreds of rogues, ~400 Earth-mass | NASA (same); Johnson et al. 2020 (OSU https://news.osu.edu/rogue-planets-could-outnumber-the-stars) | |
+- 2026-12-01: ch 10 "Water Worlds" written (facts 56–61).
+  - LHS 1140 b: Damiano et al. 2024 (ApJL 968 L22, https://ui.adsabs.harvard.edu/abs/2024ApJ...968L..22D/abstract) ruled out H₂-rich atmospheres, so a water world is favoured. Cadieux et al. 2024 (arXiv:2406.15136) found tentative N₂ (2.3σ) and, from a GCM, liquid water at the substellar point. The "eyeball" image is the standard description of that GCM scenario; the script keeps "climate models suggest" and "could".
+  - Still to verify: "a little bigger than Earth" (≈1.7 R⊕); "larger than Earth" for K2-18b (≈2.6 R⊕) ✓. K2-18b facts are from the earlier ch 10 table.
+  - TOI-270 d dropped.

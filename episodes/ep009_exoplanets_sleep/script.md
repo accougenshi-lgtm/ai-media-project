@@ -133,3 +133,17 @@ Fact fifty three: In two thousand and twenty three, the James Webb Space Telesco
 Fact fifty four: Since then, other astronomers have taken a careful second look. Some argue that many of the JuMBOs may not be planet pairs at all, but faint, distant background objects that just happened to line up in the picture. The question is still being argued, kindly, back and forth. It is a good reminder that the most exciting discoveries are often the ones that need checking most.
 
 Fact fifty five: NASA's Nancy Grace Roman Space Telescope, due to launch by May two thousand and twenty seven, is expected to search for rogue planets using microlensing. One study estimates it could find hundreds of them, including around four hundred worlds about the mass of Earth. A whole hidden population, waiting to flicker briefly into view.
+
+## Water Worlds
+
+Fact fifty six: Some planets seem to be too light to be made only of rock, and too small to be made of gas. One possible answer is water. Lots of it. Worlds that might be wrapped in a deep global ocean, or in thick layers of ice. Astronomers call them water worlds, and they may be one of the most common kinds of planet we have never seen up close.
+
+Fact fifty seven: One of the best candidates is a planet called LHS one one four zero b. It is a little bigger than Earth, and it circles a small red star in its gentle, temperate zone. In two thousand and twenty four, two teams studied it with the James Webb Space Telescope, and both ruled out a thick hydrogen sky. That leaves a water world as the most likely explanation for how light it is.
+
+Fact fifty eight: If LHS one one four zero b really is a water world, climate models suggest it could look a little like an eyeball. Mostly frozen over, with one patch of open liquid water on the side that always faces its star. A single, round ocean, glinting under a dim red sun. There are faint hints of a nitrogen rich sky, like ours, though they are not strong enough yet to be sure.
+
+Fact fifty nine: Another planet, K2 eighteen b, made headlines in two thousand and twenty five. It is larger than Earth, and some scientists think it may have a warm ocean under a hydrogen rich sky. A team using the James Webb Space Telescope reported a faint hint of gases that, on Earth, are made by living things.
+
+Fact sixty: That hint was weak, below the level scientists usually need to call something a discovery. Other teams took a careful look at the same data, and many found the evidence too thin to support it. Some work since then still argues for the ocean idea. For now, it is best to say the question is open, and that most astronomers are not yet convinced.
+
+Fact sixty one: Even so, it is remarkable that we can ask these questions at all. We are reading the skies of worlds many light years away, from the faint starlight that filters through their air. A generation ago, we did not know if there were any planets around other stars. Now we are carefully, patiently, wondering what their oceans are like.
