@@ -148,19 +148,31 @@ Fact sixty: That hint was weak, below the level scientists usually need to call 
 
 Fact sixty one: Even so, it is remarkable that we can ask these questions at all. We are reading the skies of worlds many light years away, from the faint starlight that filters through their air. A generation ago, we did not know if there were any planets around other stars. Now we are carefully, patiently, wondering what their oceans are like.
 
+## Recent Discoveries
+
+Fact sixty two: In two thousand and twenty five, the James Webb Space Telescope photographed a planet that no one had known about before. It was the first planet Webb discovered by taking its picture directly. It is called TWA seven b. It circles a young star, nestled inside a wide, dusty disk, and it is about as heavy as Saturn. That makes it the lightest planet anyone has ever photographed directly.
+
+Fact sixty three: For a planet so light to be seen at all, everything had to be just right. The star had to be young, so the planet still glows warmly from its birth. It had to be fairly close, as stars go, and turned so that we look down on its disk almost face on. And Webb had to block the bright starlight with great care. Even then, the planet shows up only as a faint, small smudge of light.
+
+Fact sixty four: About sixty three light years away is a famous young star called Beta Pictoris. For decades, astronomers have studied the great disk of dust and rock around it, and the two giant planets inside. Then, in two thousand and twenty six, Webb found a third. It was hiding in observations meant to study one of the other planets.
+
+Fact sixty five: That new planet, Beta Pictoris d, was not spotted as a dot of light at first. It was found by its chemistry. In the starlight, there were faint fingerprints of methane, carbon monoxide and water that belonged to something else, something moving in its own orbit. It is at least about twice the mass of Jupiter, and it circles far out, perhaps more than thirty times Earth's distance from the Sun.
+
+Fact sixty six: With that discovery, Beta Pictoris became only the second star system known to have at least three planets that we can actually see in images. A small, young family of giants, still glowing from their birth, around a star we have been watching for most of a lifetime. It is a reminder that even the best known places in the sky can still hold quiet surprises.
+
 ## Still Unexplained
 
-Fact sixty two: The most common kind of planet in our galaxy may be one we do not have at home. Around half of Sun-like stars seem to host at least one planet somewhere between Earth and Neptune in size. Bigger than our world, smaller than our ice giants. Our solar system has none. Why we skipped the most popular size of planet is still a quiet puzzle.
+Fact sixty seven: The most common kind of planet in our galaxy may be one we do not have at home. Around half of Sun-like stars seem to host at least one planet somewhere between Earth and Neptune in size. Bigger than our world, smaller than our ice giants. Our solar system has none. Why we skipped the most popular size of planet is still a quiet puzzle.
 
-Fact sixty three: Among those in-between planets, there is a strange gap. Planets about one and a half to two times the width of Earth are surprisingly rare. There are plenty a little smaller, and plenty a little bigger, but few right in the middle. Astronomers call it the radius valley.
+Fact sixty eight: Among those in-between planets, there is a strange gap. Planets about one and a half to two times the width of Earth are surprisingly rare. There are plenty a little smaller, and plenty a little bigger, but few right in the middle. Astronomers call it the radius valley.
 
-Fact sixty four: The leading idea is that the gap was carved by starlight. Young planets may start out with thin, puffy layers of hydrogen. Close to a hot young star, that light, along with heat from the planet itself, can slowly blow the gas away, leaving behind a bare, rocky core. The planets that lose their gas shrink down, and the ones that keep it stay larger, leaving the middle almost empty.
+Fact sixty nine: The leading idea is that the gap was carved by starlight. Young planets may start out with thin, puffy layers of hydrogen. Close to a hot young star, that light, along with heat from the planet itself, can slowly blow the gas away, leaving behind a bare, rocky core. The planets that lose their gas shrink down, and the ones that keep it stay larger, leaving the middle almost empty.
 
-Fact sixty five: There is another empty region, close to stars. Planets the size of Neptune are almost missing from orbits shorter than about three days. Scientists call it the hot Neptune desert. Very close in, giant planets can hold on, and rocky worlds can survive. But planets of that middle size seem to be stripped away, or never settle there at all.
+Fact seventy: There is another empty region, close to stars. Planets the size of Neptune are almost missing from orbits shorter than about three days. Scientists call it the hot Neptune desert. Very close in, giant planets can hold on, and rocky worlds can survive. But planets of that middle size seem to be stripped away, or never settle there at all.
 
-Fact sixty six: And there may be a mystery much closer to home. In two thousand and sixteen, two astronomers, Konstantin Batygin and Michael Brown, noticed that several small, icy objects far beyond Neptune have oddly lined up orbits. They suggested that an unseen planet, perhaps around ten times the mass of Earth, might be shepherding them, far out in the dark.
+Fact seventy one: And there may be a mystery much closer to home. In two thousand and sixteen, two astronomers, Konstantin Batygin and Michael Brown, noticed that several small, icy objects far beyond Neptune have oddly lined up orbits. They suggested that an unseen planet, perhaps around ten times the mass of Earth, might be shepherding them, far out in the dark.
 
-Fact sixty seven: That planet, if it exists, has been nicknamed Planet Nine. No one has seen it. Some astronomers think the lined up orbits might just be chance, or a trick of where telescopes happened to look. So for now it is only an idea. But it is a lovely thought, that our own solar system might still be hiding a world we have never seen.
+Fact seventy two: That planet, if it exists, has been nicknamed Planet Nine. No one has seen it. Some astronomers think the lined up orbits might just be chance, or a trick of where telescopes happened to look. So for now it is only an idea. But it is a lovely thought, that our own solar system might still be hiding a world we have never seen.
 
 ## Drifting Off
 

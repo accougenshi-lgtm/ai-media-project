@@ -126,9 +126,11 @@ Built in chunks; every fact used in the script must have a row here. Status: cha
 | Batygin & Brown 2016: clustered orbits of distant Kuiper belt objects; planet ≳10 M⊕ proposed | arXiv:1601.05438 ; NASA astrobiology https://astrobiology.nasa.gov/news/caltech-researchers-find-evidence-of-a-real-ninth-planet/ | "perhaps around ten times" |
 | Not observed; some argue chance/observation bias | NASA Planet X page https://science.nasa.gov/solar-system/planet-x ; Physics Today https://physicstoday.aip.org/quick-study/the-planet-nine-hypothesis | |
 
-## Ch 11: Recent Discoveries (sourcing started 2026-12-01; not written yet)
+## Ch 11: Recent Discoveries (facts 62–66, written 2026-12-01; ch 12 renumbered to 67–72)
 | Candidate | Source | Status |
 |---|---|---|
 | TWA 7 b (2025): JWST's first planet discovered by direct imaging; ~0.3 M_J (about 100 Earth masses, Saturn-like), the lightest planet ever directly imaged, in the debris disk of the young star TWA 7, ~111 ly | CNRS https://www.cnrs.fr/en/press/james-webb-space-telescope-discovers-its-first-exoplanet ; Smithsonian https://www.smithsonianmag.com/smart-news/james-webb-space-telescope-reveals-its-first-direct-image-discovery-of-an-exoplanet-180986886/ ; Space.com | usable (confirm the 111 ly figure on CNRS) |
-| Beta Pictoris d (2026, NASA): a third giant planet found with JWST NIRSpec via atmospheric chemistry; only the second system with ≥3 imaged planets | NASA https://science.nasa.gov/missions/webb/nasas-webb-discovers-hidden-planet-in-famous-star-system/ | usable: open the NASA page before scripting |
+| Beta Pictoris d (2026): found by chance in JWST NIRSpec IFU data aimed at β Pic b; CH₄, CO, H₂O absorption; ~2–4 M_J ("at least about twice Jupiter"); semi-major axis >30 AU; system ~63 ly; second system with ≥3 imaged planets | Discovery paper ApJL https://iopscience.iop.org/article/10.3847/2041-8213/ae801b (arXiv:2606.23789); ScienceDaily 2026-07 https://www.sciencedaily.com/releases/2026/07/260722032111.htm ; phys.org 2026-07 | ✓ (science.nasa.gov is not fetchable from this server) |
 | Epsilon Indi Ab (2026): cold super-Jupiter imaged by JWST MIRI; less ammonia than models predict, possibly thick clouds | ScienceDaily 2026-04 https://www.sciencedaily.com/releases/2026/04/260422044618.htm ; TechTimes 2026-05 | needs a primary source (MPIA / ApJL) |
+
+- Fact 63: TWA 7's disk is seen nearly face-on (pole-on) per CNRS/Smithsonian coverage. **TODO:** confirm the wording, otherwise cut "face on". "Lightest planet ever directly imaged" ✓ (Space.com, Smithsonian).
