@@ -127,3 +127,4 @@ Format per day: date · what changed · numbers (48h / 7d) · lesson · next cha
   1. EP009 sleep v2 (render at 54.6 min: slower voice + reflections). Still short of the 60-min rule, so I'm adding ~600 more reflective words in 5 chapters and re-rendering only those.
   2. EP014 (Rhode Island, fact-first control) is still waiting for publish approval.
 - Variable under test: hook style (story EP011–013 vs fact-first EP014 + EP007/008/010).
+- 2026-12-01: EP016 added to the story-hook arm (Payne → Sun fuel), slot Thu 12-03 09:30. Arm now EP011, EP012, EP013, EP016 vs fact-first EP007, EP008, EP010, EP014, EP015. Score ~72 h after the last one goes live.

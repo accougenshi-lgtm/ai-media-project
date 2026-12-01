@@ -1,0 +1,66 @@
+{
+ "key": "D",
+ "loop": true,
+ "beats": [
+  {
+   "text": "In 1925, a young student finished her thesis, and her result broke the rules of astronomy.",
+   "header": "Cecilia Payne · Harvard, 1925",
+   "bg": {
+    "paint": "nebula"
+   },
+   "anchor": "her doctoral thesis",
+   "sfx": "impact"
+  },
+  {
+   "text": "Everyone believed the stars were made of the same stuff as Earth: iron, silicon, rock.",
+   "header": "The 1925 consensus (painting)",
+   "bg": {
+    "paint": "galaxy"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "Her measurements said no. Stars were almost entirely hydrogen and helium.",
+   "header": "Mostly hydrogen + helium",
+   "bg": {
+    "paint": "sun"
+   },
+   "sfx": "impact"
+  },
+  {
+   "text": "The most famous astronomer in America told her it was clearly impossible, so she called her own result almost certainly not real.",
+   "header": "Henry Norris Russell · 'clearly impossible'",
+   "bg": {
+    "paint": "deepfield"
+   }
+  },
+  {
+   "text": "Four years later, he reached the same answer himself. She had been right all along.",
+   "header": "Russell, 1929 · same result",
+   "bg": {
+    "paint": "nebula"
+   },
+   "anchor": "in 1929"
+  },
+  {
+   "text": "Because of her, we know what the Sun runs on. Every second, it fuses about six hundred million tonnes of hydrogen.",
+   "header": "≈ 600 million tonnes of hydrogen / s",
+   "bg": {
+    "paint": "sun"
+   },
+   "anchor": "every single second",
+   "counter": {
+    "to": 600,
+    "word": "hundred"
+   }
+  },
+  {
+   "text": "And every second, four million tonnes of the Sun simply turns into light, and it's been doing that since before Earth formed, so",
+   "header": "≈ 4.3 million tonnes → light / s (E = mc²)",
+   "bg": {
+    "paint": "sun"
+   },
+   "anchor": "about 0.7% of the hydrogen it fuses"
+  }
+ ]
+}
