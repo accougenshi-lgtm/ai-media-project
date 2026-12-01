@@ -8,6 +8,8 @@ Now, let the room go dim. Let your breathing slow down on its own. You do not ne
 
 Let us begin with a simple question. How do you find a planet you cannot see?
 
+Before we go, let us take a few slow breaths together. Breathe in, gently, through your nose, and let it out slowly. And again, a little slower this time. Let your hands rest wherever they are. Let your jaw soften. Let the day behind you grow quieter and quieter, like a room when the last person leaves and the lights go down. There is nothing more to do today. Nothing more to fix, or plan, or answer. Tonight, we only have to listen, and drift, and let the stars do the work. The universe is very large, and very patient, and it will carry us along.
+
 ## How We Find Them
 
 Fact one: Astronomers have now confirmed more than six thousand planets orbiting other stars. These are called exoplanets. Each one has to be checked carefully, usually more than once, and written up in a scientific paper before it joins the official list. Six thousand worlds, and the list keeps growing quietly, a few at a time, week after week.
@@ -118,6 +120,8 @@ Fact forty three: So the question of TRAPPIST one e is still open. Astronomers p
 
 If you stood on one of the TRAPPIST one worlds, the sky might hold its brothers and sisters. Other planets, close enough to look like small moons, drifting slowly across the dim red sky. Some nights, two or three of them might hang there together, quietly, keeping their rhythm. Their small dim star would glow a soft deep red, more like an ember than a sun. It would be a calm, warm, gentle light, the kind of light you might fall asleep beside. Let that soft red glow fill your mind for a moment, and then let it fade.
 
+There is something soothing about a rhythm like that. Seven worlds, each keeping its own steady time, and all of them keeping time together. Like the slow ticking of an old clock in a quiet house at night. Like waves on a beach, arriving one after another, never in a hurry. Let your own breathing find that kind of rhythm now. Slow, and steady, and easy. Nothing needs to change. Nothing needs to speed up. Just one quiet beat after another, the way the planets go round.
+
 ## Nearby Neighbours
 
 Fact forty four: The closest star to the Sun is a small red dwarf called Proxima Centauri. And it has a planet in its warm zone. Proxima b was announced in two thousand and sixteen. It has at least about the mass of Earth, and its whole year lasts only about eleven days. It is the nearest known planet beyond our solar system.
@@ -150,6 +154,8 @@ Fact fifty five: NASA's Nancy Grace Roman Space Telescope, due to launch by May 
 
 There is something peaceful about a rogue planet, too, if you think about it gently. No sunrise to wake it. No seasons to hurry it along. Just a long, slow drift through the quiet between the stars, for millions and millions of years. Its surface would be cold and still, and its sky would always be full of stars, never washed away by daylight. Let yourself drift a little, too, now. Not lost, just floating, unhurried, with nowhere you need to be. The galaxy is very large, and very old, and it is in no hurry at all.
 
+Imagine looking up from the surface of a rogue planet. No bright sun. No moon. Just stars, in every direction, more of them than you have ever seen, sharp and clear and silent. The Milky Way stretching across the whole sky like a river of soft light. It would be very cold, and very still, and very, very quiet. Let that stillness come to you now, without the cold. Just the quiet. Just the stars, and the dark, and the slow, unhurried drift of everything.
+
 ## Water Worlds
 
 Fact fifty six: Some planets seem to be too light to be made only of rock, and too small to be made of gas. One possible answer is water. Lots of it. Worlds that might be wrapped in a deep global ocean, or in thick layers of ice. Astronomers call them water worlds, and they may be one of the most common kinds of planet we have never seen up close.
@@ -180,6 +186,8 @@ Fact sixty six: With that discovery, Beta Pictoris became only the second star s
 
 Every year, the list of worlds grows a little longer. Somewhere tonight, a telescope is quietly gathering starlight, and in that light there may be a planet no one has ever known. Someone will look at the data tomorrow, or next week, or next year, and they will see a tiny pattern that was not there before, and they will smile. Discoveries do not always come with fanfare. Often they arrive softly, as a faint smudge, or a gentle dip in starlight. Like a thought that drifts in just as you are falling asleep.
 
+And somewhere, right now, a young star is still gathering its planets out of a glowing disk of dust and gas. Slowly, over millions of years, tiny grains stick together, and become pebbles, and then rocks, and then whole new worlds. It is happening tonight, as you lie here, in countless places across the galaxy. New worlds are always being made, quietly, gently, far away. There is no hurry in it at all. Like a slow, soft snowfall, settling in the dark.
+
 ## Still Unexplained
 
 Fact sixty seven: The most common kind of planet in our galaxy may be one we do not have at home. Around half of Sun-like stars seem to host at least one planet somewhere between Earth and Neptune in size. Bigger than our world, smaller than our ice giants. Our solar system has none. Why we skipped the most popular size of planet is still a quiet puzzle.
@@ -207,6 +215,8 @@ All of those worlds are still out there, right now. Circling quietly, in the dar
 And here, on our own small planet, the night is turning too. Slowly, gently, the Earth carries you around towards morning. There is nothing you need to do. Nothing to remember. Just the slow breath in, and the slow breath out.
 
 Somewhere far away, a planet is passing in front of its star, and the star dims, just a little, for a few quiet hours. And then it brightens again.
+
+If you are still awake, that is perfectly all right. Just let the words wash over you now, without listening too closely. Let them become a soft sound, like rain on a window, or a distant sea. You do not need to follow along. You do not need to understand. Just rest, and breathe, and let yourself sink a little deeper into the dark, and the quiet, and the slow turning of the world.
 
 Rest now. The planets will keep their orbits. The stars will keep shining. And the universe will still be full of wonders in the morning.
 
