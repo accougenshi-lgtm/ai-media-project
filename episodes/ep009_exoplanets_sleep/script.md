@@ -147,3 +147,17 @@ Fact fifty nine: Another planet, K2 eighteen b, made headlines in two thousand a
 Fact sixty: That hint was weak, below the level scientists usually need to call something a discovery. Other teams took a careful look at the same data, and many found the evidence too thin to support it. Some work since then still argues for the ocean idea. For now, it is best to say the question is open, and that most astronomers are not yet convinced.
 
 Fact sixty one: Even so, it is remarkable that we can ask these questions at all. We are reading the skies of worlds many light years away, from the faint starlight that filters through their air. A generation ago, we did not know if there were any planets around other stars. Now we are carefully, patiently, wondering what their oceans are like.
+
+## Still Unexplained
+
+Fact sixty two: The most common kind of planet in our galaxy may be one we do not have at home. Around half of Sun-like stars seem to host at least one planet somewhere between Earth and Neptune in size. Bigger than our world, smaller than our ice giants. Our solar system has none. Why we skipped the most popular size of planet is still a quiet puzzle.
+
+Fact sixty three: Among those in-between planets, there is a strange gap. Planets about one and a half to two times the width of Earth are surprisingly rare. There are plenty a little smaller, and plenty a little bigger, but few right in the middle. Astronomers call it the radius valley.
+
+Fact sixty four: The leading idea is that the gap was carved by starlight. Young planets may start out with thin, puffy layers of hydrogen. Close to a hot young star, that light, along with heat from the planet itself, can slowly blow the gas away, leaving behind a bare, rocky core. The planets that lose their gas shrink down, and the ones that keep it stay larger, leaving the middle almost empty.
+
+Fact sixty five: There is another empty region, close to stars. Planets the size of Neptune are almost missing from orbits shorter than about three days. Scientists call it the hot Neptune desert. Very close in, giant planets can hold on, and rocky worlds can survive. But planets of that middle size seem to be stripped away, or never settle there at all.
+
+Fact sixty six: And there may be a mystery much closer to home. In two thousand and sixteen, two astronomers, Konstantin Batygin and Michael Brown, noticed that several small, icy objects far beyond Neptune have oddly lined up orbits. They suggested that an unseen planet, perhaps around ten times the mass of Earth, might be shepherding them, far out in the dark.
+
+Fact sixty seven: That planet, if it exists, has been nicknamed Planet Nine. No one has seen it. Some astronomers think the lined up orbits might just be chance, or a trick of where telescopes happened to look. So for now it is only an idea. But it is a lovely thought, that our own solar system might still be hiding a world we have never seen.

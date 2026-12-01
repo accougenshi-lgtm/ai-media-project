@@ -115,3 +115,13 @@ Built in chunks; every fact used in the script must have a row here. Status: cha
   - LHS 1140 b: Damiano et al. 2024 (ApJL 968 L22, https://ui.adsabs.harvard.edu/abs/2024ApJ...968L..22D/abstract) ruled out H₂-rich atmospheres, so a water world is favoured. Cadieux et al. 2024 (arXiv:2406.15136) found tentative N₂ (2.3σ) and, from a GCM, liquid water at the substellar point. The "eyeball" image is the standard description of that GCM scenario; the script keeps "climate models suggest" and "could".
   - Still to verify: "a little bigger than Earth" (≈1.7 R⊕); "larger than Earth" for K2-18b (≈2.6 R⊕) ✓. K2-18b facts are from the earlier ch 10 table.
   - TOI-270 d dropped.
+
+## Ch 12: Still Unexplained (facts 62–67, written 2026-12-01)
+| Claim | Source | Note |
+|---|---|---|
+| ~Half of Sun-like stars host a planet between Earth and Neptune in size; none in our solar system | Scientific American "Exoplanet census identifies missing planets gap" https://www.scientificamerican.com/article/exoplanet-census-identifies-missing-planets-gap | "may be the most common" is hedged |
+| Radius valley at ~1.5–2 R⊕ (Fulton gap) | arXiv:1905.12048; arXiv:2011.09894; Scientific American (same) | |
+| Leading explanation: atmospheric loss (photoevaporation; core-powered mass loss = "heat from the planet itself") | arXiv:2011.09894 review ("widely believed ... atmospheric loss") | |
+| Hot Neptune desert: Neptune-size planets scarce at periods < ~3 days | Scientific American (same) | |
+| Batygin & Brown 2016: clustered orbits of distant Kuiper belt objects; planet ≳10 M⊕ proposed | arXiv:1601.05438 ; NASA astrobiology https://astrobiology.nasa.gov/news/caltech-researchers-find-evidence-of-a-real-ninth-planet/ | "perhaps around ten times" |
+| Not observed; some argue chance/observation bias | NASA Planet X page https://science.nasa.gov/solar-system/planet-x ; Physics Today https://physicstoday.aip.org/quick-study/the-planet-nine-hypothesis | |
