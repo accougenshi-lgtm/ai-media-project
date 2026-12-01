@@ -4,7 +4,8 @@ import sys, pathlib
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parent.parent
 sys.path.insert(0, str(ROOT / "pipeline"))
 import sleep_engine
-sleep_engine.PARA_PAUSE = 2.4
+sleep_engine.PARA_PAUSE = 3.2
+sleep_engine.VOICE = "dark_sleep"   # slower (~120 wpm); v1 at dark_soft ran 139 wpm = 38 min
 VISUALS = ["nebula", "deepfield", "jupiter", "sun", "saturn", "sun", "nebula",
            "mars", "deepfield", "icegiant", "galaxy", "nebula", "horizon"]
 if __name__ == "__main__":

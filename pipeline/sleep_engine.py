@@ -184,7 +184,9 @@ def paint(kind, seed):
 
 # ---------------- audio ----------------
 PARA_PAUSE = 1.6  # seconds between paragraphs; episodes may raise it
-def narrate_chapter(text, out, preset="dark_soft", para_pause=None):
+VOICE = "dark_soft"
+def narrate_chapter(text, out, preset=None, para_pause=None):
+    preset = preset or VOICE
     para_pause = PARA_PAUSE if para_pause is None else para_pause
     from voice_fx import render
     paras = [p.strip() for p in text.split("\n\n") if p.strip()]

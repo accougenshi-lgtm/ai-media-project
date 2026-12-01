@@ -30,6 +30,8 @@ Fact nine: Each method has its own blind spots. Transits only work when a planet
 
 Fact ten: Even so, the numbers suggest that planets are common. Many studies now point to most stars having at least one planet. If that is true, then on a clear night, when you look up at the stars, you are also looking at a great many unseen worlds. Every faint point of light, perhaps, with its own small family, circling quietly in the dark.
 
+Think of how patient this work is. Night after night, a telescope watches the same star, waiting for it to dim, just slightly, for a few hours. Or measuring its colour, again and again, looking for the faintest sway. Most nights, nothing happens at all. And then, one night, the pattern is there. A small, steady rhythm, hidden in the starlight. A world. Let that patience settle into you now. There is no rush tonight. We can wait, quietly, like a telescope in the dark, and let whatever comes, come slowly.
+
 ## Hot Jupiters
 
 Fact eleven: The very first planet found around a Sun-like star was a surprise in another way, too. Fifty one Pegasi b is a giant, about half the mass of Jupiter, but it circles its star in just over four days. Our Jupiter takes twelve years. No one had expected a giant planet to sit so close to its star, and for a while some astronomers doubted it could be real. It was. And it was only the first of many.
@@ -48,6 +50,8 @@ Fact seventeen: One hot Jupiter, called WASP twelve b, is slowly falling into it
 
 Fact eighteen: Hot Jupiters are rare. They were among the first planets found because they are so easy to notice. A big planet, close to its star, makes a deep shadow and a strong wobble. But only a small fraction of stars seem to have one. They are the loud, bright guests at a party, the first ones you notice, even though most of the room is quieter.
 
+Let us rest here for a moment, beside these hot, restless giants. Picture one of them from a safe distance, a great glowing ball, its dayside burning, its nightside dark and stormy. Picture the winds racing from one side to the other, endlessly, carrying their strange weather around the world. And then let the picture soften, and grow smaller, and drift away, as we move on. They will keep circling their stars, just as they always have, long after we have gone to sleep. There is nothing we need to do for them. They are fine on their own, out there, in the deep, quiet dark.
+
 ## Lava and Diamond Worlds
 
 Fact nineteen: Some planets are not giants at all, but rocky worlds, a little bigger than Earth, circling so close to their stars that their surfaces are thought to be molten. Oceans of lava, glowing faintly, under a sky that never gets dark. Astronomers call them lava worlds. They are among the hottest rocky places we know of.
@@ -61,6 +65,8 @@ Fact twenty two: You may have heard fifty five Cancri e called the diamond plane
 Fact twenty three: On a lava world called K2 one four one b, scientists have imagined a very strange kind of weather. About two thirds of the planet is in permanent daylight. There, the heat may be strong enough to turn rock itself into vapour. Winds faster than five thousand kilometres an hour may carry that rock vapour to the dark side, where it cools, and falls back down, as a kind of rocky rain.
 
 Fact twenty four: On Earth, water goes round and round, from ocean to cloud to rain, and back to the ocean. On K2 one four one b, scientists predict a similar cycle, only with rock. Evaporating on the dayside, raining down on the night side, and flowing back as lava. The same quiet pattern as our own weather, just much, much hotter.
+
+Imagine, for a moment, standing on the cool night side of one of these lava worlds. The ground beneath you would be dark, hardened rock. Far away, beyond the horizon, the dayside glows a soft orange, like the last coals of a campfire. Above you, the sky is black and full of stars. Somewhere out there is a small, pale point of light, and that point is our own Sun. It is very far away, and very calm, and it does not need you to watch it. You can let your eyes close, and let the warm glow of the lava fade, slowly, into darkness.
 
 ## Puffy and Strange
 
@@ -76,6 +82,8 @@ Fact twenty nine: There is a planet called TrES two b that is darker than coal. 
 
 Fact thirty: No one is quite sure why TrES two b is so dark. It is a giant, hot planet, and something in its atmosphere seems to swallow almost all the light. Even so, it is not completely black. It is so hot that it glows, very faintly, a deep dull red, like the last embers of a fire. A dark, warm world, quietly glowing in the night.
 
+It is a gentle thing to think about, a planet as light as a cloud. Imagine drifting slowly through its outer layers, where the gas is thin and warm and soft. There is no ground below, only deeper and deeper haze, glowing faintly in the light of its star. Nothing is solid. Nothing is sharp. Everything is soft and slow. Let your body feel a little like that now. Heavy, and soft, and sinking gently into the bed, the way a feather settles into still air. There is nowhere to be, and nothing to hold on to.
+
 ## Many Suns
 
 Fact thirty one: Our Sun is a single star, but many stars are not. A great many live in pairs, circling each other in a slow, endless dance. For a long time, people wondered whether a planet could survive in a place like that, with two suns pulling at it from different directions.
@@ -89,6 +97,8 @@ Fact thirty four: One of the strangest planets of all circles two dead stars. It
 Fact thirty five: The Hubble Space Telescope helped confirm that planet in two thousand and three, and its age is astonishing. It is thought to be about twelve point seven billion years old. That is almost three times the age of the Earth, and not so very much younger than the universe itself. It formed when the galaxy was young, and it has been circling quietly ever since.
 
 Fact thirty six: So when you picture another world, you need not picture a single sun overhead. There may be skies with two suns, or with a dim, dead star and a faint white ember. The galaxy is old, and very large, and it seems to have tried almost every arrangement it could think of.
+
+Picture, for a moment, an evening under two suns. The first one touches the horizon, and the sky turns gold. The shadows stretch out long and soft across the clouds. Then, a little later, the second sun follows it down, and the gold turns to orange, then to rose, then to a deep and quiet blue. And then, at last, the night comes, and the stars appear, one by one. It would be a slow and lovely thing to watch. And then, just like here, the world would settle, and rest, and wait for morning.
 
 ## The TRAPPIST One Family
 
@@ -106,6 +116,8 @@ Fact forty two: Then Webb turned to TRAPPIST one e, one of the planets in the wa
 
 Fact forty three: So the question of TRAPPIST one e is still open. Astronomers plan to watch it pass in front of its star many more times, about twenty in all, gathering a little more light each time. It is a slow, patient kind of looking. Somewhere in that faint light is the answer, waiting to be gently teased out.
 
+If you stood on one of the TRAPPIST one worlds, the sky might hold its brothers and sisters. Other planets, close enough to look like small moons, drifting slowly across the dim red sky. Some nights, two or three of them might hang there together, quietly, keeping their rhythm. Their small dim star would glow a soft deep red, more like an ember than a sun. It would be a calm, warm, gentle light, the kind of light you might fall asleep beside. Let that soft red glow fill your mind for a moment, and then let it fade.
+
 ## Nearby Neighbours
 
 Fact forty four: The closest star to the Sun is a small red dwarf called Proxima Centauri. And it has a planet in its warm zone. Proxima b was announced in two thousand and sixteen. It has at least about the mass of Earth, and its whole year lasts only about eleven days. It is the nearest known planet beyond our solar system.
@@ -117,6 +129,8 @@ Fact forty six: Proxima has a second, smaller planet too, called Proxima d, anno
 Fact forty seven: A little farther away, about six light years from us, is Barnard's Star. It is the closest single star to the Sun, one without any stellar companion. For a long time, astronomers wondered whether it had planets, and searched it again and again. In two thousand and twenty four, they confirmed one. And in two thousand and twenty five, they confirmed three more.
 
 Fact forty eight: All four of Barnard's Star's planets are small and rocky, each with less than about a third of the mass of Earth. They circle very close to their dim star, too close to be in its warm zone. They are probably hot, bare little worlds. But they are our neighbours, and it is lovely to know they are there, keeping their quiet orbits, just next door.
+
+It is a comforting thought, that our neighbourhood is not empty. Out past the edge of our solar system, around the closest stars, there are other worlds, small and quiet, going about their slow business. Proxima's planets, circling their restless little star. Barnard's Star, with its four tiny rocky worlds, close and warm. They are far away by any human measure, but in the vastness of the galaxy they are just next door. Like the lights of a few houses down the road, seen from your window late at night. You do not need to visit them. It is enough to know that they are there.
 
 ## Rogue Planets
 
@@ -134,6 +148,8 @@ Fact fifty four: Since then, other astronomers have taken a careful second look.
 
 Fact fifty five: NASA's Nancy Grace Roman Space Telescope, due to launch by May two thousand and twenty seven, is expected to search for rogue planets using microlensing. One study estimates it could find hundreds of them, including around four hundred worlds about the mass of Earth. A whole hidden population, waiting to flicker briefly into view.
 
+There is something peaceful about a rogue planet, too, if you think about it gently. No sunrise to wake it. No seasons to hurry it along. Just a long, slow drift through the quiet between the stars, for millions and millions of years. Its surface would be cold and still, and its sky would always be full of stars, never washed away by daylight. Let yourself drift a little, too, now. Not lost, just floating, unhurried, with nowhere you need to be. The galaxy is very large, and very old, and it is in no hurry at all.
+
 ## Water Worlds
 
 Fact fifty six: Some planets seem to be too light to be made only of rock, and too small to be made of gas. One possible answer is water. Lots of it. Worlds that might be wrapped in a deep global ocean, or in thick layers of ice. Astronomers call them water worlds, and they may be one of the most common kinds of planet we have never seen up close.
@@ -148,6 +164,8 @@ Fact sixty: That hint was weak, below the level scientists usually need to call 
 
 Fact sixty one: Even so, it is remarkable that we can ask these questions at all. We are reading the skies of worlds many light years away, from the faint starlight that filters through their air. A generation ago, we did not know if there were any planets around other stars. Now we are carefully, patiently, wondering what their oceans are like.
 
+Imagine the sound of an ocean that no one has ever heard. Waves rolling across a world with no shore at all, under a dim red sun, or beneath a great sheet of ice. Slow, deep swells, rising and falling, for millions of years, with no one there to listen. Let that slow rhythm become your breathing now. In, like a long wave rising. Out, like the wave sinking back down. In, and out. Rising, and falling. Somewhere far away, a quiet ocean is doing just the same, under a sky we have only begun to read.
+
 ## Recent Discoveries
 
 Fact sixty two: In two thousand and twenty five, the James Webb Space Telescope photographed a planet that no one had known about before. It was the first planet Webb discovered by taking its picture directly. It is called TWA seven b. It circles a young star, nestled inside a wide, dusty disk, and it is about as heavy as Saturn. That makes it the lightest planet anyone has ever photographed directly.
@@ -159,6 +177,8 @@ Fact sixty four: About sixty three light years away is a famous young star calle
 Fact sixty five: That new planet, Beta Pictoris d, was not spotted as a dot of light at first. It was found by its chemistry. In the starlight, there were faint fingerprints of methane, carbon monoxide and water that belonged to something else, something moving in its own orbit. It is at least about twice the mass of Jupiter, and it circles far out, perhaps more than thirty times Earth's distance from the Sun.
 
 Fact sixty six: With that discovery, Beta Pictoris became only the second star system known to have at least three planets that we can actually see in images. A small, young family of giants, still glowing from their birth, around a star we have been watching for most of a lifetime. It is a reminder that even the best known places in the sky can still hold quiet surprises.
+
+Every year, the list of worlds grows a little longer. Somewhere tonight, a telescope is quietly gathering starlight, and in that light there may be a planet no one has ever known. Someone will look at the data tomorrow, or next week, or next year, and they will see a tiny pattern that was not there before, and they will smile. Discoveries do not always come with fanfare. Often they arrive softly, as a faint smudge, or a gentle dip in starlight. Like a thought that drifts in just as you are falling asleep.
 
 ## Still Unexplained
 
@@ -173,6 +193,8 @@ Fact seventy: There is another empty region, close to stars. Planets the size of
 Fact seventy one: And there may be a mystery much closer to home. In two thousand and sixteen, two astronomers, Konstantin Batygin and Michael Brown, noticed that several small, icy objects far beyond Neptune have oddly lined up orbits. They suggested that an unseen planet, perhaps around ten times the mass of Earth, might be shepherding them, far out in the dark.
 
 Fact seventy two: That planet, if it exists, has been nicknamed Planet Nine. No one has seen it. Some astronomers think the lined up orbits might just be chance, or a trick of where telescopes happened to look. So for now it is only an idea. But it is a lovely thought, that our own solar system might still be hiding a world we have never seen.
+
+It is all right not to know. Science is full of open questions, and that is one of its quiet pleasures. There will always be more to wonder about. More worlds, more puzzles, more slow and patient looking. You do not need to solve any of them tonight. Let the questions float gently, like small lights in the dark, without needing an answer. They will still be there tomorrow, and the day after, waiting patiently for someone to come along and look a little closer.
 
 ## Drifting Off
 

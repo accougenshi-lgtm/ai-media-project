@@ -14,6 +14,9 @@ PRESETS = {
     # sleep: same dark timbre, softened: slower, gentle pitch drop, no grit, warm low-mids, airy top rolled off
     "dark_soft": dict(mix={"am_onyx": .7, "am_fenrir": .3}, speed=.84, semis=-1.5,
                    fx="equalizer=f=200:t=q:w=1:g=2,highshelf=f=6000:g=-5,acompressor=threshold=-22dB:ratio=2:attack=20:release=200"),
+    # slower sleep variant (EP009+): ~120 wpm instead of ~139 with dark_soft
+    "dark_sleep": dict(mix={"am_onyx": .7, "am_fenrir": .3}, speed=.76, semis=-1.5,
+                   fx="equalizer=f=200:t=q:w=1:g=2,highshelf=f=6000:g=-5,acompressor=threshold=-22dB:ratio=2:attack=20:release=200"),
     "george_plus": dict(mix={"bm_george": 1.0}, speed=.97, semis=-0.5,
                    fx="acompressor=threshold=-18dB:ratio=2.5:attack=5:release=80"),
 }
