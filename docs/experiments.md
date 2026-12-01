@@ -118,3 +118,12 @@ Format per day: date · what changed · numbers (48h / 7d) · lesson · next cha
 - Today's work: EP009 sleep script (now ~3,100 words, ch 1–7; target ~13K). Next: ch 8 Neighbours, ch 9 Rogue planets (needs sourcing), ch 10 Water worlds.
 - Test running: story hook (EP011–013) vs fact-first (EP007/008/010). Score at 72 h with a Studio screenshot.
 - 2026-12-01 02:23 UTC (20:23 CT) daily check: 13 subs, 10,815 views (no change since 16:53 UTC; probably count lag), 17 videos (EP011 went public at 15:30 CT). EP012/EP013 are scheduled for Tue; the EP014 draft is waiting for publish after the 08:00 UTC cap reset.
+
+## 2026-12-01 11 AM strategy
+- vidiq_user_channels 16:54 UTC: **13 subs, 10,964 views, 18 videos** (EP012 went public at 09:30 CT). vs 11-30 16:53: +149 views/24 h, +0 subs. That's the slowest day yet, despite 3 uploads in 24 h (EP010, EP011, EP012).
+  - So the earlier "more uploads = more views" reading does not hold: 11-27→28 got +2,864 with 3 uploads, while this window got +149 with 3. Per-video data is needed to explain it (likely one earlier Short got a feed push and then decayed). Insufficient data to conclude.
+- Underperforming: overall view velocity. Weakness: still blind per video (no Studio access, 0 credits until 12-22). **Fix:** owner screenshot of Studio → Content (last 7 days), or wait for credits on 12-22.
+- Today's production:
+  1. EP009 sleep v2 (render at 54.6 min: slower voice + reflections). Still short of the 60-min rule, so I'm adding ~600 more reflective words in 5 chapters and re-rendering only those.
+  2. EP014 (Rhode Island, fact-first control) is still waiting for publish approval.
+- Variable under test: hook style (story EP011–013 vs fact-first EP014 + EP007/008/010).
