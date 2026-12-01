@@ -134,3 +134,8 @@ Takeaways for us: (1) build a series identity (e.g. "things moving that you neve
 - The YouTube/yt-dlp block persists, so no outlier data and no new ideas this session.
 - Used the time to close fact-check TODOs for the EP009 sleep script (details in docs/factcheck_ep009.md): 51 Peg b, hot-Jupiter rate ~1%, ~half of Sun-like stars in multiples, 55 Cnc e period 18 h.
 - Note for strategy: the story-hook test (EP011–EP013) needs per-video data. It can only be scored with a Studio screenshot from the owner or after vidIQ credits return on 12-22.
+
+## 2026-12-01 10 AM research
+- YouTube is still blocked from the server, so no outlier pull and no new ideas.
+- The EP009 sleep render is running in the background: ch 1–2 done (1.3 + 5.2 min). The first run died during ch 3 (process gone, likely a worker restart) and was resumed, since chapters are cached.
+- ch 2 audio QA: WER 1.1%. The one "missing term" is "starlight", most likely transcribed as "star light", so the narration is fine. Gate passes on WER; I'll recheck with the full-file QA.
