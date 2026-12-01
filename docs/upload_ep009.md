@@ -1,7 +1,7 @@
 # EP009 upload sheet (sleep)
 Title: Planets That Shouldn't Exist 🌌 Calm Exoplanet Facts to Fall Asleep To
 Slot: next free 21:00 CT sleep slot after the vidIQ cap allows (≥1 day after the last sleep video)
-File: output/ep009_final.mp4 (61 min, incl. 60 s fade-out tail) · Thumbnail: output/ep009_thumb.jpg (update "38 min" → "1 hour")
+File: output/ep009_final.mp4 (60.8 min, incl. 60 s fade-out tail) · Thumbnail: output/ep009_thumb.jpg (updated to "1 hour")
 
 Description:
 Drift off to the strangest worlds astronomers have ever found: planets of lava and glass, worlds with two suns, puffy planets as light as clouds, and lonely planets with no star at all. Calm narration, slow pacing, no music spikes. You don't need to remember any of it.
