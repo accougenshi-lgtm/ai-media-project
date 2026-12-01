@@ -125,3 +125,10 @@ Built in chunks; every fact used in the script must have a row here. Status: cha
 | Hot Neptune desert: Neptune-size planets scarce at periods < ~3 days | Scientific American (same) | |
 | Batygin & Brown 2016: clustered orbits of distant Kuiper belt objects; planet ≳10 M⊕ proposed | arXiv:1601.05438 ; NASA astrobiology https://astrobiology.nasa.gov/news/caltech-researchers-find-evidence-of-a-real-ninth-planet/ | "perhaps around ten times" |
 | Not observed; some argue chance/observation bias | NASA Planet X page https://science.nasa.gov/solar-system/planet-x ; Physics Today https://physicstoday.aip.org/quick-study/the-planet-nine-hypothesis | |
+
+## Ch 11: Recent Discoveries (sourcing started 2026-12-01; not written yet)
+| Candidate | Source | Status |
+|---|---|---|
+| TWA 7 b (2025): JWST's first planet discovered by direct imaging; ~0.3 M_J (about 100 Earth masses, Saturn-like), the lightest planet ever directly imaged, in the debris disk of the young star TWA 7, ~111 ly | CNRS https://www.cnrs.fr/en/press/james-webb-space-telescope-discovers-its-first-exoplanet ; Smithsonian https://www.smithsonianmag.com/smart-news/james-webb-space-telescope-reveals-its-first-direct-image-discovery-of-an-exoplanet-180986886/ ; Space.com | usable (confirm the 111 ly figure on CNRS) |
+| Beta Pictoris d (2026, NASA): a third giant planet found with JWST NIRSpec via atmospheric chemistry; only the second system with ≥3 imaged planets | NASA https://science.nasa.gov/missions/webb/nasas-webb-discovers-hidden-planet-in-famous-star-system/ | usable: open the NASA page before scripting |
+| Epsilon Indi Ab (2026): cold super-Jupiter imaged by JWST MIRI; less ammonia than models predict, possibly thick clouds | ScienceDaily 2026-04 https://www.sciencedaily.com/releases/2026/04/260422044618.htm ; TechTimes 2026-05 | needs a primary source (MPIA / ApJL) |
