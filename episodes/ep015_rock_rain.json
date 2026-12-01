@@ -1,0 +1,58 @@
+{
+ "key": "D",
+ "loop": true,
+ "beats": [
+  {
+   "text": "There is a planet where it rains rock.",
+   "header": "K2-141b (illustration)",
+   "bg": {
+    "nasa": "PIA20068"
+   },
+   "sfx": "impact"
+  },
+  {
+   "text": "About two thirds of this planet sits in permanent daylight, so hot that the rock itself turns to vapour.",
+   "header": "K2-141b · ≈ 2/3 always day",
+   "bg": {
+    "nasa": "PIA23130"
+   },
+   "anchor": "no sunset, ever",
+   "sfx": "whoosh"
+  },
+  {
+   "text": "Winds faster than five thousand kilometres an hour carry that rock vapour to the night side.",
+   "header": "> 5,000 km/h winds",
+   "bg": {
+    "nasa": "PIA22069"
+   },
+   "anchor": "about four times the speed of sound",
+   "counter": {
+    "to": 5000,
+    "word": "thousand"
+   },
+   "sfx": "impact"
+  },
+  {
+   "text": "There it cools, and falls back down as rocky rain, into an ocean of magma.",
+   "header": "Rock rain · magma ocean (illustration)",
+   "bg": {
+    "nasa": "PIA20068"
+   }
+  },
+  {
+   "text": "Then the lava flows back to the dayside, and it all begins again. Earth's water cycle, made of stone.",
+   "header": "A water cycle, but rock",
+   "bg": {
+    "nasa": "PIA23130"
+   }
+  },
+  {
+   "text": "Scientists predicted this weather with a computer model, and telescopes like Webb may be able to test it, so remember",
+   "header": "Nguyen et al. 2020 · a forecast, not a photo",
+   "bg": {
+    "nasa": "PIA22069"
+   },
+   "anchor": "a prediction, still to be checked"
+  }
+ ]
+}

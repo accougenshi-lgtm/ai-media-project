@@ -157,5 +157,29 @@
   "used_in": "EP014",
   "source": "https://images.nasa.gov/details/iss074e0209280",
   "license": "NASA, public domain; fetched 2026-11-30"
+ },
+ {
+  "file": "assets/cache/PIA20068.jpg",
+  "nasa_id": "PIA20068",
+  "title": "Hot-Lava World Illustration",
+  "used_in": "EP015",
+  "source": "https://images.nasa.gov/details/PIA20068",
+  "license": "NASA/JPL-Caltech, public domain; fetched 2026-12-01"
+ },
+ {
+  "file": "assets/cache/PIA23130.jpg",
+  "nasa_id": "PIA23130",
+  "title": "Rare Glimpse of the Surface of a Rocky World (Illustration)",
+  "used_in": "EP015",
+  "source": "https://images.nasa.gov/details/PIA23130",
+  "license": "NASA/JPL-Caltech, public domain; fetched 2026-12-01"
+ },
+ {
+  "file": "assets/cache/PIA22069.jpg",
+  "nasa_id": "PIA22069",
+  "title": "55 Cancri e with Atmosphere (Artist's Concept)",
+  "used_in": "EP015",
+  "source": "https://images.nasa.gov/details/PIA22069",
+  "license": "NASA/JPL-Caltech, public domain; fetched 2026-12-01"
  }
 ]
