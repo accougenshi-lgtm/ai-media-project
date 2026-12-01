@@ -102,6 +102,8 @@ Fact thirty six: So when you picture another world, you need not picture a singl
 
 Picture, for a moment, an evening under two suns. The first one touches the horizon, and the sky turns gold. The shadows stretch out long and soft across the clouds. Then, a little later, the second sun follows it down, and the gold turns to orange, then to rose, then to a deep and quiet blue. And then, at last, the night comes, and the stars appear, one by one. It would be a slow and lovely thing to watch. And then, just like here, the world would settle, and rest, and wait for morning.
 
+Even in our own sky, every star you see is a sun. Some of them are single, like ours. Some are pairs, or threes, circling each other so closely that they look like one point of light. Each one with its own long story, and perhaps its own quiet family of worlds. When you next look up on a clear night, you might remember that. Every little light is a sun, shining on something, somewhere, very far away. And all of them are perfectly content to shine without us watching.
+
 ## The TRAPPIST One Family
 
 Fact thirty seven: About forty light years away is a small, cool, reddish star called TRAPPIST one. It is only about eight percent of the mass of our Sun, barely large enough to be a star at all. And in two thousand and seventeen, astronomers announced that it has seven planets, all roughly the size of Earth.
@@ -203,6 +205,8 @@ Fact seventy one: And there may be a mystery much closer to home. In two thousan
 Fact seventy two: That planet, if it exists, has been nicknamed Planet Nine. No one has seen it. Some astronomers think the lined up orbits might just be chance, or a trick of where telescopes happened to look. So for now it is only an idea. But it is a lovely thought, that our own solar system might still be hiding a world we have never seen.
 
 It is all right not to know. Science is full of open questions, and that is one of its quiet pleasures. There will always be more to wonder about. More worlds, more puzzles, more slow and patient looking. You do not need to solve any of them tonight. Let the questions float gently, like small lights in the dark, without needing an answer. They will still be there tomorrow, and the day after, waiting patiently for someone to come along and look a little closer.
+
+So many mysteries, and all of them can wait. The radius valley will still be there tomorrow. The empty desert near the stars will still be empty. And if there is a quiet planet hiding far beyond Neptune, it will keep circling, slowly, in the cold and the dark, whether anyone finds it this year or in a hundred years. There is no deadline in the sky. Only patience, and time, and a great deal of space. Let all the questions settle now, like dust in still air, and drift gently down.
 
 ## Drifting Off
 
