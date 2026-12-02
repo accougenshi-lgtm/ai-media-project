@@ -89,4 +89,4 @@ Fill the earliest open slot from `schedule.py need 2`; the steps below apply to 
 
 ## Studying other videos
 - Owner-shared files: `python3 pipeline/study_video.py <file|url> <slug> ["focus"]` writes research/studies/<slug>.md (transcript, hook, cut rate, loudness, contact sheet). Fill in Takeaways, then log any test in docs/experiments.md.
-- YouTube URLs fail from this server (bot check). Use vidIQ transcript/watch only when credits allow (after 12-22).
+- YouTube URLs: the same command sends the link to Gemini (free tier, key injected by the environment proxy; no env var needed) and writes a scene/hook/pacing breakdown. Gemini's output is research input, never a fact source. Public videos only. If all models return 503, retry later.

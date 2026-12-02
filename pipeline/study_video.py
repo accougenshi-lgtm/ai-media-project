@@ -1,11 +1,42 @@
 """Watch a video and write a study note: transcript, hook, pacing (scene cuts), loudness, contact sheet.
   python3 pipeline/study_video.py <file.mp4 | URL> <slug> ["what to look for"]
-URL inputs are fetched with yt-dlp (works only for hosts the environment allows).
+YouTube URLs are watched by Gemini (key injected by the environment's network proxy; free tier, public videos only).
+Other URLs are fetched with yt-dlp (works only for hosts the environment allows).
 Output: research/studies/<slug>.md + research/studies/<slug>_sheet.jpg. The media itself is not committed."""
 import sys, re, json, subprocess, pathlib, tempfile, datetime
 import soundfile as sf
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "research" / "studies"
+
+GEMINI = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
+MODELS = ["gemini-3.5-flash", "gemini-flash-latest", "gemini-3.8-flash"]   # first that answers wins (503 = busy)
+ASK = ("Watch this whole video. Use markdown with these sections. 1) Hook: exactly what is shown and said in the first 3 seconds. "
+       "2) Structure: timestamped beats. 3) Pacing: approximate number of visual cuts and the longest shot. "
+       "4) Visual style and on-screen text. 5) Audio: voice style, music, sound effects. 6) Retention tricks (open loops, reveals, loops). "
+       "7) The title/topic angle and why it likely works. Only describe what you actually see and hear; say 'unclear' rather than guess.")
+
+def gemini_watch(url, focus=""):
+    import urllib.request, urllib.error
+    q = ASK + (f" Extra focus: {focus}" if focus else "")
+    body = {"messages": [{"role": "user", "content": [{"type": "text", "text": q}, {"type": "image_url", "image_url": {"url": url}}]}]}
+    for m in MODELS:
+        req = urllib.request.Request(GEMINI, json.dumps({**body, "model": m}).encode(),
+                                     {"Content-Type": "application/json", "Authorization": "Bearer proxy-injected"})
+        try:
+            with urllib.request.urlopen(req, timeout=300) as r: return m, json.load(r)["choices"][0]["message"]["content"]
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 503, 404): continue
+            raise
+    sys.exit("all Gemini models busy or unavailable; try later")
+
+def study_youtube(url, slug, focus=""):
+    OUT.mkdir(parents=True, exist_ok=True)
+    m, txt = gemini_watch(url, focus)
+    p = OUT / f"{slug}.md"
+    p.write_text(f"# Study: {slug}\nSource: {url} · watched by {m} (Gemini) on {datetime.date.today()}\n"
+                 f"{'Focus: ' + focus if focus else ''}\n\n> Gemini's description is research input, not a source: verify anything before it goes in a script.\n\n"
+                 f"{txt}\n\n## Takeaways for our channel\n- \n")
+    print(p)
 
 def run(*a): return subprocess.run(a, capture_output=True, text=True)
 
@@ -49,4 +80,6 @@ def study(src, slug, focus=""):
     p = OUT / f"{slug}.md"; p.write_text("\n".join(l for l in md if l is not None) + "\n"); print(p)
 
 if __name__ == "__main__":
-    study(sys.argv[1], sys.argv[2], sys.argv[3] if len(sys.argv) > 3 else "")
+    a = sys.argv[1:]; focus = a[2] if len(a) > 2 else ""
+    if re.match(r"https?://(www\.|m\.)?(youtube\.com|youtu\.be)/", a[0]): study_youtube(a[0], a[1], focus)
+    else: study(a[0], a[1], focus)
