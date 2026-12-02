@@ -40,3 +40,4 @@ Weakest areas: **animation and visual quality**, then **audio** (no SFX/music in
 3. **Sound design:** synthesized whooshes, impact hits, a subtle music bed for Shorts (original, generated with ffmpeg).
 4. **Brand element:** one recurring visual signature (an "amber measuring line" that draws the key number every video).
 5. Paid AI video (Higgsfield has 8 free credits ≈ 1 clip): only with the owner's OK, and only if a test clip clearly beats Blender.
+- Drip-feed (Paddy Galloway study, 12-02): each Short beat carries one idea in ≤ ~20 spoken words; split longer beats. Titles use our real, non-round derived numbers where possible.
