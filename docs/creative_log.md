@@ -26,4 +26,4 @@
 | 2026-12-02 | EP015 There's a Planet Where It Rains Rock (rqiacVYvFWo, sched 12-02 15:30) | fact-first arm; rebuilt after a failed clip_short attempt | owner approved publish 12-02 |
 | 2026-12-02 | EP016 She Was Told Her Discovery Was Impossible (CsxoyFpgkf0, sched 12-03 09:30) | story hook on a proven topic (Sun); agency + mystery, no stakes | owner approved publish 12-02 |
 | 2026-12-02 | EP017 This Blue Planet May Rain Glass Sideways (gHRWuPzQyQM, sched 12-03 15:30) | fact-first; agency + mystery | owner approved publish 12-02 |
-| 2026-12-02 | EP018 This Star Could Explode Any Night (draft 3f66d257, for 12-04 09:30) | outlier-question pivot; agency + stakes + mystery; self-made star/dust/supernova plates + NASA STS-54 Orion | waiting for owner publish approval |
+| 2026-12-02 | EP018 This Star Could Explode Any Night (N5V6r-a0GNs, sched 12-04 09:30) | outlier-question pivot; agency + stakes + mystery; self-made star/dust/supernova plates + NASA STS-54 Orion | owner approved publish 12-02 |
