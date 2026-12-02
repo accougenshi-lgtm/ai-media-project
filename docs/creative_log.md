@@ -24,3 +24,5 @@
 | 2026-12-02 | EP009 Planets That Shouldn't Exist, sleep 60.8 min (wDcqygmDoSU, sched 12-01 21:00) | slower dark_sleep voice (114 wpm), 3.2 s paragraph pauses | owner approved publish 12-02 00:07 UTC |
 | 2026-12-02 | EP014 Every Human Alive Fits Inside Rhode Island (5VKzR9mUJWE, sched 12-02 09:30) | fact-first arm of the story-hook test | owner approved publish 12-02 |
 | 2026-12-02 | EP015 There's a Planet Where It Rains Rock (rqiacVYvFWo, sched 12-02 15:30) | fact-first arm; rebuilt after a failed clip_short attempt | owner approved publish 12-02 |
+| 2026-12-02 | EP016 She Was Told Her Discovery Was Impossible (CsxoyFpgkf0, sched 12-03 09:30) | story hook on a proven topic (Sun); agency + mystery, no stakes | owner approved publish 12-02 |
+| 2026-12-02 | EP017 This Blue Planet May Rain Glass Sideways (gHRWuPzQyQM, sched 12-03 15:30) | fact-first; agency + mystery | owner approved publish 12-02 |
