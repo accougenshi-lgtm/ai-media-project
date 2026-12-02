@@ -152,3 +152,8 @@ Realtime: 1,545 views in 48 h. The top row is EP013 story-hook "He Begged NASA t
 3. "[Familiar thing] Is [doing something alarming]" ("The Moon Is Leaving Us", "The Sun Loses 4 Million Tonnes").
 
 All of the top 5 use one concrete, huge, specific number or claim. Space and Voyager topics recur, so they're proven in-niche topics for pivots. EP016 (Sun fuel) is already a pivot of the Sun clip.
+- 2026-12-02 (owner screenshots, ~01:23 local on 12-02; research/screenshots/studio_2026-12-02_*.png):
+  - EP013 story "He Begged NASA to Turn Voyager Around…": 1,253 views at 9 h, 32 likes. Studio: "463 more views than usual".
+  - EP010 fact-first "Voyager 1 Is Now One Light-Day From Earth": 119 views at 1 day, 3 likes. Avg watched 28 s; Studio: "more than usual".
+  - EP011 story "They Blamed the Pigeons…": 130 views at 1 day, 4 likes.
+  **Same topic, different hook:** Voyager story 1,253 vs Voyager fact-first 119, about 10x. That is the cleanest comparison so far, since the topic is held constant. But story-hook EP011 (pigeons) only got 130, so the story format alone doesn't guarantee a hit; topic plus story together seem to matter. Still missing EP012 (Little Green Men) and the later fact-first EP014/EP015. Interim conclusion: keep story hooks for proven topics (Voyager, Sun, black holes, asteroids). Final score after EP016 (story, Sun topic) and EP014/15 have 72 h.
