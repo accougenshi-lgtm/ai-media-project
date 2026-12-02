@@ -21,3 +21,6 @@
 | 2026-11-30 | EP011 They Blamed the Pigeons (p5Gk3YuB9vk, sched 11-30 15:30) | story-hook test #1; self-made CMB illustration | owner approved publish 11-30 |
 | 2026-11-30 | EP012 Little Green Men (05BUmPXWf0A, sched 12-01 09:30) | story-hook test #2 | owner approved publish 11-30 |
 | 2026-11-30 | EP013 Turn Voyager Around (HgB9plv1z8s, sched 12-01 15:30) | story-hook test #3 | owner approved publish 11-30 |
+| 2026-12-02 | EP009 Planets That Shouldn't Exist, sleep 60.8 min (wDcqygmDoSU, sched 12-01 21:00) | slower dark_sleep voice (114 wpm), 3.2 s paragraph pauses | owner approved publish 12-02 00:07 UTC |
+| 2026-12-02 | EP014 Every Human Alive Fits Inside Rhode Island (5VKzR9mUJWE, sched 12-02 09:30) | fact-first arm of the story-hook test | owner approved publish 12-02 |
+| 2026-12-02 | EP015 There's a Planet Where It Rains Rock (rqiacVYvFWo, sched 12-02 15:30) | fact-first arm; rebuilt after a failed clip_short attempt | owner approved publish 12-02 |
