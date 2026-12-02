@@ -157,3 +157,13 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
   - EP010 fact-first "Voyager 1 Is Now One Light-Day From Earth": 119 views at 1 day, 3 likes. Avg watched 28 s; Studio: "more than usual".
   - EP011 story "They Blamed the Pigeons…": 130 views at 1 day, 4 likes.
   **Same topic, different hook:** Voyager story 1,253 vs Voyager fact-first 119, about 10x. That is the cleanest comparison so far, since the topic is held constant. But story-hook EP011 (pigeons) only got 130, so the story format alone doesn't guarantee a hit; topic plus story together seem to matter. Still missing EP012 (Little Green Men) and the later fact-first EP014/EP015. Interim conclusion: keep story hooks for proven topics (Voyager, Sun, black holes, asteroids). Final score after EP016 (story, Sun topic) and EP014/15 have 72 h.
+- 2026-12-02 OWNER HYPOTHESIS (adopted as the working rule): Shorts win when the title has a SUBJECT you can attach feeling or mystery to, doing an ACTIVE, emotional or strange verb.
+  - Fits: "This Black Hole Has Been Humming…" (#1), "He Begged NASA…" (#2 within 9 h).
+  - Misses: "Voyager 1 Is Now One Light-Day From Earth" (a state, no action or feeling; 119 views).
+  - Pigeons (130) is an unclear case: "They blamed" is an action, but on a weak subject.
+  - Rule for new titles: subject (a person, or a thing given agency) + active verb with emotion or mystery + a concrete detail.
+  - Check queued titles: EP016 "She Was Told Her Discovery Was Impossible" fits (person + emotional conflict). EP017 "This Blue Planet May Rain Glass Sideways" is partial (a thing doing something strange).
+- 2026-12-02 long-form data (Studio, last 28 d): 144 views, 2.7K thumbnail impressions.
+  - "100 Quiet Facts About the Universe": 74 views. "Moon Facts to Fall Asleep To": 70.
+  - Traffic: suggested 39.6%, browse 38.9%, channel pages 10.4%.
+  - Sleep videos come mainly from suggested and browse, so thumbnails and titles matter most there.
