@@ -86,3 +86,7 @@ Fill the earliest open slot from `schedule.py need 2`; the steps below apply to 
 - `getBrandSettings` may wrongly say "no network connected"; `getBestTimeToPostByNetwork` works.
 - Best-time data (2026-11-25, likely platform-wide benchmark, not our channel): weekday peaks ~10:00 and ~16:00 CT, weekends ~40-50% lower.
   Our 09:30/15:30 slots sit just before the peaks: keep them.
+
+## Studying other videos
+- Owner-shared files: `python3 pipeline/study_video.py <file|url> <slug> ["focus"]` writes research/studies/<slug>.md (transcript, hook, cut rate, loudness, contact sheet). Fill in Takeaways, then log any test in docs/experiments.md.
+- YouTube URLs fail from this server (bot check). Use vidIQ transcript/watch only when credits allow (after 12-22).

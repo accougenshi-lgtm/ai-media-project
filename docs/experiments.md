@@ -128,3 +128,4 @@ Format per day: date · what changed · numbers (48h / 7d) · lesson · next cha
   2. EP014 (Rhode Island, fact-first control) is still waiting for publish approval.
 - Variable under test: hook style (story EP011–013 vs fact-first EP014 + EP007/008/010).
 - 2026-12-01: EP016 added to the story-hook arm (Payne → Sun fuel), slot Thu 12-03 09:30. Arm now EP011, EP012, EP013, EP016 vs fact-first EP007, EP008, EP010, EP014, EP015. Score ~72 h after the last one goes live.
+- 2026-12-02: PLANNED (from owner-shared 'copy or pivot' video): next original Short pivots on the top in-niche outlier question (same question wording, our own answer, math and visuals). One variable: topic source. Score vs channel median at 72 h.
