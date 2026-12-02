@@ -129,3 +129,6 @@ Format per day: date · what changed · numbers (48h / 7d) · lesson · next cha
 - Variable under test: hook style (story EP011–013 vs fact-first EP014 + EP007/008/010).
 - 2026-12-01: EP016 added to the story-hook arm (Payne → Sun fuel), slot Thu 12-03 09:30. Arm now EP011, EP012, EP013, EP016 vs fact-first EP007, EP008, EP010, EP014, EP015. Score ~72 h after the last one goes live.
 - 2026-12-02: PLANNED (from owner-shared 'copy or pivot' video): next original Short pivots on the top in-niche outlier question (same question wording, our own answer, math and visuals). One variable: topic source. Score vs channel median at 72 h.
+- 2026-12-02 CANDIDATES (from the Paddy Galloway study, research/studies/paddy_trahan_penny.md), one at a time after the topic-source test:
+  A) one foreshadowing line mid-Short vs none;
+  B) a 1-second channel sound sting at a fixed point in every Short (familiarity) vs none.
