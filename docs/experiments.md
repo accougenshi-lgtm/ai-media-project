@@ -167,3 +167,4 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
   - "100 Quiet Facts About the Universe": 74 views. "Moon Facts to Fall Asleep To": 70.
   - Traffic: suggested 39.6%, browse 38.9%, channel pages 10.4%.
   - Sleep videos come mainly from suggested and browse, so thumbnails and titles matter most there.
+- 2026-12-02 EP018 Betelgeuse "This Star Could Explode Any Night 💥" (draft for Fri 12-04 09:30). Variable: topic source = top in-niche outlier question ("Why is NASA Worried About Betelgeuse Explosion?", 1.3M). Title scores agency (explode) + stakes (our night sky) + mystery (when?), and the video answers honestly (≈100,000 yr, harmless). Score vs channel median at 72 h.

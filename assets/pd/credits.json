@@ -181,5 +181,37 @@
   "used_in": "EP015",
   "source": "https://images.nasa.gov/details/PIA22069",
   "license": "NASA/JPL-Caltech, public domain; fetched 2026-12-01"
+ },
+ {
+  "file": "assets/cache/sts054-97-018.jpg",
+  "nasa_id": "sts054-97-018",
+  "title": "STS-54 astronomical observation of the constellation Orion",
+  "used_in": "EP018",
+  "source": "https://images.nasa.gov/details/sts054-97-018",
+  "license": "NASA JSC astronaut photo, public domain; fetched 2026-12-02"
+ },
+ {
+  "file": "assets/pd/ep018_orion_sts054.png",
+  "title": "Orion plate (background-subtracted/brightened from sts054-97-018)",
+  "used_in": "EP018",
+  "license": "derived from public-domain NASA photo; edits self-made 2026-12-02"
+ },
+ {
+  "file": "assets/pd/ep018_orion_supernova.png",
+  "title": "Betelgeuse supernova illustration on the Orion plate",
+  "used_in": "EP018",
+  "license": "self-made 2026-12-02 (on PD NASA photo)"
+ },
+ {
+  "file": "assets/pd/ep018_betelgeuse_star.png",
+  "title": "Red supergiant illustration",
+  "used_in": "EP018",
+  "license": "self-made procedural 2026-12-02"
+ },
+ {
+  "file": "assets/pd/ep018_betelgeuse_dim.png",
+  "title": "Great Dimming dust illustration",
+  "used_in": "EP018",
+  "license": "self-made procedural 2026-12-02"
  }
 ]

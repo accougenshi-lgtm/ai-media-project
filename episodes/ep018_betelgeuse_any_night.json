@@ -1,0 +1,66 @@
+{
+ "key": "C",
+ "loop": true,
+ "beats": [
+  {
+   "text": "Find the orange star in Orion tonight. It's dying, and it could explode on any night.",
+   "header": "Betelgeuse · Orion",
+   "bg": {
+    "file": "assets/pd/ep018_orion_sts054.png"
+   },
+   "sfx": "impact"
+  },
+  {
+   "text": "Its name is Betelgeuse. Put it where our Sun is, and its surface would reach past the orbit of Mars.",
+   "header": "Red supergiant · ~750× the Sun's radius",
+   "bg": {
+    "file": "assets/pd/ep018_betelgeuse_star.png"
+   },
+   "sfx": "whoosh"
+  },
+  {
+   "text": "In 2019 it suddenly faded so much that people asked if the end had already started.",
+   "header": "The Great Dimming · 2019–20 (illustration)",
+   "bg": {
+    "file": "assets/pd/ep018_betelgeuse_dim.png"
+   },
+   "anchor": "the Great Dimming"
+  },
+  {
+   "text": "Hubble found the answer. The star blasted out a huge cloud of hot gas that cooled into dust and blocked its light.",
+   "header": "Hubble: surface mass ejection → dust",
+   "bg": {
+    "paint": "nebula"
+   },
+   "sfx": "impact"
+  },
+  {
+   "text": "So when will it blow? Most likely within the next hundred thousand years. Tonight is unlikely, but possible.",
+   "header": "≈ 100,000 years left (best estimate)",
+   "bg": {
+    "paint": "deepfield"
+   },
+   "anchor": "a blink of an eye for a star",
+   "counter": {
+    "to": 100000,
+    "word": "thousand"
+   }
+  },
+  {
+   "text": "When it does, it will shine about as bright as a half Moon, bright enough to see in daylight for months.",
+   "header": "≈ half-Moon brightness (illustration)",
+   "bg": {
+    "file": "assets/pd/ep018_orion_supernova.png"
+   },
+   "sfx": "impact"
+  },
+  {
+   "text": "And it can't hurt us. It's at least five hundred light-years away, so the light you see tonight left it centuries ago, so",
+   "header": "≈ 500–700 light-years · too far to harm us",
+   "bg": {
+    "file": "assets/pd/ep018_orion_sts054.png"
+   },
+   "anchor": "light that left before you were born"
+  }
+ ]
+}
