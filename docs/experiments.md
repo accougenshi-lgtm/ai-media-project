@@ -133,3 +133,22 @@ Format per day: date · what changed · numbers (48h / 7d) · lesson · next cha
   A) one foreshadowing line mid-Short vs none;
   B) a 1-second channel sound sting at a fixed point in every Short (familiarity) vs none.
 - 2026-12-02 CANDIDATE C (Paddy/Beluga study): Short titles ≤35 characters vs our usual 40–45. CANDIDATE D (title-formula study): once per-video views exist, turn the top Short's title into a formula and make 2 new episodes on it with new science each.
+
+## 2026-12-02: first per-video data (owner's Studio screenshot, research/screenshots/studio_2026-12-02.png, taken ~08:27 local on 12-02)
+Top content, views over the last 28 days:
+- EP005v2 "This Black Hole Has Been Humming for Millions of Years" (0SmO4YZxau4, 11-25): 1.5K
+- EP006 "Will an Asteroid Hit Earth in 2032?" (5xWsCf1yKso, 11-27): 1.3K
+- EP004 "The Moon Is Leaving Us" (pSZKjWZYPZM, 11-22): 1.1K
+- Clip "Voyager 1 Is 24 Billion km Away…" (ehqacZVfdMQ, 11-24): 1.1K
+- Clip "The Sun Loses 4 Million Tonnes Every Second" (Pv9H3-ND9qc, 11-26): 1.0K
+
+Realtime: 1,545 views in 48 h. The top row is EP013 story-hook "He Begged NASA to Turn Voyager…" (HgB9plv1z8s, public 12-01 15:30) at ~1.1K, in under a day.
+
+**Story-hook test, interim:** EP013 (story) reached ~1.1K within about 17 h. The fact-first winners took days to reach 1.0–1.5K. EP011 and EP012 are not visible: they aren't in the 28-day top 5, so each has under 1.0K, and the realtime list is cut off. Verdict for now: one story Short is strongly positive; the other two are unknown. Not conclusive (n=1 visible, topic confound: Voyager has already done well for us). Need a Content-tab screenshot with all Shorts for the 72 h score (~12-04).
+
+**Winning title patterns (for test D):**
+1. "This [object] Has Been [doing X] for [huge time]" (black hole humming).
+2. A Real Question with a date ("Will an Asteroid Hit Earth in 2032?").
+3. "[Familiar thing] Is [doing something alarming]" ("The Moon Is Leaving Us", "The Sun Loses 4 Million Tonnes").
+
+All of the top 5 use one concrete, huge, specific number or claim. Space and Voyager topics recur, so they're proven in-niche topics for pivots. EP016 (Sun fuel) is already a pivot of the Sun clip.
