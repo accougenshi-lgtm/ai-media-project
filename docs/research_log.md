@@ -139,3 +139,4 @@ Takeaways for us: (1) build a series identity (e.g. "things moving that you neve
 - YouTube is still blocked from the server, so no outlier pull and no new ideas.
 - The EP009 sleep render is running in the background: ch 1–2 done (1.3 + 5.2 min). The first run died during ch 3 (process gone, likely a worker restart) and was resumed, since chapters are cached.
 - ch 2 audio QA: WER 1.1%. The one "missing term" is "starlight", most likely transcribed as "star light", so the narration is fine. Gate passes on WER; I'll recheck with the full-file QA.
+- 2026-12-02 02:23 UTC block: Thu shortA/shortB are covered by EP016/EP017 (they publish 08:05 UTC after the vidIQ cap reset). Sleep slots 12-02 and 12-03 stay open: no sleep video is rendered, and a new 60-min script plus render won't fit before then. Decision: skip those two sleep slots rather than rush one. Next sleep (EP018) choose title and thumbnail concept first (Paddy: ~90% concept), then write the script.
