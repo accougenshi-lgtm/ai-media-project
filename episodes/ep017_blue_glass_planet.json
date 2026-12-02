@@ -1,0 +1,59 @@
+{
+ "key": "D",
+ "loop": true,
+ "beats": [
+  {
+   "text": "There's a deep blue planet out there where it may rain glass, sideways.",
+   "header": "HD 189733 b · 63 light-years away",
+   "bg": {
+    "paint": "icegiant"
+   },
+   "anchor": "63 light-years from Earth",
+   "sfx": "impact"
+  },
+  {
+   "text": "In 2013, the Hubble Space Telescope measured its colour. It was one of the first times anyone had seen the true colour of a planet around another star.",
+   "header": "Hubble · 2013 · first exoplanet colours",
+   "bg": {
+    "paint": "deepfield"
+   },
+   "anchor": "in 2013",
+   "sfx": "whoosh"
+  },
+  {
+   "text": "From far away it might look a bit like Earth. But that blue isn't an ocean.",
+   "header": "Blue ≠ water (painting)",
+   "bg": {
+    "paint": "icegiant"
+   }
+  },
+  {
+   "text": "It's a gas giant, a little bigger than Jupiter, orbiting so close to its star that one side is around eleven hundred degrees Celsius.",
+   "header": "Dayside ≈ 1,100 °C",
+   "bg": {
+    "paint": "icegiant"
+   },
+   "anchor": "hotter than lava",
+   "counter": {
+    "to": 1100,
+    "word": "hundred"
+   },
+   "sfx": "impact"
+  },
+  {
+   "text": "The blue comes from a hazy sky full of silicate clouds, the same stuff that glass is made of.",
+   "header": "Silicate haze → blue",
+   "bg": {
+    "paint": "deepfield"
+   }
+  },
+  {
+   "text": "And the winds there may reach about seven thousand kilometres an hour, so any glass that falls would fly sideways, and from far away, all of that just looks like a calm blue dot, so",
+   "header": "Winds ≈ 7,000 km/h",
+   "bg": {
+    "paint": "icegiant"
+   },
+   "anchor": "about 6 times the speed of sound on Earth"
+  }
+ ]
+}
