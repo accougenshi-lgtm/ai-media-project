@@ -132,3 +132,4 @@ Format per day: date · what changed · numbers (48h / 7d) · lesson · next cha
 - 2026-12-02 CANDIDATES (from the Paddy Galloway study, research/studies/paddy_trahan_penny.md), one at a time after the topic-source test:
   A) one foreshadowing line mid-Short vs none;
   B) a 1-second channel sound sting at a fixed point in every Short (familiarity) vs none.
+- 2026-12-02 CANDIDATE C (Paddy/Beluga study): Short titles ≤35 characters vs our usual 40–45. CANDIDATE D (title-formula study): once per-video views exist, turn the top Short's title into a formula and make 2 new episodes on it with new science each.
