@@ -169,3 +169,10 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
   - Sleep videos come mainly from suggested and browse, so thumbnails and titles matter most there.
 - 2026-12-02 EP018 Betelgeuse "This Star Could Explode Any Night 💥" (draft for Fri 12-04 09:30). Variable: topic source = top in-niche outlier question ("Why is NASA Worried About Betelgeuse Explosion?", 1.3M). Title scores agency (explode) + stakes (our night sky) + mystery (when?), and the video answers honestly (≈100,000 yr, harmless). Score vs channel median at 72 h.
 - 2026-12-03 EP019 superhabitable Short (draft for Fri 12-04 15:30). Variable: bold-but-true framing borrowed from the owner-shared outlier (143K). Score vs channel median at 72 h.
+
+## 2026-12-03 11 AM strategy (short: session at its context limit)
+- vidiq_user_channels (free) at 16:54 UTC: **14 subs, 14,703 views, 23 videos**. Change vs 12-01 16:54 (48 h): +1 sub, **+3,739 views (~1,870/day, about 12x the previous day's +149)**. Over this window the story-hook EP013 (Voyager, 1,253 views at 9 h) went public 12-01 PM, and EP014/EP015 went out 12-02.
+- The video count may include the scheduled-but-private EP018/EP019. Not verified, so not assumed.
+- Traction: views are clearly up again. Per-video split unknown (credits 0 until 12-22). The EP013 Voyager story Short is the likeliest driver, given its 9 h number, but that is unproven.
+- Weakness: no Short is ready for **Fri 12-05 09:30** yet, and the sleep slots have been empty since 12-01. **Fix:** a fresh session produces the Hera/DART Short (research_log 12-03) and then the EP020 sleep script.
+- No checkpoint recorded (no per-video data). Owner Studio screenshot welcome for the 72 h story-vs-fact-first score.
