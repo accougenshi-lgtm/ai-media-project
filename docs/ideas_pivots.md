@@ -2,3 +2,4 @@
 - Pattern 1, "This X Has Been … for …": "This Star Has Been Exploding for 180 Years" (Eta Carinae); "This Light Has Been Travelling for 13 Billion Years" (JWST galaxies); "This Storm Has Been Raging for 350 Years" (Great Red Spot, check the age claim).
 - Pattern 2, Real Question with a date: "Will Betelgeuse Explode in Our Lifetime?"; "Will Voyager 1 Go Silent in 2030?"; "Will the Sun Swallow Earth?" (5 billion years, with the math).
 - Pattern 3, "Familiar thing is doing something alarming": "Earth's Days Are Getting Longer"; "Mars Is Losing Its Air Right Now"; "The Milky Way Is Eating Another Galaxy".
+- Pattern 4, "better than home" (owner-shared outlier, 143K/2 wk): sleep long-form "24 Planets That May Be Better for Life Than Earth" (Schulze-Makuch 2020 superhabitable list). Short spin-off: "This Planet May Be Better for Life Than Earth" (KOI 5554.01, ~700 ly, ~6.5 Gyr old: verify the numbers in the paper before use).
