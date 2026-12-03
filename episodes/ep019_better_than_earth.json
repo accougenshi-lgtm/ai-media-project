@@ -1,0 +1,22 @@
+{
+ "key": "E",
+ "loop": true,
+ "beats": [
+  {"text": "Earth may not be the best place for life. In 2020, astronomers ranked worlds that could beat it.",
+   "header": "Superhabitable planets · 2020 study", "bg": {"paint": "earth_moon"}, "anchor": "a 2020 study", "sfx": "impact"},
+  {"text": "They searched more than four thousand known exoplanets for one thing: a home even better than ours.",
+   "header": "> 4,000 exoplanets checked", "bg": {"paint": "deepfield"}, "anchor": "worlds orbiting other stars",
+   "counter": {"to": 4000, "word": "thousand"}, "sfx": "whoosh"},
+  {"text": "The best star isn't like our Sun. It's a smaller orange K dwarf that can shine for tens of billions of years.",
+   "header": "K dwarf · ~20–70 billion-year lifespan (illustration)", "bg": {"file": "assets/pd/ep018_betelgeuse_star.png"},
+   "anchor": "several times our Sun's lifetime"},
+  {"text": "The best planet is a bit bigger, about ten percent wider than Earth, and older, five to eight billion years.",
+   "header": "≈10% larger · 5–8 billion years old", "bg": {"paint": "earth_moon"}, "anchor": "Earth is 4.5 billion years old", "sfx": "impact"},
+  {"text": "It's also about five degrees warmer, with more water. That could mean more room for life to spread.",
+   "header": "≈ +5 °C · wetter (illustration)", "bg": {"paint": "icegiant"}, "anchor": "five degrees Celsius"},
+  {"text": "They found twenty-four candidates. None matches every rule, and all of them are more than a hundred light-years away.",
+   "header": "24 candidates · all > 100 light-years", "bg": {"paint": "deepfield"}, "anchor": "far too far to visit", "sfx": "impact"},
+  {"text": "And better for life doesn't mean anyone lives there. But it does mean our planet may be good, not the best, so",
+   "header": "Habitable ≠ inhabited", "bg": {"paint": "earth_moon"}}
+ ]
+}

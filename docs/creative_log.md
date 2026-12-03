@@ -27,3 +27,4 @@
 | 2026-12-02 | EP016 She Was Told Her Discovery Was Impossible (CsxoyFpgkf0, sched 12-03 09:30) | story hook on a proven topic (Sun); agency + mystery, no stakes | owner approved publish 12-02 |
 | 2026-12-02 | EP017 This Blue Planet May Rain Glass Sideways (gHRWuPzQyQM, sched 12-03 15:30) | fact-first; agency + mystery | owner approved publish 12-02 |
 | 2026-12-02 | EP018 This Star Could Explode Any Night (N5V6r-a0GNs, sched 12-04 09:30) | outlier-question pivot; agency + stakes + mystery; self-made star/dust/supernova plates + NASA STS-54 Orion | owner approved publish 12-02 |
+| 2026-12-03 | EP019 24 Planets May Be Better for Life Than Earth (draft 06bfb8ba, for 12-04 15:30) | owner-outlier pivot, honest "better than Earth" framing; stakes + mystery | waiting for publish (cap resets 08:00 UTC) |
