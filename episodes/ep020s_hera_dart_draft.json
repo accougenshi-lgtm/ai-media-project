@@ -1,0 +1,19 @@
+{
+ "_status": "DRAFT 2026-12-03: verify every line against an esa.int Hera release before rendering; title idea 'We Punched a Hole in an Asteroid. Now It's Tumbling'",
+ "key": "A",
+ "loop": true,
+ "beats": [
+  {"text": "We punched a hole in an asteroid on purpose. Now we finally know what we did to it.",
+   "header": "DART → Dimorphos", "bg": {"paint": "deepfield"}, "sfx": "impact"},
+  {"text": "In 2022, NASA flew a spacecraft into a small moonlet called Dimorphos, to test if we could push an asteroid off course.",
+   "header": "NASA DART · planetary defence test", "bg": {"paint": "deepfield"}, "anchor": "September 2022"},
+  {"text": "It worked. But nobody knew what the impact did to the rock itself.",
+   "header": "The open question", "bg": {"paint": "deepfield"}},
+  {"text": "Now Europe's Hera spacecraft has arrived, and its first close-ups show a crater the size of a stadium.",
+   "header": "ESA Hera · first close-ups (illustration)", "bg": {"paint": "deepfield"}, "sfx": "impact"},
+  {"text": "It stretches across the moonlet's whole width, and Dimorphos is now tumbling wildly in its orbit.",
+   "header": "Crater spans the moonlet · tumbling", "bg": {"paint": "deepfield"}},
+  {"text": "Hera's next job is to weigh it, so we know exactly how hard we'd need to hit a real threat, because one day we might have to do it again, so",
+   "header": "Next: measure Dimorphos's mass", "bg": {"paint": "deepfield"}}
+ ]
+}
