@@ -31,3 +31,5 @@ Score each title on 3 things (✔ = present):
 - EP016 "She Was Told Her Discovery Was Impossible": agency + mystery, no stakes. Expect mid.
 - EP017 "This Blue Planet May Rain Glass Sideways": agency + mystery. Expect mid.
 - Next idea, rewritten to the rule: "This Star Could Explode Any Night. Here's What We'd See" (Betelgeuse: agency + stakes + mystery; it's safe for us, and the video says so).
+
+**Owner talk, 2026-12-03 ("stretch the truth?"):** we keep facts strict and push framing as hard as the facts allow. That means the boldest true angle, a cliffhanger cut-off, a larger-than-life thumbnail labelled as illustration, and the strangest real number. No invented figures (e.g. "99.9% chance of life"). The owner is fine with this while growth and learning keep improving; review it if they stall.
