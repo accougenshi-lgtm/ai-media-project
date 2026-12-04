@@ -1,0 +1,51 @@
+{
+ "key": "A",
+ "loop": true,
+ "beats": [
+  {
+   "text": "We punched a hole in an asteroid on purpose. Now we finally know what we did to it.",
+   "header": "DART \u2192 Dimorphos (illustration)",
+   "bg": {
+    "file": "assets/pd/ep020s_binary.png"
+   },
+   "sfx": "impact"
+  },
+  {
+   "text": "In 2022, NASA flew a spacecraft into a small moonlet called Dimorphos, to test if we could push an asteroid off course.",
+   "header": "NASA DART \u00b7 planetary defence test",
+   "bg": {
+    "file": "assets/pd/ep020s_dart_approach.png"
+   },
+   "anchor": "September 2022"
+  },
+  {
+   "text": "It worked. But nobody knew what the impact did to the rock itself.",
+   "header": "The open question (illustration)",
+   "bg": {
+    "file": "assets/pd/ep020s_impact.png"
+   }
+  },
+  {
+   "text": "Now Europe's Hera spacecraft has arrived, and its first close-ups show a crater the size of a stadium.",
+   "header": "ESA Hera arrives (illustration)",
+   "bg": {
+    "file": "assets/pd/ep020s_hera_arrives.png"
+   },
+   "sfx": "impact"
+  },
+  {
+   "text": "It stretches across the moonlet's whole width, and Dimorphos is now tumbling wildly in its orbit.",
+   "header": "Crater spans the moonlet \u00b7 tumbling",
+   "bg": {
+    "file": "assets/pd/ep020s_crater_tumble.png"
+   }
+  },
+  {
+   "text": "Hera's next job is to weigh it, so we know exactly how hard we'd need to hit a real threat, because one day we might have to do it again, so",
+   "header": "Next: measure Dimorphos's mass",
+   "bg": {
+    "file": "assets/pd/ep020s_weigh.png"
+   }
+  }
+ ]
+}
