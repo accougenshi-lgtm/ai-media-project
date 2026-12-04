@@ -62,10 +62,26 @@ def assign(toks, beats):
         else: m.append((w, s0, s1))
     hw, hi = [], []   # normalized STT words → token index
     for i, (w, _, _) in enumerate(m):
-        for x in norm(w).split(): hw.append(x); hi.append(i)
+        for x in norm(f" {w} ").split(): hw.append(x); hi.append(i)
     sw, si = [], []   # normalized script words → beat index
     for b, x_ in enumerate(beats):
         for x in norm(x_["text"]).split(): sw.append(x); si.append(b)
+    # 2026-12-04: captions must show the script's spelling, not Whisper's ("Demorphos", "hole" for "whole").
+    # For a mismatch of one script word vs 1-3 heard words, write the script word on the first token, blank the rest.
+    raw, sraw = [w for x_ in beats for w in x_["text"].split()], []   # sraw: script word index → raw token (None if multi-word)
+    for w in raw: n_ = norm(f" {w} ").split(); sraw += [w] if len(n_) == 1 else [None] * len(n_)
+    if len(sraw) == len(sw):
+        sm = difflib.SequenceMatcher(None, sw, hw, autojunk=False)
+        for op, a0, a1, b0, b1 in sm.get_opcodes():
+            if op == "delete" or op == "insert": continue   # "equal" too: PHONETIC aliases match but are spelled wrong
+            pairs = [(a0 + k, [b0 + k]) for k in range(a1 - a0)] if a1 - a0 == b1 - b0 else \
+                    [(a0, list(range(b0, b1)))] if a1 - a0 == 1 and b1 - b0 <= 3 else []
+            for a, bs in pairs:
+                ts = sorted(set(hi[b] for b in bs))
+                if sraw[a] is None or any(len(norm(m[t][0]).split()) != 1 for t in ts): continue   # plain single words only
+                if len(ts) > 1 and any(hi.count(t) > 1 for t in ts): continue
+                w0, s0, _ = m[ts[0]]; m[ts[0]] = (sraw[a], s0, m[ts[-1]][2])
+                for t in ts[1:]: m[t] = ("", m[t][1], m[t][2])
     first = {}   # beat → first matched token
     for blk in difflib.SequenceMatcher(None, sw, hw, autojunk=False).get_matching_blocks():
         for j in range(blk.size):
@@ -92,7 +108,8 @@ def captions(al, beats, dur):
         if b.get("header"): L.append(f"Dialogue: 0,{ass_t(a['start'])},{ass_t(end)},Head,{{\\fad(120,120)}}{b['header'].upper()}")
         ws = a["words"]
         for j in range(0, len(ws), 3):
-            ch = ws[j:j + 3]; txt = re.sub(r"\s+([,.%])", r"\1", " ".join(w for w, _, _ in ch)).upper()   # "300 ,000" → "300,000"
+            ch = ws[j:j + 3]; txt = re.sub(r"\s+([,.%])", r"\1", " ".join(w for w, _, _ in ch if w)).replace(" -", "-").upper()
+            if not txt.strip(): continue   # "300 ,000" → "300,000"
             L.append(f"Dialogue: 0,{ass_t(ch[0][1])},{ass_t(ch[-1][2] + 0.04)},Cap,{{\\fscx92\\fscy92\\t(0,90,\\fscx100\\fscy100)}}{txt}")
         c = b.get("counter")
         if c:   # token-bound: start 600 ms before the target word, land exactly on its end

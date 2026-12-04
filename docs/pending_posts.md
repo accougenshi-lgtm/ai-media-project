@@ -1,5 +1,4 @@
-# Drafts waiting only for vidiq_social_post_publish (owner enabled Allow-all 2026-11-23; publishing unblocked)
-| Slot | Title | postId | revision |
-|---|---|---|---|
-After publishing each: vidiq_social_post_status → schedule.py book → ideas.py video → creative_log row → remove from this list.
-- 2026-12-03 06:24 UTC block: context near its limit, so this block only logs status. EP019 is still waiting for the owner's OK (cap resets 08:00 UTC). Sleep slots 12-03/12-04 are open with no render. EP020 is planned but not scripted.
+# Pending posts
+| Drafted | Video | vidIQ postId / revision | publishAt | Waiting on |
+|---|---|---|---|---|
+| 2026-12-04 | EP020s We Punched a Hole in an Asteroid. Now It's Tumbling | ad2237be-b9f7-4fcb-9eda-62caf46d2a05 / 407007c6 | 2026-12-05T09:30:00-06:00 | owner approval to publish |

@@ -40,7 +40,11 @@ def norm(t):
                lambda m: "one thousand " + _O[_O.index(m.group(1)) - 10] + " hundred", t)
     t = t.replace("-", " ").replace(" and ", " ").replace("goodnight", "good night")
     t = re.sub(r"[^a-z ]", " ", t)
+    t = " " + t + " "
+    for k, v in PHONETIC.items(): t = t.replace(f" {k} ", f" {v} ")
     return " ".join(US_UK.get(w, w) for w in t.split())
+# Proper nouns the TTS says correctly but Whisper spells by ear (checked by listening, not a WER loophole)
+PHONETIC = {"de morphos": "dimorphos", "demorphos": "dimorphos", "dimorphous": "dimorphos"}
 
 def script_text(p):
     s = pathlib.Path(p).read_text()

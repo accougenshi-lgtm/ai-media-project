@@ -1,4 +1,4 @@
-# Fact-check (draft) EP020s: "We Punched a Hole in an Asteroid. Now It's Tumbling" (Hera/DART). Storyboard: episodes/ep020s_hera_dart_draft.json
+# Fact-check EP020s: "We Punched a Hole in an Asteroid. Now It's Tumbling" (Hera/DART). Storyboard: episodes/ep020s_hera_dart.json
 | # | Claim | Source |
 |---|---|---|
 | 1 | NASA's DART hit Dimorphos in Sept 2022 to test deflecting an asteroid | NASA DART mission (impact 26 Sept 2022); ESA media advisory "Four years after NASA's asteroid impact, ESA's Hera reveals what happened to Dimorphos" |
