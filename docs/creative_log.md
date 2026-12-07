@@ -28,3 +28,4 @@
 | 2026-12-02 | EP017 This Blue Planet May Rain Glass Sideways (gHRWuPzQyQM, sched 12-03 15:30) | fact-first; agency + mystery | owner approved publish 12-02 |
 | 2026-12-02 | EP018 This Star Could Explode Any Night (N5V6r-a0GNs, sched 12-04 09:30) | outlier-question pivot; agency + stakes + mystery; self-made star/dust/supernova plates + NASA STS-54 Orion | owner approved publish 12-02 |
 | 2026-12-03 | EP019 24 Planets May Be Better for Life Than Earth (RZII9kBGjIA, sched 12-04 15:30) | owner-outlier pivot, honest "better than Earth" framing; stakes + mystery | owner approved publish 12-03 |
+| 2026-12-04 | EP020s We Punched a Hole in an Asteroid. Now It's Tumbling (lNkyMRRdK1k, sched 12-07 09:30) | news-hook (ESA Hera 11-25); agency + mystery; self-made procedural plates | owner approved publish 12-06 (missed Sat slot while session was down) |
