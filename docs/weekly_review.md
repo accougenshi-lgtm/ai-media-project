@@ -42,3 +42,23 @@ Data: vidiq_user_channels only (credits 0 until 12-22; YouTube blocked from the 
 3. short_v2 QA chain (audio WER, motion, loudness at −14 LUFS); all 3 Shorts this week passed after fixes.
 
 **Progress toward YPP** (1,000 subs + 4,000 watch hours): **12 subs** (1.2%), 10,540 lifetime views, 15 videos. Watch hours: not reported (no Studio access).
+
+## Week ending 2026-12-06 (written 2026-12-06 evening CT)
+Data: vidiq_user_channels (free) at 2026-12-07 02:20 UTC: **17 subs, 17,629 views, 26 videos**. vs 12-03 16:54 UTC: +3 subs, +2,926 views in ~3.4 days. vs 11-29 review (12 subs, 10,540 views): **+5 subs, +7,089 views in the week**. Per-video retention: insufficient data (credits 0 until 12-22); ideas.py report has no new checkpoints.
+
+**STOP**
+1. Leaving finished videos waiting on a per-post approval with nobody around: EP020s (Hera) missed Sat 09:30 and nothing at all went out 12-05 → 12-06 (6 Short slots + 3 sleep slots empty).
+2. Trusting raw Whisper words for captions: EP020s v1 showed "DEMORPHOS"/"HOLE". Fixed in short_v2 (script-spelling correction); a script-as-prompt fix was rejected because it hallucinated a line.
+3. Reusing generic paintings for specific objects (EP018 Mars-for-Betelgeuse, EP019 Earth reuse). Bottom topics: insufficient data.
+
+**START**
+1. Single-variable experiment: **news-hook (event < 2 weeks old) vs evergreen** Shorts, first pair = Hera crater vs next evergreen pivot; score at 72 h once per-video data exists.
+2. New modular asset: `episodes/plates/` procedural plate generator (rubble-pile body, spacecraft, impact plume) reusable for asteroid/comet topics.
+3. New series: **"What We Did To Space"** (human impacts: DART, Apollo seismometers, Voyager), built on the EP013 story-hook winner.
+
+**CONTINUE**
+1. Story/agency hooks on proven topics (EP013 Voyager story 1,253 views at 9 h vs same-topic fact-first 119 at 1 day).
+2. Bold-but-true framing with a fact-check file per episode (EP018, EP019, EP020s all sourced).
+3. Full QA chain before upload: every Short this week passed WER ≤5%, loudness and motion.
+
+**Progress toward YPP** (1,000 subs + 4,000 watch hours): **17 subs (1.7%)**, 17,629 lifetime views. Watch hours: not reported (no Studio access).
