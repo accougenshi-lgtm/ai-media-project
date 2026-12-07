@@ -161,3 +161,4 @@ Takeaways for us: (1) build a series identity (e.g. "things moving that you neve
 - Sleep pipeline: EP025 "The Far Side of the Moon" script written + fact-checked (docs/factcheck_ep025.md) and render started for Thu 12-10 21:00. Packaging plan: 2-label thumbnail "THE SIDE WE SEE" vs "THE SIDE IT HIDES", mirroring the owner-shared EARTH vs EARTH 2.0 outlier structure.
 - Drafts waiting on owner approval: EP020 sleep (Mon 21:00), EP023s (Tue 15:30), EP024s (Wed 09:30).
 - 2026-12-07 16:30 UTC block: EP025 render had died in a container restart after ch 2; restarted (chapters cached). Thumbnail output/ep025_thumb.jpg made (self-made renders, 2-label split).
+- 2026-12-07 18:24 UTC block: EP025 render found stopped again (worker restart); restarted, 7/21 chapters cached. Drafts EP020/EP023s/EP024s still await owner approval.
