@@ -1,0 +1,62 @@
+{
+ "key": "G",
+ "loop": true,
+ "beats": [
+  {
+   "text": "The Moon has hidden one whole face from every person on Earth for all of human history.",
+   "header": "We only ever see one side",
+   "bg": {
+    "paint": "gibbous"
+   },
+   "sfx": "impact",
+   "anchor": "same face since before the first humans"
+  },
+  {
+   "text": "It is not dark back there. The Moon spins exactly once per orbit, so the same side always faces us.",
+   "header": "Tidally locked",
+   "bg": {
+    "file": "assets/pd/ep024s_locked.png"
+   },
+   "anchor": "one turn every 27.3 days"
+  },
+  {
+   "text": "When a Soviet probe first photographed the far side in 1959, scientists got a shock. It barely has any of the dark lava seas we see from here.",
+   "header": "Luna 3, October 1959",
+   "bg": {
+    "file": "assets/pd/ep024s_two_faces.png"
+   },
+   "anchor": "first photo: 1959"
+  },
+  {
+   "text": "Those dark seas cover about thirty percent of our side, and only about one percent of the far side.",
+   "header": "Maria: ~31% near vs ~1% far",
+   "bg": {
+    "file": "assets/pd/ep024s_two_faces.png"
+   },
+   "anchor": "about 30× less"
+  },
+  {
+   "text": "Twin probes called GRAIL found the far side's crust is about thirty kilometres thicker, too thick for molten rock to break through. Why it grew that way is still debated.",
+   "header": "NASA GRAIL gravity map, 2012",
+   "bg": {
+    "file": "assets/pd/ep024s_crust.png"
+   },
+   "anchor": "30 km ≈ 3.5 Everests stacked"
+  },
+  {
+   "text": "In 2024, a Chinese lander brought home the first rocks from the far side, almost two kilograms.",
+   "header": "Chang'e 6 · 1,935 grams",
+   "bg": {
+    "file": "assets/pd/ep024s_two_faces.png"
+   },
+   "anchor": "about two bags of sugar"
+  },
+  {
+   "text": "And this April, the Artemis Two crew saw parts of it no human eye had ever seen, because",
+   "header": "Artemis II flyby, April 6, 2026",
+   "bg": {
+    "paint": "crescent"
+   }
+  }
+ ]
+}

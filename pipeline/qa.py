@@ -18,7 +18,7 @@ def num2words(n):
     if n < 1000: return _O[n // 100] + " hundred" + ("" if n % 100 == 0 else " " + num2words(n % 100))
     for v, w in ((10**12, "trillion"), (10**9, "billion"), (10**6, "million"), (1000, "thousand")):
         if n >= v: return num2words(n // v) + " " + w + ("" if n % v == 0 else " " + num2words(n % v))
-US_UK = {"catalog": "catalogue", "catalogs": "catalogues", "traveled": "travelled", "traveling": "travelling", "traveler": "traveller", "centimeters": "centimetres", "kilometers": "kilometres", "meters": "metres", "meter": "metre", "color": "colour",
+US_UK = {"km": "kilometres", "kilometers": "kilometres", "kg": "kilograms", "catalog": "catalogue", "catalogs": "catalogues", "traveled": "travelled", "traveling": "travelling", "traveler": "traveller", "centimeters": "centimetres", "kilometers": "kilometres", "meters": "metres", "meter": "metre", "color": "colour",
          "colors": "colours", "neighbor": "neighbour", "neighborhood": "neighbourhood", "gray": "grey", "theater": "theatre",
          "traveling": "travelling", "traveler": "traveller", "center": "centre", "centers": "centres", "centimeter": "centimetre",
          "kilometer": "kilometre", "neighbors": "neighbours", "favorite": "favourite", "behavior": "behaviour", "humor": "humour", "liter": "litre", "fiber": "fibre"}

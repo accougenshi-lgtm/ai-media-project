@@ -303,5 +303,23 @@
   "title": "Tiny black hole evaporating (illustration)",
   "used_in": "EP023s",
   "license": "self-made procedural 2026-12-07 (episodes/plates/ep023s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep024s_two_faces.png",
+  "title": "Near side vs far side Moon (illustration)",
+  "used_in": "EP024s",
+  "license": "self-made procedural 2026-12-07 (episodes/plates/ep024s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep024s_locked.png",
+  "title": "Tidal locking diagram, 4 orbit positions",
+  "used_in": "EP024s",
+  "license": "self-made procedural 2026-12-07 (episodes/plates/ep024s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep024s_crust.png",
+  "title": "Lunar crust cross-section, thicker far side (illustration)",
+  "used_in": "EP024s",
+  "license": "self-made procedural 2026-12-07 (episodes/plates/ep024s_plates.py)"
  }
 ]
