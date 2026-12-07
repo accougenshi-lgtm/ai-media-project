@@ -1,0 +1,16 @@
+# Fact-check EP023s "Could CERN Make a Black Hole That Eats Earth?" Storyboard: episodes/ep023s_cern_black_hole.json
+Idea #17 (research.db, Real Question 1CIr230a_4E). Sources fetched via WebSearch 2026-12-07.
+
+| # | Claim | Source / derivation |
+|---|---|---|
+| 1 | People sued to stop the LHC over Earth-eating black-hole fears (lawsuit filed in Hawaii, March 2008) | Sancho & Wagner v. US DOE et al., US District Court Hawaii, filed 21 Mar 2008, dismissed (widely reported: NYT "Asking a Judge to Save the World, and Maybe a Whole Lot More", 29 Mar 2008). LHC = world's largest particle accelerator (CERN). |
+| 1 | 27 km ring, ~100 m underground (plate) | CERN "The Large Hadron Collider" facts: 27 km circumference; tunnel 50–175 m deep (≈100 m typical). |
+| 2 | Cosmic rays hit Earth constantly, harder than LHC, for billions of years | LSAG report 2008 (lsag.web.cern.ch/LSAG-Report.pdf; arXiv:0806.3414): cosmic rays reproduce LHC collisions at higher energies; Earth 4.5 Gyr. "Older than the dinosaurs" anchor: true for any span of billions of years (dinosaurs ~230 Myr ago). |
+| 3 | 1991, Fly's Eye detector in Utah, one particle with the energy of a thrown baseball | CERN timeline "Fly's Eye detects record-breaking cosmic ray: 3.2 × 10^20 eV" (15 Oct 1991); Bird et al. astro-ph/9410067: (3.2 ± 0.9) × 10^20 eV ≈ 51 J. Baseball 145 g at 100 km/h (27.8 m/s): ½·0.145·27.8² = 56 J ✓. |
+| 4 | Collision with the air ≈ 50× the LHC record energy | Centre-of-mass energy on a nucleon at rest: √(2·E·m_p c²) = √(2 × 3.2e20 eV × 0.938e9 eV) = √6.0e29 eV = 7.75e14 eV = 775 TeV. LHC record 13.6 TeV (CERN, Run 3 start 5 Jul 2022). 775/13.6 = 57 → "about fifty". With the ±0.9 uncertainty: 36×–64×; 50 sits inside. (A heavier nucleus primary shares the energy among nucleons; framing says "about".) |
+| 5 | CERN safety review: nature has run the whole LHC programme ~100,000 times on Earth and ~a billion times on the Sun | LSAG report 2008: "the equivalent of about a hundred thousand LHC experimental programmes on Earth"; Sun's surface ~10^4× Earth's → "about one billion times" (via 10^5 × 10^4). |
+| 6 | A collider black hole should evaporate almost instantly via Hawking radiation; not yet observed | LSAG: microscopic black holes expected to decay by Hawking radiation before reaching detector walls; "no experiment has had the sensitivity required to find direct evidence for it" → header "predicted, not yet seen". "Should" keeps it honest. Even without Hawking radiation, the stable-BH case is excluded by surviving white dwarfs/neutron stars (Giddings & Mangano 2008, arXiv:0806.3381) — not stated on screen. |
+| 7 | Billions of years of cosmic collisions; Earth and stars still here | Follows from 2 and 5. Header "4.5 billion years" = Earth's age (USGS 4.54 Gyr). |
+Framing: the title asks the fear; the video answers honestly (no danger). No exaggerated facts.
+Visuals: self-made plates (episodes/plates/ep023s_plates.py), ring and black hole labelled illustration; painted Sun.
+Sources: https://lsag.web.cern.ch/LSAG-Report.pdf · https://arxiv.org/pdf/0806.3414 · https://timeline.web.cern.ch/node/594 · https://home.cern/third-run-large-hadron-collider-has-successfully-started/ · https://arxiv.org/pdf/0806.3381

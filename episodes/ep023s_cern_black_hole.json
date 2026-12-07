@@ -1,0 +1,20 @@
+{
+ "key": "F",
+ "loop": true,
+ "beats": [
+  {"text": "People sued to stop the world's biggest atom smasher, terrified it would make a black hole that eats the Earth.",
+   "header": "CERN's Large Hadron Collider", "bg": {"file": "assets/pd/ep023s_ring.png"}, "sfx": "impact", "anchor": "lawsuit filed in Hawaii, March 2008"},
+  {"text": "Here is the catch. Space has been firing particles at us far harder than CERN ever has, for billions of years.",
+   "header": "Cosmic rays hit Earth every second", "bg": {"file": "assets/pd/ep023s_shower.png"}, "anchor": "older than the dinosaurs"},
+  {"text": "In 1991, a detector in Utah caught a single particle carrying as much energy as a thrown baseball.",
+   "header": "The Oh-My-God particle · Fly's Eye", "bg": {"file": "assets/pd/ep023s_shower.png"}, "anchor": "a baseball at 100 km/h"},
+  {"text": "When it slammed into the air, that collision packed about fifty times the LHC's record energy.",
+   "header": "√(2·E·mc²) ≈ 775 TeV vs 13.6 TeV", "bg": {"file": "assets/pd/ep023s_energy.png"}, "anchor": "775 ÷ 13.6 ≈ 57"},
+  {"text": "CERN's safety review worked out that nature has already run the whole LHC experiment about a hundred thousand times on Earth, and a billion times on the Sun.",
+   "header": "LHC Safety Assessment Group, 2008", "bg": {"file": "assets/pd/ep023s_ring.png"}, "anchor": "Sun's surface is 10,000× Earth's"},
+  {"text": "And a tiny black hole from a collider should evaporate almost instantly through Hawking radiation.",
+   "header": "Hawking radiation: predicted, not yet seen", "bg": {"file": "assets/pd/ep023s_tinybh.png"}},
+  {"text": "Billions of years of cosmic collisions, and every planet and star is still here, and yet",
+   "header": "4.5 billion years of proof", "bg": {"paint": "sun"}}
+ ]
+}

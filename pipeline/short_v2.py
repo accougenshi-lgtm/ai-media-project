@@ -110,7 +110,8 @@ def captions(al, beats, dur):
         for j in range(0, len(ws), 3):
             ch = ws[j:j + 3]; txt = re.sub(r"\s+([,.%])", r"\1", " ".join(w for w, _, _ in ch if w)).replace(" -", "-").upper()
             if not txt.strip(): continue   # "300 ,000" → "300,000"
-            L.append(f"Dialogue: 0,{ass_t(ch[0][1])},{ass_t(ch[-1][2] + 0.04)},Cap,{{\\fscx92\\fscy92\\t(0,90,\\fscx100\\fscy100)}}{txt}")
+            nxt = ws[j + 3][1] if j + 3 < len(ws) else ch[-1][2] + 0.04   # never overlap the next chunk
+            L.append(f"Dialogue: 0,{ass_t(ch[0][1])},{ass_t(min(ch[-1][2] + 0.04, nxt))},Cap,{{\\fscx92\\fscy92\\t(0,90,\\fscx100\\fscy100)}}{txt}")
         c = b.get("counter")
         if c:   # token-bound: start 600 ms before the target word, land exactly on its end
             tgt = next((w for w in ws if c["word"].lower() in w[0].lower() or str(c["to"]) in w[0].replace(",", "")), ws[-1]); t0, t1 = tgt[1] - 0.6, tgt[2]   # STT may write digits

@@ -1,283 +1,307 @@
 [
-  {
-    "file": "assets/cache/GSFC_20171208_Archive_e000078.jpg",
-    "nasa_id": "GSFC_20171208_Archive_e000078",
-    "title": "NASA Goddard archive image (Perseus cluster, used in EP005v2)",
-    "used_in": "EP005v2",
-    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000078",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted (fetched 2026-11-25)"
-  },
-  {
-    "file": "assets/cache/GSFC_20171208_Archive_e001386.jpg",
-    "nasa_id": "GSFC_20171208_Archive_e001386",
-    "title": "Blue Marble 2012 (NASA Goddard)",
-    "used_in": "EP006",
-    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001386",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
-  },
-  {
-    "file": "assets/cache/PIA25253.jpg",
-    "nasa_id": "PIA25253",
-    "title": "NEO Surveyor in an Infrared Starfield Filled With Asteroids, illustration (NASA/JPL-Caltech)",
-    "used_in": "EP006",
-    "source": "https://images.nasa.gov/details/PIA25253",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
-  },
-  {
-    "file": "assets/cache/GSFC_20171208_Archive_e001861.jpg",
-    "nasa_id": "GSFC_20171208_Archive_e001861",
-    "title": "Full Moon (NASA Goddard)",
-    "used_in": "EP006, EP008",
-    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001861",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
-  },
-  {
-    "file": "assets/cache/GSFC_20171208_Archive_e001587.jpg",
-    "nasa_id": "GSFC_20171208_Archive_e001587",
-    "title": "Black Marble - Americas (NASA Earth Observatory/Goddard)",
-    "used_in": "EP007",
-    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001587",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
-  },
-  {
-    "file": "assets/cache/GSFC_20171208_Archive_e001593.jpg",
-    "nasa_id": "GSFC_20171208_Archive_e001593",
-    "title": "Black Marble - City Lights 2012 (NASA Earth Observatory/Goddard)",
-    "used_in": "EP007",
-    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001593",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
-  },
-  {
-    "file": "assets/cache/GSFC_20171208_Archive_e002035.jpg",
-    "nasa_id": "GSFC_20171208_Archive_e002035",
-    "title": "Full disk view of the Sun, June 21 2010 (NASA SDO)",
-    "used_in": "EP007",
-    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002035",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
-  },
-  {
-    "file": "assets/cache/PIA10748.jpg",
-    "nasa_id": "PIA10748",
-    "title": "Our Milky Way Gets a Makeover, artist concept (NASA/JPL-Caltech/R. Hurt)",
-    "used_in": "EP007, EP008",
-    "source": "https://images.nasa.gov/details/PIA10748",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
-  },
-  {
-    "file": "assets/cache/PIA02900.jpg",
-    "nasa_id": "PIA02900",
-    "title": "Back in the Saddle Again (asteroid Eros, NASA/JHUAPL NEAR Shoemaker)",
-    "used_in": "EP006",
-    "source": "https://images.nasa.gov/details/PIA02900",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
-  },
-  {
-    "file": "assets/cache/PIA13994.jpg",
-    "nasa_id": "PIA13994",
-    "title": "Planets Under a Red Sun, artist concept (NASA/JPL-Caltech)",
-    "used_in": "EP008",
-    "source": "https://images.nasa.gov/details/PIA13994",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
-  },
-  {
-    "file": "assets/cache/PIA24571.jpg",
-    "nasa_id": "PIA24571",
-    "title": "Star Map of the Milky Way's Outer Halo (NASA/JPL-Caltech/NSF/R. Hurt/N. Garavito-Camargo & G. Besla)",
-    "used_in": "EP008",
-    "source": "https://images.nasa.gov/details/PIA24571",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
-  },
-  {
-    "file": "assets/cache/PIA13125.jpg",
-    "nasa_id": "PIA13125",
-    "title": "Omega Centauri (NASA/JPL-Caltech)",
-    "used_in": "EP008",
-    "source": "https://images.nasa.gov/details/PIA13125",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
-  },
-  {
-    "file": "assets/cache/PIA17049.jpg",
-    "nasa_id": "PIA17049",
-    "title": "Voyager in Space Artist Concept (NASA/JPL-Caltech)",
-    "used_in": "EP010, EP013",
-    "source": "https://images.nasa.gov/details/PIA17049",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-27"
-  },
-  {
-    "file": "assets/cache/PIA17046.jpg",
-    "nasa_id": "PIA17046",
-    "title": "Voyager Goes Interstellar Artist Concept / diagram (NASA/JPL-Caltech)",
-    "used_in": "EP010",
-    "source": "https://images.nasa.gov/details/PIA17046",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-27"
-  },
-  {
-    "file": "assets/cache/PIA00452.jpg",
-    "nasa_id": "PIA00452",
-    "title": "Solar System Portrait - Earth as Pale Blue Dot (NASA/JPL)",
-    "used_in": "EP010, EP013",
-    "source": "https://images.nasa.gov/details/PIA00452",
-    "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-27"
-  },
-  {
-    "file": "assets/cache/PIA23682.jpg",
-    "nasa_id": "PIA23682",
-    "title": "DSS43 70-m antenna, Canberra (NASA/JPL)",
-    "used_in": "EP011",
-    "source": "https://images.nasa.gov/details/PIA23682",
-    "license": "NASA, public domain; fetched 2026-11-30"
-  },
-  {
-    "file": "assets/selfmade/cmb_style_illustration.png",
-    "title": "CMB-style sky map illustration (procedural, not real data)",
-    "used_in": "EP011",
-    "source": "self-made 2026-11-30 (numpy Gaussian random field, seed 1964)",
-    "license": "self-made"
-  },
-  {
-    "file": "assets/cache/PIA21085.jpg",
-    "nasa_id": "PIA21085",
-    "title": "Pulsar Artist Concept (NASA/JPL-Caltech)",
-    "used_in": "EP012",
-    "source": "https://images.nasa.gov/details/PIA21085",
-    "license": "NASA, public domain; fetched 2026-11-30"
-  },
-  {
-    "file": "assets/cache/GSFC_20171208_Archive_e001386.jpg",
-    "nasa_id": "GSFC_20171208_Archive_e001386",
-    "title": "Blue Marble 2012 (NASA GSFC)",
-    "used_in": "EP014",
-    "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001386",
-    "license": "NASA, public domain; fetched 2026-11-30"
-  },
-  {
-    "file": "assets/cache/iss074e0209280.jpg",
-    "nasa_id": "iss074e0209280",
-    "title": "Wintry landscape from Delaware to Rhode Island (NASA ISS)",
-    "used_in": "EP014",
-    "source": "https://images.nasa.gov/details/iss074e0209280",
-    "license": "NASA, public domain; fetched 2026-11-30"
-  },
-  {
-    "file": "assets/cache/PIA20068.jpg",
-    "nasa_id": "PIA20068",
-    "title": "Hot-Lava World Illustration",
-    "used_in": "EP015",
-    "source": "https://images.nasa.gov/details/PIA20068",
-    "license": "NASA/JPL-Caltech, public domain; fetched 2026-12-01"
-  },
-  {
-    "file": "assets/cache/PIA23130.jpg",
-    "nasa_id": "PIA23130",
-    "title": "Rare Glimpse of the Surface of a Rocky World (Illustration)",
-    "used_in": "EP015",
-    "source": "https://images.nasa.gov/details/PIA23130",
-    "license": "NASA/JPL-Caltech, public domain; fetched 2026-12-01"
-  },
-  {
-    "file": "assets/cache/PIA22069.jpg",
-    "nasa_id": "PIA22069",
-    "title": "55 Cancri e with Atmosphere (Artist's Concept)",
-    "used_in": "EP015",
-    "source": "https://images.nasa.gov/details/PIA22069",
-    "license": "NASA/JPL-Caltech, public domain; fetched 2026-12-01"
-  },
-  {
-    "file": "assets/cache/sts054-97-018.jpg",
-    "nasa_id": "sts054-97-018",
-    "title": "STS-54 astronomical observation of the constellation Orion",
-    "used_in": "EP018",
-    "source": "https://images.nasa.gov/details/sts054-97-018",
-    "license": "NASA JSC astronaut photo, public domain; fetched 2026-12-02"
-  },
-  {
-    "file": "assets/pd/ep018_orion_sts054.png",
-    "title": "Orion plate (background-subtracted/brightened from sts054-97-018)",
-    "used_in": "EP018",
-    "license": "derived from public-domain NASA photo; edits self-made 2026-12-02"
-  },
-  {
-    "file": "assets/pd/ep018_orion_supernova.png",
-    "title": "Betelgeuse supernova illustration on the Orion plate",
-    "used_in": "EP018",
-    "license": "self-made 2026-12-02 (on PD NASA photo)"
-  },
-  {
-    "file": "assets/pd/ep018_betelgeuse_star.png",
-    "title": "Red supergiant illustration",
-    "used_in": "EP018",
-    "license": "self-made procedural 2026-12-02"
-  },
-  {
-    "file": "assets/pd/ep018_betelgeuse_dim.png",
-    "title": "Great Dimming dust illustration",
-    "used_in": "EP018",
-    "license": "self-made procedural 2026-12-02"
-  },
-  {
-    "file": "assets/pd/ep020s_binary.png",
-    "title": "Didymos and Dimorphos binary asteroid illustration",
-    "used_in": "EP020s",
-    "license": "self-made procedural 2026-12-04 (episodes/plates/ep020s_plates.py)"
-  },
-  {
-    "file": "assets/pd/ep020s_dart_approach.png",
-    "title": "DART spacecraft approaching Dimorphos illustration",
-    "used_in": "EP020s",
-    "license": "self-made procedural 2026-12-04 (episodes/plates/ep020s_plates.py)"
-  },
-  {
-    "file": "assets/pd/ep020s_impact.png",
-    "title": "DART impact flash and ejecta illustration",
-    "used_in": "EP020s",
-    "license": "self-made procedural 2026-12-04 (episodes/plates/ep020s_plates.py)"
-  },
-  {
-    "file": "assets/pd/ep020s_hera_arrives.png",
-    "title": "Hera spacecraft above cratered Dimorphos illustration",
-    "used_in": "EP020s",
-    "license": "self-made procedural 2026-12-04 (episodes/plates/ep020s_plates.py)"
-  },
-  {
-    "file": "assets/pd/ep020s_crater_tumble.png",
-    "title": "Dimorphos crater and tumbling illustration",
-    "used_in": "EP020s",
-    "license": "self-made procedural 2026-12-04 (episodes/plates/ep020s_plates.py)"
-  },
-  {
-    "file": "assets/pd/ep020s_weigh.png",
-    "title": "Hera and cubesats around Didymos system illustration",
-    "used_in": "EP020s",
-    "license": "self-made procedural 2026-12-04 (episodes/plates/ep020s_plates.py)"
-  },
-  {
-    "file": "assets/pd/ep021s_black_hole.png",
-    "title": "Black hole with accretion disk illustration",
-    "used_in": "EP021s",
-    "license": "self-made procedural 2026-12-07 (episodes/plates/ep021s_plates.py)"
-  },
-  {
-    "file": "assets/pd/ep021s_equation.png",
-    "title": "Schwarzschild radius = Hubble radius derivation card",
-    "used_in": "EP021s",
-    "license": "self-made procedural 2026-12-07 (episodes/plates/ep021s_plates.py)"
-  },
-  {
-    "file": "assets/pd/ep021s_spin.png",
-    "title": "Spiral galaxies with rotation-direction arrows illustration",
-    "used_in": "EP021s",
-    "license": "self-made procedural 2026-12-07 (episodes/plates/ep021s_plates.py)"
-  },
-  {
-    "file": "assets/pd/ep022s_ir_sky.png",
-    "title": "Infrared all-sky survey illustration",
-    "used_in": "EP022s",
-    "license": "self-made procedural 2026-12-07 (episodes/plates/ep022s_plates.py)"
-  },
-  {
-    "file": "assets/pd/ep022s_scale.png",
-    "title": "Log distance scale: Neptune, 100 au, WISE limits",
-    "used_in": "EP022s",
-    "license": "self-made procedural 2026-12-07 (episodes/plates/ep022s_plates.py)"
-  }
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e000078.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e000078",
+  "title": "NASA Goddard archive image (Perseus cluster, used in EP005v2)",
+  "used_in": "EP005v2",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000078",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted (fetched 2026-11-25)"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e001386.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e001386",
+  "title": "Blue Marble 2012 (NASA Goddard)",
+  "used_in": "EP006",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001386",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
+ },
+ {
+  "file": "assets/cache/PIA25253.jpg",
+  "nasa_id": "PIA25253",
+  "title": "NEO Surveyor in an Infrared Starfield Filled With Asteroids, illustration (NASA/JPL-Caltech)",
+  "used_in": "EP006",
+  "source": "https://images.nasa.gov/details/PIA25253",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e001861.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e001861",
+  "title": "Full Moon (NASA Goddard)",
+  "used_in": "EP006, EP008",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001861",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e001587.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e001587",
+  "title": "Black Marble - Americas (NASA Earth Observatory/Goddard)",
+  "used_in": "EP007",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001587",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e001593.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e001593",
+  "title": "Black Marble - City Lights 2012 (NASA Earth Observatory/Goddard)",
+  "used_in": "EP007",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001593",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e002035.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e002035",
+  "title": "Full disk view of the Sun, June 21 2010 (NASA SDO)",
+  "used_in": "EP007",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002035",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
+ },
+ {
+  "file": "assets/cache/PIA10748.jpg",
+  "nasa_id": "PIA10748",
+  "title": "Our Milky Way Gets a Makeover, artist concept (NASA/JPL-Caltech/R. Hurt)",
+  "used_in": "EP007, EP008",
+  "source": "https://images.nasa.gov/details/PIA10748",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
+ },
+ {
+  "file": "assets/cache/PIA02900.jpg",
+  "nasa_id": "PIA02900",
+  "title": "Back in the Saddle Again (asteroid Eros, NASA/JHUAPL NEAR Shoemaker)",
+  "used_in": "EP006",
+  "source": "https://images.nasa.gov/details/PIA02900",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
+ },
+ {
+  "file": "assets/cache/PIA13994.jpg",
+  "nasa_id": "PIA13994",
+  "title": "Planets Under a Red Sun, artist concept (NASA/JPL-Caltech)",
+  "used_in": "EP008",
+  "source": "https://images.nasa.gov/details/PIA13994",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
+ },
+ {
+  "file": "assets/cache/PIA24571.jpg",
+  "nasa_id": "PIA24571",
+  "title": "Star Map of the Milky Way's Outer Halo (NASA/JPL-Caltech/NSF/R. Hurt/N. Garavito-Camargo & G. Besla)",
+  "used_in": "EP008",
+  "source": "https://images.nasa.gov/details/PIA24571",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
+ },
+ {
+  "file": "assets/cache/PIA13125.jpg",
+  "nasa_id": "PIA13125",
+  "title": "Omega Centauri (NASA/JPL-Caltech)",
+  "used_in": "EP008",
+  "source": "https://images.nasa.gov/details/PIA13125",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
+ },
+ {
+  "file": "assets/cache/PIA17049.jpg",
+  "nasa_id": "PIA17049",
+  "title": "Voyager in Space Artist Concept (NASA/JPL-Caltech)",
+  "used_in": "EP010, EP013",
+  "source": "https://images.nasa.gov/details/PIA17049",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-27"
+ },
+ {
+  "file": "assets/cache/PIA17046.jpg",
+  "nasa_id": "PIA17046",
+  "title": "Voyager Goes Interstellar Artist Concept / diagram (NASA/JPL-Caltech)",
+  "used_in": "EP010",
+  "source": "https://images.nasa.gov/details/PIA17046",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-27"
+ },
+ {
+  "file": "assets/cache/PIA00452.jpg",
+  "nasa_id": "PIA00452",
+  "title": "Solar System Portrait - Earth as Pale Blue Dot (NASA/JPL)",
+  "used_in": "EP010, EP013",
+  "source": "https://images.nasa.gov/details/PIA00452",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-27"
+ },
+ {
+  "file": "assets/cache/PIA23682.jpg",
+  "nasa_id": "PIA23682",
+  "title": "DSS43 70-m antenna, Canberra (NASA/JPL)",
+  "used_in": "EP011",
+  "source": "https://images.nasa.gov/details/PIA23682",
+  "license": "NASA, public domain; fetched 2026-11-30"
+ },
+ {
+  "file": "assets/selfmade/cmb_style_illustration.png",
+  "title": "CMB-style sky map illustration (procedural, not real data)",
+  "used_in": "EP011",
+  "source": "self-made 2026-11-30 (numpy Gaussian random field, seed 1964)",
+  "license": "self-made"
+ },
+ {
+  "file": "assets/cache/PIA21085.jpg",
+  "nasa_id": "PIA21085",
+  "title": "Pulsar Artist Concept (NASA/JPL-Caltech)",
+  "used_in": "EP012",
+  "source": "https://images.nasa.gov/details/PIA21085",
+  "license": "NASA, public domain; fetched 2026-11-30"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e001386.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e001386",
+  "title": "Blue Marble 2012 (NASA GSFC)",
+  "used_in": "EP014",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001386",
+  "license": "NASA, public domain; fetched 2026-11-30"
+ },
+ {
+  "file": "assets/cache/iss074e0209280.jpg",
+  "nasa_id": "iss074e0209280",
+  "title": "Wintry landscape from Delaware to Rhode Island (NASA ISS)",
+  "used_in": "EP014",
+  "source": "https://images.nasa.gov/details/iss074e0209280",
+  "license": "NASA, public domain; fetched 2026-11-30"
+ },
+ {
+  "file": "assets/cache/PIA20068.jpg",
+  "nasa_id": "PIA20068",
+  "title": "Hot-Lava World Illustration",
+  "used_in": "EP015",
+  "source": "https://images.nasa.gov/details/PIA20068",
+  "license": "NASA/JPL-Caltech, public domain; fetched 2026-12-01"
+ },
+ {
+  "file": "assets/cache/PIA23130.jpg",
+  "nasa_id": "PIA23130",
+  "title": "Rare Glimpse of the Surface of a Rocky World (Illustration)",
+  "used_in": "EP015",
+  "source": "https://images.nasa.gov/details/PIA23130",
+  "license": "NASA/JPL-Caltech, public domain; fetched 2026-12-01"
+ },
+ {
+  "file": "assets/cache/PIA22069.jpg",
+  "nasa_id": "PIA22069",
+  "title": "55 Cancri e with Atmosphere (Artist's Concept)",
+  "used_in": "EP015",
+  "source": "https://images.nasa.gov/details/PIA22069",
+  "license": "NASA/JPL-Caltech, public domain; fetched 2026-12-01"
+ },
+ {
+  "file": "assets/cache/sts054-97-018.jpg",
+  "nasa_id": "sts054-97-018",
+  "title": "STS-54 astronomical observation of the constellation Orion",
+  "used_in": "EP018",
+  "source": "https://images.nasa.gov/details/sts054-97-018",
+  "license": "NASA JSC astronaut photo, public domain; fetched 2026-12-02"
+ },
+ {
+  "file": "assets/pd/ep018_orion_sts054.png",
+  "title": "Orion plate (background-subtracted/brightened from sts054-97-018)",
+  "used_in": "EP018",
+  "license": "derived from public-domain NASA photo; edits self-made 2026-12-02"
+ },
+ {
+  "file": "assets/pd/ep018_orion_supernova.png",
+  "title": "Betelgeuse supernova illustration on the Orion plate",
+  "used_in": "EP018",
+  "license": "self-made 2026-12-02 (on PD NASA photo)"
+ },
+ {
+  "file": "assets/pd/ep018_betelgeuse_star.png",
+  "title": "Red supergiant illustration",
+  "used_in": "EP018",
+  "license": "self-made procedural 2026-12-02"
+ },
+ {
+  "file": "assets/pd/ep018_betelgeuse_dim.png",
+  "title": "Great Dimming dust illustration",
+  "used_in": "EP018",
+  "license": "self-made procedural 2026-12-02"
+ },
+ {
+  "file": "assets/pd/ep020s_binary.png",
+  "title": "Didymos and Dimorphos binary asteroid illustration",
+  "used_in": "EP020s",
+  "license": "self-made procedural 2026-12-04 (episodes/plates/ep020s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep020s_dart_approach.png",
+  "title": "DART spacecraft approaching Dimorphos illustration",
+  "used_in": "EP020s",
+  "license": "self-made procedural 2026-12-04 (episodes/plates/ep020s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep020s_impact.png",
+  "title": "DART impact flash and ejecta illustration",
+  "used_in": "EP020s",
+  "license": "self-made procedural 2026-12-04 (episodes/plates/ep020s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep020s_hera_arrives.png",
+  "title": "Hera spacecraft above cratered Dimorphos illustration",
+  "used_in": "EP020s",
+  "license": "self-made procedural 2026-12-04 (episodes/plates/ep020s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep020s_crater_tumble.png",
+  "title": "Dimorphos crater and tumbling illustration",
+  "used_in": "EP020s",
+  "license": "self-made procedural 2026-12-04 (episodes/plates/ep020s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep020s_weigh.png",
+  "title": "Hera and cubesats around Didymos system illustration",
+  "used_in": "EP020s",
+  "license": "self-made procedural 2026-12-04 (episodes/plates/ep020s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep021s_black_hole.png",
+  "title": "Black hole with accretion disk illustration",
+  "used_in": "EP021s",
+  "license": "self-made procedural 2026-12-07 (episodes/plates/ep021s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep021s_equation.png",
+  "title": "Schwarzschild radius = Hubble radius derivation card",
+  "used_in": "EP021s",
+  "license": "self-made procedural 2026-12-07 (episodes/plates/ep021s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep021s_spin.png",
+  "title": "Spiral galaxies with rotation-direction arrows illustration",
+  "used_in": "EP021s",
+  "license": "self-made procedural 2026-12-07 (episodes/plates/ep021s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep022s_ir_sky.png",
+  "title": "Infrared all-sky survey illustration",
+  "used_in": "EP022s",
+  "license": "self-made procedural 2026-12-07 (episodes/plates/ep022s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep022s_scale.png",
+  "title": "Log distance scale: Neptune, 100 au, WISE limits",
+  "used_in": "EP022s",
+  "license": "self-made procedural 2026-12-07 (episodes/plates/ep022s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep023s_ring.png",
+  "title": "Schematic 27 km ring over countryside (illustration)",
+  "used_in": "EP023s",
+  "license": "self-made procedural 2026-12-07 (episodes/plates/ep023s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep023s_shower.png",
+  "title": "Cosmic-ray air shower over Earth's limb",
+  "used_in": "EP023s",
+  "license": "self-made procedural 2026-12-07 (episodes/plates/ep023s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep023s_energy.png",
+  "title": "Collision energy bars: LHC 13.6 TeV vs 1991 cosmic ray ~775 TeV",
+  "used_in": "EP023s",
+  "license": "self-made procedural 2026-12-07 (episodes/plates/ep023s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep023s_tinybh.png",
+  "title": "Tiny black hole evaporating (illustration)",
+  "used_in": "EP023s",
+  "license": "self-made procedural 2026-12-07 (episodes/plates/ep023s_plates.py)"
+ }
 ]
