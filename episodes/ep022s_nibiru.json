@@ -1,0 +1,18 @@
+{
+ "key": "E",
+ "loop": true,
+ "beats": [
+  {"text": "A rogue planet called Nibiru has been about to hit Earth since 2003, and it has never once shown up.",
+   "header": "Doomsday dates: 2003, 2012, 2017…", "bg": {"paint": "horizon"}, "sfx": "impact", "anchor": "first doomsday: May 2003"},
+  {"text": "Here is how we know it is not hiding. NASA's WISE telescope mapped the whole sky in infrared, where even a cold, dark planet glows.",
+   "header": "NASA WISE all-sky survey (illustration)", "bg": {"file": "assets/pd/ep022s_ir_sky.png"}},
+  {"text": "It found nothing the size of Saturn out to ten thousand times Earth's distance from the Sun, and nothing like Jupiter out to twenty-six thousand.",
+   "header": "Luhman 2014 · Penn State / NASA", "bg": {"file": "assets/pd/ep022s_scale.png"}, "anchor": "Pluto is only 40 times out"},
+  {"text": "Even racing at fifty kilometres a second, a planet due to hit us within ten years would be about a hundred times closer than that.",
+   "header": "50 km/s × 10 yr ≈ 100 au", "bg": {"file": "assets/pd/ep022s_scale.png"}, "anchor": "100 au vs 10,000 au"},
+  {"text": "Right inside the zone WISE already checked, glowing in every image. There is no planet there.",
+   "header": "Nothing in the data", "bg": {"file": "assets/pd/ep022s_ir_sky.png"}},
+  {"text": "The real hunt is for a small, distant Planet Nine far past Neptune, which is no threat to anyone, so",
+   "header": "Planet Nine: real search, zero danger", "bg": {"paint": "icegiant"}}
+ ]
+}

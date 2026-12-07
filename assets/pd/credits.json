@@ -267,5 +267,17 @@
     "title": "Spiral galaxies with rotation-direction arrows illustration",
     "used_in": "EP021s",
     "license": "self-made procedural 2026-12-07 (episodes/plates/ep021s_plates.py)"
+  },
+  {
+    "file": "assets/pd/ep022s_ir_sky.png",
+    "title": "Infrared all-sky survey illustration",
+    "used_in": "EP022s",
+    "license": "self-made procedural 2026-12-07 (episodes/plates/ep022s_plates.py)"
+  },
+  {
+    "file": "assets/pd/ep022s_scale.png",
+    "title": "Log distance scale: Neptune, 100 au, WISE limits",
+    "used_in": "EP022s",
+    "license": "self-made procedural 2026-12-07 (episodes/plates/ep022s_plates.py)"
   }
 ]
