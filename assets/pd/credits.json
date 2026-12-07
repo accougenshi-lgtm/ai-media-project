@@ -249,5 +249,23 @@
     "title": "Hera and cubesats around Didymos system illustration",
     "used_in": "EP020s",
     "license": "self-made procedural 2026-12-04 (episodes/plates/ep020s_plates.py)"
+  },
+  {
+    "file": "assets/pd/ep021s_black_hole.png",
+    "title": "Black hole with accretion disk illustration",
+    "used_in": "EP021s",
+    "license": "self-made procedural 2026-12-07 (episodes/plates/ep021s_plates.py)"
+  },
+  {
+    "file": "assets/pd/ep021s_equation.png",
+    "title": "Schwarzschild radius = Hubble radius derivation card",
+    "used_in": "EP021s",
+    "license": "self-made procedural 2026-12-07 (episodes/plates/ep021s_plates.py)"
+  },
+  {
+    "file": "assets/pd/ep021s_spin.png",
+    "title": "Spiral galaxies with rotation-direction arrows illustration",
+    "used_in": "EP021s",
+    "license": "self-made procedural 2026-12-07 (episodes/plates/ep021s_plates.py)"
   }
 ]

@@ -1,0 +1,52 @@
+{
+ "key": "D",
+ "loop": true,
+ "beats": [
+  {
+   "text": "Do the math on our universe, and it comes out exactly the size of its own black hole.",
+   "header": "Real math, shown (illustration)",
+   "bg": {
+    "file": "assets/pd/ep021s_black_hole.png"
+   },
+   "sfx": "impact"
+  },
+  {
+   "text": "Take all the mass inside the edge we can see, about fourteen billion light-years away, and ask how small it must shrink to become a black hole.",
+   "header": "Mass inside the Hubble radius",
+   "bg": {
+    "paint": "deepfield"
+   },
+   "anchor": "c / H ≈ 14 billion ly"
+  },
+  {
+   "text": "The answer is fourteen billion light-years. The same size it already is.",
+   "header": "R = 2GM/c²  →  R = c/H",
+   "bg": {
+    "file": "assets/pd/ep021s_equation.png"
+   },
+   "anchor": "same size as the visible universe"
+  },
+  {
+   "text": "Then in 2025, a study of Webb telescope images found that about two thirds of 263 distant galaxies spin the same way.",
+   "header": "JWST JADES · Shamir 2025 (illustration)",
+   "bg": {
+    "file": "assets/pd/ep021s_spin.png"
+   },
+   "anchor": "263 galaxies"
+  },
+  {
+   "text": "One explanation is that our universe was born spinning, like the inside of a rotating black hole.",
+   "header": "Black hole cosmology (an idea, not proven)",
+   "bg": {
+    "file": "assets/pd/ep021s_black_hole.png"
+   }
+  },
+  {
+   "text": "The other is that our own galaxy's motion skews the count. Nobody has settled it yet, so",
+   "header": "Doppler bias? Still open",
+   "bg": {
+    "paint": "galaxy"
+   }
+  }
+ ]
+}
