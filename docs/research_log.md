@@ -162,3 +162,4 @@ Takeaways for us: (1) build a series identity (e.g. "things moving that you neve
 - Drafts waiting on owner approval: EP020 sleep (Mon 21:00), EP023s (Tue 15:30), EP024s (Wed 09:30).
 - 2026-12-07 16:30 UTC block: EP025 render had died in a container restart after ch 2; restarted (chapters cached). Thumbnail output/ep025_thumb.jpg made (self-made renders, 2-label split).
 - 2026-12-07 18:24 UTC block: EP025 render found stopped again (worker restart); restarted, 7/21 chapters cached. Drafts EP020/EP023s/EP024s still await owner approval.
+- 2026-12-08 02:23 UTC (20:23 CT) daily-summary block: no owner reply today. EP020 sleep (Mon 21:00), EP023s (Tue 15:30), EP024s (Wed 09:30) still drafts awaiting approval; EP020 will miss tonight's slot unless approved before 21:00 CT (re-plan its publishAt then). EP025 render 17/21 chapters (restarted again).
