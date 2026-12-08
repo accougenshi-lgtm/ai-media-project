@@ -1,0 +1,18 @@
+{
+  "source": "assets/cache/PIA13994.jpg",
+  "credit": "NASA/JPL-Caltech PIA13994 'Planets Under a Red Sun' (public domain, see assets/pd/credits.json)",
+  "layers": [
+    {"name": "far0", "depth": 0.40, "mask": {"circle": [714, 443, 24]}},
+    {"name": "far1", "depth": 0.45, "mask": {"circle": [1606, 466, 57]}},
+    {"name": "big",  "depth": 1.00, "mask": {"circle": [386, 796, 309]}}
+  ],
+  "bg_depth": 0.12,
+  "fill_texture": [1100, 900, 1900, 1280],
+  "focus": {"landscape": [960, 680], "portrait": [600, 620]},
+  "camera": {"zoom": 0.07, "zoom0": 0, "dx": -70, "dy": -18, "ease": "smooth"},
+  "fx": {
+    "glow": [{"at": [1145, 534], "r": 260, "color": [255, 170, 110], "amp": 0.10, "pulse": 0.04}],
+    "haze": {"color": [255, 120, 70], "far": 0.16, "near": 0.07},
+    "dust": 55, "grain": 5, "vignette": 0.55
+  }
+}

@@ -2,7 +2,7 @@
 word-level alignment (single source of truth) → shots ≤2.4 s with continuous motion, vignette, grain, real NASA media →
 token-bound captions/headers/counters (ASS) → 5-stem mix (VO, bed, sensory cue, hard SFX, micro SFX) → −14 LUFS / −1 dBTP → checks.
   python pipeline/short_v2.py <storyboard.json> <out.mp4>
-Storyboard: {"key":"Bb","loop":true,"beats":[{"text","header","bg":{"nasa":id}|{"paint":kind}|{"file":path},"anchor"?,"counter"?:{"to":57,"word":"seven"},
+Storyboard: {"key":"Bb","loop":true,"beats":[{"text","header","bg":{"nasa":id}|{"paint":kind}|{"file":path}|{"parallax":spec.json,"camera"?:{...}},"anchor"?,"counter"?:{"to":57,"word":"seven"},
              "sfx"?:"impact"|"whoosh","cue"?:{"tone_hz":466.16,"ms":2500,"label":"..."}}]}"""
 import os, sys, json, re, pathlib, subprocess, random, numpy as np, soundfile as sf
 os.environ.setdefault("HF_HUB_DISABLE_XET", "1")   # xet CAS downloads fail behind the proxy (2026-11-26)
@@ -127,6 +127,16 @@ def shots(beats, al, dur, work):
     import sleep_engine as se; clips = []
     for i, (b, a) in enumerate(zip(beats, al)):
         t0 = 0 if i == 0 else a["start"]; t1 = al[i + 1]["start"] if i + 1 < len(al) else dur
+        if "parallax" in b["bg"]:   # 2.5D layered shot (pipeline/parallax.py); same <=2.4 s cut rhythm, alternating moves
+            import parallax as px
+            n = max(1, int(np.ceil((t1 - t0) / 2.4)))
+            for k in range(n):
+                d = (t1 - t0) / n; out = work / f"s{i}_{k}.mp4"
+                cam = dict(zoom0=0.0, zoom=0.06, dx=-60, dy=-12, ease="linear") if k % 2 == 0 else                       dict(zoom0=0.06, zoom=0.0, dx=60, dy=12, ease="linear")
+                cam.update(b["bg"].get("camera", {}))
+                px.render(ROOT / b["bg"]["parallax"], out, (1080, 1920), max(d, 2 / FPS), FPS, cam)
+                clips.append(out)
+            continue
         if "nasa" in b["bg"]: src = nasa(b["bg"]["nasa"])
         elif "file" in b["bg"]: src = ROOT / b["bg"]["file"]   # self-made image (log it in assets/pd/credits.json)
         else:

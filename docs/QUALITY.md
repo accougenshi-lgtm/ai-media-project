@@ -37,6 +37,16 @@ Weakest areas: **animation and visual quality**, then **audio** (no SFX/music in
 - No graphics card / paid render power until growth makes visuals the actual bottleneck. Production now runs on the owner's PC (i5-10500, Intel UHD 630 Quick Sync): a 60-min sleep video renders in ~35 min, so Blender shots are affordable in time, not just money.
 - Priority order for visual upgrades: more real footage per video > editing tricks/pacing > 3D hero shots.
 
+### 2.5D parallax shots (built 2026-12-08, `pipeline/parallax.py`)
+A still PD/self-made painting is cut into depth layers (circle/ellipse/polygon/mask-file cut-outs, background holes filled),
+then a virtual camera pushes/drifts through them with sun glow, two haze layers, foreground dust, grain and vignette.
+- One JSON spec per image in `assets/parallax/` (example: `red_sun.json`, NASA PIA13994). Layers are cut once and cached.
+- In a Shorts storyboard: `"bg": {"parallax": "assets/parallax/red_sun.json"}`. short_v2 keeps the ≤2.4 s cut rhythm with alternating push-in/pull-out.
+- Standalone: `python pipeline/parallax.py assets/parallax/red_sun.json out.mp4 [--size 1080x1920] [--dur 12]`.
+- Speed on the PC: ≈2.5 s of render per 1 s of 1080p video (12 s shot ≈ 30 s), CPU only, parallel chunks.
+- Craft rules: move little and slowly (fg ≤ ~70 px per shot); pick images with clear depth (round bodies, horizon, foreground object);
+  check the cut edges at full res; it's a seasoning between real footage, not a replacement for it.
+
 ## Upgrade roadmap (free tools only)
 1. **Blender 3D hero shots** (installed 2026-11-22, `pipeline/blender/space_shot.py`): Cycles on CPU ≈ 12 s/frame at 540×960
    while sharing the CPU → a 4 s shot ≈ 20 min. Plan 1–2 hero shots per Short, rendered ahead in the 10 AM session.

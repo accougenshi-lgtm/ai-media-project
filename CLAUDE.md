@@ -15,5 +15,6 @@ Current channel #1: science what-ifs with real math (see docs/STRATEGY.md). Free
 ## How to run
 - Research: `python3 pipeline/research_niches.py && python3 pipeline/channels.py && python3 pipeline/analyze.py`
 - Render an episode: `python3 episodes/ep001_moon_twice_as_close.py [voice]` → `output/` (mp4 + captions.srt)
+- 2.5D parallax shot from a layered painting spec: `python3 pipeline/parallax.py assets/parallax/red_sun.json out.mp4` (see docs/QUALITY.md)
 - Models: `models/kokoro-v1.0.onnx`, `models/voices-v1.0.bin` (from github.com/thewh1teagle/kokoro-onnx releases, not committed)
 - Deps: `pip install yt-dlp kokoro-onnx soundfile pillow matplotlib`; ffmpeg.
