@@ -31,3 +31,6 @@
 | 2026-12-04 | EP020s We Punched a Hole in an Asteroid. Now It's Tumbling (lNkyMRRdK1k, sched 12-07 09:30) | news-hook (ESA Hera 11-25); agency + mystery; self-made procedural plates | owner approved publish 12-06 (missed Sat slot while session was down) |
 | 2026-12-07 | EP021s Are We Living Inside a Black Hole? (YhpdL30uVkE, sched 12-07 15:30) | Real-Question outlier (8.9M) + shown derivation R_s = c/H; mystery + stakes | owner approved 12-07 |
 | 2026-12-07 | EP022s Is Nibiru Real? What NASA's Sky Survey Actually Found (s_LiByJihVs, sched 12-08 09:30) | Real-Question outlier (815K) debunk with WISE limits + 50 km/s×10 yr math; stakes + mystery | owner approved 12-07 |
+| 2026-12-08 | EP023s Could CERN Make a Black Hole That Eats Earth? (goX8-LmpJ_A, sched 12-08 15:30) | Real-Question idea #17; cosmic-ray √(2Emc²) math vs LHC; LSAG 10^5/10^9; self-made plates | owner approved all 12-07 22:20 CT |
+| 2026-12-08 | EP024s The Moon Has Been Hiding Its Other Face From Us (WUEnskEmx9M, sched 12-09 09:30) | idea #14; maria 31% vs 1%, GRAIL crust, Chang'e 6, Artemis II peg; self-made plates | owner approved all 12-07 22:20 CT |
+| 2026-12-08 | EP020 sleep 24 Planets That Might Be Better Than Earth (6LCvxjyOAfc, sched 12-08 21:00) | superhabitable worlds, 60.2 min, 15 ch, dark_sleep voice; moved from missed 12-07 slot | owner approved all 12-07 22:20 CT |
