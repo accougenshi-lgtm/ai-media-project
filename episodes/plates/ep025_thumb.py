@@ -6,7 +6,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import importlib.util
 spec = importlib.util.spec_from_file_location("p24", pathlib.Path(__file__).with_name("ep024s_plates.py"))
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-src = open(spec.origin).read().split("# 1 near side vs far side")[0]   # reuse moon() + helpers only
+src = open(spec.origin, encoding="utf-8").read().split("# 1 near side vs far side")[0]   # reuse moon() + helpers only
 ns = {"__file__": spec.origin}; exec(src, ns)
 W, H = 1280, 720; F = _font("DejaVuSans-Bold.ttf")
 im = Image.new("RGB", (W, H), (3, 4, 10)); d = ImageDraw.Draw(im)
