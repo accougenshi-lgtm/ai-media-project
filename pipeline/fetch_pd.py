@@ -18,7 +18,7 @@ def fetch(term, name, min_w=1500):
         if "public domain" in lic.lower() and min_w <= ii["width"] <= 5000:
             import subprocess; time.sleep(4); r = subprocess.run(["curl","-sf","-m","120","-A",UA["User-Agent"],"-o",str(OUT/f"{name}.jpg"),ii["url"].split("?")[0]])
             if r.returncode: print("  skip (download failed)", pg["title"]); continue
-            cred = json.loads(CRED.read_text()) if CRED.exists() else {}
+            cred = json.loads(CRED.read_text(encoding="utf-8")) if CRED.exists() else {}
             cred[name] = {"file": pg["title"], "page": ii["descriptionurl"], "license": lic,
                           "credit": md.get("Artist", {}).get("value", "")[:200]}
             CRED.write_text(json.dumps(cred, indent=2)); print("ok", name, pg["title"], lic); return True

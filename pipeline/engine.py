@@ -7,8 +7,10 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 W, H, FPS = 1080, 1920, 30
-FONT_B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-FONT_R = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+import sys; sys.path.insert(0, str(ROOT / "pipeline"))
+from fonts import font_path
+FONT_B = font_path("DejaVuSans-Bold.ttf")
+FONT_R = font_path("DejaVuSans.ttf")
 ACCENT, WHITE, DIM, BG = (255, 186, 73), (245, 245, 240), (150, 160, 175), (8, 10, 20)
 _fonts = {}
 def font(size, bold=True):
@@ -109,7 +111,7 @@ def build(scenes, out_path, voice="dark", speed=1.0, music=None):
             s["draw"](img, t, sec); caption(img, s["text"], t)
             ff.stdin.write(img.convert("RGB").tobytes()); sec += 1 / FPS
     ff.stdin.close(); ff.wait()
-    with open(work / "captions.srt", "w") as fh:  # upload this to YouTube as the caption track
+    with open(work / "captions.srt", "w", encoding="utf-8") as fh:  # upload this to YouTube as the caption track
         for i, (a, b, txt) in enumerate(srt, 1):
             ts = lambda x: f"{int(x//3600):02}:{int(x%3600//60):02}:{int(x%60):02},{int(x%1*1000):03}"
             fh.write(f"{i}\n{ts(a)} --> {ts(b)}\n{txt}\n\n")

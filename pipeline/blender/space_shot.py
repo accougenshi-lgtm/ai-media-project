@@ -8,6 +8,8 @@ ap.add_argument("--out", default="//shot_"); ap.add_argument("--frames", type=in
 ap.add_argument("--res", default="1080x1920"); ap.add_argument("--samples", type=int, default=16)
 ap.add_argument("--kind", default="moon"); ap.add_argument("--fps", type=int, default=24)
 a = ap.parse_args(argv)
+import os   # relative --out must mean the shell's cwd: with no .blend open, Windows Blender resolves it against the drive root
+if not a.out.startswith("//") and not os.path.isabs(a.out): a.out = os.path.join(os.getcwd(), a.out)
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
@@ -78,6 +80,11 @@ def place(f, x, y, z):
     cam.location = (x, y, z); cam.keyframe_insert("location", frame=f)
 place(1, 0.9, -6.2, 0.6); place(a.frames, 0.25, -4.4, 0.2)
 tr = cam.constraints.new("TRACK_TO"); tr.target = planet; tr.track_axis = "TRACK_NEGATIVE_Z"; tr.up_axis = "UP_Y"
-for fc in cam.animation_data.action.fcurves:
+ad = cam.animation_data
+if hasattr(ad.action, "fcurves"): fcs = ad.action.fcurves   # Blender ≤4.x (Ubuntu apt build)
+else:   # Blender 4.4+/5.x: layered actions keep F-curves in a channelbag per slot
+    from bpy_extras.anim_utils import action_get_channelbag_for_slot
+    fcs = action_get_channelbag_for_slot(ad.action, ad.action_slot).fcurves
+for fc in fcs:
     for k in fc.keyframe_points: k.interpolation = "BEZIER"
 bpy.ops.render.render(animation=True)

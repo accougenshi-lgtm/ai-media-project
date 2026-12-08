@@ -37,7 +37,7 @@ def pop(semi=0):  # micro text pop: 880 Hz × pitch variation, 60 ms exp decay
     n = int(0.06 * SR); tt = t(n); return np.sin(2 * np.pi * 880 * 2 ** (semi / 12) * tt) * np.exp(-tt * 70)
 
 def scenes(work):
-    srt = (pathlib.Path(work) / "captions.srt").read_text()
+    srt = (pathlib.Path(work) / "captions.srt").read_text(encoding="utf-8")
     ts = re.findall(r"(\d\d):(\d\d):(\d\d),(\d{3}) --> (\d\d):(\d\d):(\d\d),(\d{3})", srt)
     to = lambda h, m, s, ms: int(h) * 3600 + int(m) * 60 + int(s) + int(ms) / 1000
     return [(to(*a[:4]), to(*a[4:])) for a in ts]

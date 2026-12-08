@@ -1,11 +1,12 @@
 """Self-made plates for EP021s (universe inside a black hole?). python3 episodes/plates/ep021s_plates.py"""
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parents[2] / "pipeline")); from fonts import font_path as _font
 import numpy as np, math
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from pathlib import Path
 W, H = 1188, 2112
 OUT = Path(__file__).resolve().parents[2] / "assets/pd"
 r = np.random.default_rng(21)
-FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+FONT = _font("DejaVuSans-Bold.ttf")
 
 def stars(seed, n=1600):
     g = np.random.default_rng(seed); a = np.zeros((H, W, 3)) + [3, 4, 10]

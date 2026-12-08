@@ -38,7 +38,7 @@ def vo(beats, work):
     parts = []
     for i, x in enumerate(beats):
         w = work / f"b{i}.wav"; render("dark", x["text"], str(w), seed=i); parts.append(w)
-    (work / "l.txt").write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
+    (work / "l.txt").write_text("".join(f"file '{p.resolve().as_posix()}'\n" for p in parts), encoding="utf-8")
     sh("ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(work / "l.txt"), str(work / "raw_vo.wav"))
     sh("ffmpeg", "-y", "-i", str(work / "raw_vo.wav"), "-af",
        "silenceremove=start_periods=1:start_threshold=-40dB:stop_periods=-1:stop_duration=0.18:stop_threshold=-40dB,atempo=1.10,highpass=f=80,treble=g=2:f=8000",
@@ -139,7 +139,7 @@ def shots(beats, al, dur, work):
                   f"vignette=PI/4.5,noise=alls=7:allf=t,eq=contrast=1.05:saturation=1.08")
             sh("ffmpeg", "-y", "-loop", "1", "-i", str(src), "-vf", vf, "-frames:v", str(fr), "-pix_fmt", "yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", str(out))
             clips.append(out)
-    (work / "v.txt").write_text("".join(f"file '{c.resolve()}'\n" for c in clips))
+    (work / "v.txt").write_text("".join(f"file '{c.resolve().as_posix()}'\n" for c in clips), encoding="utf-8")
     sh("ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(work / "v.txt"), "-c", "copy", str(work / "video.mp4"))
 
 def mix(beats, al, dur, voice, key, work):
@@ -179,7 +179,7 @@ def checks(work, out, cues=0):
     return dict(pauses_over_200ms_excluding_cue_windows=max(0, len(pauses) - cues), loud=loud(out, "short"), motion=motion(out, "short"))
 
 if __name__ == "__main__":
-    sb = json.loads(pathlib.Path(sys.argv[1]).read_text()); out = pathlib.Path(sys.argv[2])
+    sb = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")); out = pathlib.Path(sys.argv[2])
     errs = validate(sb)
     if errs: print("STORYBOARD REJECTED:\n- " + "\n- ".join(errs)); sys.exit(2)
     work = out.with_suffix(""); work.mkdir(parents=True, exist_ok=True)
@@ -193,9 +193,10 @@ if __name__ == "__main__":
             for j in range(i + 1, len(al)):
                 al[j]["start"] += gap; al[j]["end"] += gap; al[j]["words"] = [(w, s0 + gap, s1 + gap) for w, s0, s1 in al[j]["words"]]
             dur += gap
-    (work / "caps.ass").write_text(captions(al, sb["beats"], dur)); shots(sb["beats"], al, dur, work)
+    (work / "caps.ass").write_text(captions(al, sb["beats"], dur), encoding="utf-8"); shots(sb["beats"], al, dur, work)
     mix(sb["beats"], al, dur, v, sb.get("key", "D"), work)
-    sh("ffmpeg", "-y", "-i", str(work / "video.mp4"), "-i", str(work / "master.wav"), "-vf", f"ass={work / 'caps.ass'}",
+    from fonts import ffpath, FONT_DIR
+    sh("ffmpeg", "-y", "-i", str(work / "video.mp4"), "-i", str(work / "master.wav"), "-vf", f"ass={ffpath(work / 'caps.ass')}:fontsdir={ffpath(FONT_DIR)}",
        "-c:v", "libx264", "-preset", "slow", "-crf", "22", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "192k", "-shortest", str(out))
-    json.dump(dict(alignment=al, duration=dur), open(work / "alignment.json", "w"), indent=1)
+    json.dump(dict(alignment=al, duration=dur), open(work / "alignment.json", "w", encoding="utf-8"), indent=1)
     print(json.dumps(checks(work, out, sum(1 for b in sb["beats"] if b.get("cue")))))

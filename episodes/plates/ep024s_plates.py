@@ -1,10 +1,11 @@
 """Self-made plates for EP024s (the Moon's hidden face). python3 episodes/plates/ep024s_plates.py"""
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parents[2] / "pipeline")); from fonts import font_path as _font
 import numpy as np, math
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from pathlib import Path
 W, H = 1188, 2112
 OUT = Path(__file__).resolve().parents[2] / "assets/pd"
-F = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+F = _font("DejaVuSans-Bold.ttf")
 big, mid, sm = (ImageFont.truetype(F, s) for s in (60, 44, 34))
 g = np.random.default_rng(24)
 

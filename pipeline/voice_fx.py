@@ -44,10 +44,10 @@ def render(preset, text, out, seed=3):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
                         f"asetrate={int(sr * r)},aresample={sr},atempo={1 / r:.4f}", o], check=True)
         files.append(o)
-    lst = tmp / "list.txt"; lst.write_text("".join(f"file '{f.resolve()}'\n" for f in files))
+    lst = tmp / "list.txt"; lst.write_text("".join(f"file '{f.resolve().as_posix()}'\n" for f in files), encoding="utf-8")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
                     "-af", p["fx"] + ",loudnorm=I=-16:TP=-1.5", out], check=True)
     return out
 
 if __name__ == "__main__":
-    render(sys.argv[1], pathlib.Path(sys.argv[2]).read_text(), sys.argv[3])
+    render(sys.argv[1], pathlib.Path(sys.argv[2]).read_text(encoding="utf-8"), sys.argv[3])

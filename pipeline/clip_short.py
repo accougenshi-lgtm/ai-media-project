@@ -13,7 +13,7 @@ def facts(epdir):
     out = []
     for f in sorted(pathlib.Path(epdir).glob("ch*.times")):
         ch = int(f.stem[2:])
-        for i, line in enumerate(f.read_text().splitlines()):
+        for i, line in enumerate(f.read_text(encoding="utf-8").splitlines()):
             a, b, p = line.split("\t", 2)
             if not re.match(r"Fact [a-z ]+[.:]", p): continue
             dur = float(b) - float(a)
@@ -22,7 +22,7 @@ def facts(epdir):
             out.append(dict(ch=ch, idx=i, start=float(a), end=float(b), dur=dur, text=p, score=round(score, 1)))
     return out
 
-def used(): return json.loads(USED.read_text()) if USED.exists() else []
+def used(): return json.loads(USED.read_text(encoding="utf-8")) if USED.exists() else []
 
 def ass_time(t): return f"{int(t//3600)}:{int(t%3600//60):02}:{t%60:05.2f}"
 
@@ -79,7 +79,7 @@ def make(epdir, ch, idx, out, speed=1.08, kind=None, hook=None):
         a, b = (c[0].start - t0) / speed, (c[-1].end - t0) / speed + 0.05
         txt = re.sub(r"\s+-|^-", " ", " ".join(w.word.strip() for w in c)).strip()   # STT splits "human-made" into "human" "-made"
         ass.append(f"Dialogue: 0,{ass_time(max(a,0))},{ass_time(b)},Cap,{esc(txt.upper())}")
-    (tmp / "caps.ass").write_text("\n".join(ass))
+    (tmp / "caps.ass").write_text("\n".join(ass), encoding="utf-8")
     # video: vertical crop of the chapter painting with a slow pan (2400x1350 → 760x1350 window → 1080x1920)
     png = epdir / f"ch{ch:02}.png"
     if kind:  # topic-matched painting, painted natively in portrait so the subject fills the frame
@@ -87,7 +87,8 @@ def make(epdir, ch, idx, out, speed=1.08, kind=None, hook=None):
         se.OW, se.OH = 1188, 2112; se.paint(kind, seed=ch * 100 + idx).save(tmp / "bg.png"); png = tmp / "bg.png"
     vf = (f"scale=w='trunc(1188*(1+0.09*t/{dur:.2f})/2)*2':h=-2:eval=frame:flags=bicubic,crop=1080:1920:(iw-1080)/2:(ih-1920)/2," if kind else
           f"crop=760:1350:x='(iw-760)*(0.25+0.5*t/{dur:.2f})':y=0,scale=1080:1920:flags=lanczos,")
-    vf += (f"ass={tmp/'caps.ass'},fade=t=in:st=0:d=0.25,fade=t=out:st={dur-0.4:.2f}:d=0.4")
+    from fonts import ffpath, FONT_DIR
+    vf += (f"ass={ffpath(tmp/'caps.ass')}:fontsdir={ffpath(FONT_DIR)},fade=t=in:st=0:d=0.25,fade=t=out:st={dur-0.4:.2f}:d=0.4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "30", "-i", str(png), "-i", str(tmp / "audio.wav"),
                     "-vf", vf, "-t", f"{dur:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "192k", "-shortest", str(out)], check=True)

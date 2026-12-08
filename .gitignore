@@ -1,4 +1,5 @@
 models/
+assets/fonts/
 output/
 __pycache__/
 *.wav

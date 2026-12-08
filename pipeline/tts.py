@@ -17,5 +17,5 @@ def narrate(text, out, voice="bm_george", speed=0.95, pause=0.55):
     return out
 
 if __name__ == "__main__":
-    txt = pathlib.Path(sys.argv[1]).read_text()
+    txt = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")
     narrate(txt, sys.argv[2], *(sys.argv[3:4] or []), *( [float(sys.argv[4])] if len(sys.argv) > 4 else []))

@@ -1,4 +1,5 @@
 """EP025 thumbnail (1280x720): 2-label split, small near side vs large hidden far side. Self-made."""
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parents[2] / "pipeline")); from fonts import font_path as _font
 import sys, pathlib
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -7,7 +8,7 @@ spec = importlib.util.spec_from_file_location("p24", pathlib.Path(__file__).with
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 src = open(spec.origin).read().split("# 1 near side vs far side")[0]   # reuse moon() + helpers only
 ns = {"__file__": spec.origin}; exec(src, ns)
-W, H = 1280, 720; F = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+W, H = 1280, 720; F = _font("DejaVuSans-Bold.ttf")
 im = Image.new("RGB", (W, H), (3, 4, 10)); d = ImageDraw.Draw(im)
 g = ns["g"]
 for y, x in zip(g.integers(0, H, 500), g.integers(0, W, 500)): d.point((int(x), int(y)), fill=(150, 150, 175))

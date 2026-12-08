@@ -35,7 +35,7 @@ def study_youtube(url, slug, focus=""):
     p = OUT / f"{slug}.md"
     p.write_text(f"# Study: {slug}\nSource: {url} · watched by {m} (Gemini) on {datetime.date.today()}\n"
                  f"{'Focus: ' + focus if focus else ''}\n\n> Gemini's description is research input, not a source: verify anything before it goes in a script.\n\n"
-                 f"{txt}\n\n## Takeaways for our channel\n- \n")
+                 f"{txt}\n\n## Takeaways for our channel\n- \n", encoding="utf-8")
     print(p)
 
 def run(*a): return subprocess.run(a, capture_output=True, text=True)
@@ -77,7 +77,7 @@ def study(src, slug, focus=""):
           f"## Contact sheet\n![sheet]({slug}_sheet.jpg)", "",
           "## Transcript", *[f"- `{s.start:5.1f}` {s.text.strip()}" for s in segs], "",
           "## Takeaways (fill in after watching the sheet)", "- "]
-    p = OUT / f"{slug}.md"; p.write_text("\n".join(l for l in md if l is not None) + "\n"); print(p)
+    p = OUT / f"{slug}.md"; p.write_text("\n".join(l for l in md if l is not None) + "\n", encoding="utf-8"); print(p)
 
 if __name__ == "__main__":
     a = sys.argv[1:]; focus = a[2] if len(a) > 2 else ""

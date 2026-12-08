@@ -7,7 +7,9 @@ from PIL import Image, ImageFilter, ImageDraw, ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OW, OH, CW, CH, FPS = 2400, 1350, 1920, 1080, 24
-SERIF = "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"
+import sys; sys.path.insert(0, str(ROOT / "pipeline"))
+from fonts import font_path, ffpath
+SERIF = font_path("DejaVuSerif.ttf")
 
 # ---------------- procedural painting ----------------
 def smooth_noise(h, w, scale, rng):
@@ -214,7 +216,7 @@ def yt_ts(x): return f"{int(x//3600)}:{int(x%3600//60):02}:{int(x%60):02}" if x 
 
 def build(script_md, visuals, out_mp4, title_font=64):
     work = pathlib.Path(out_mp4).with_suffix(""); work.mkdir(parents=True, exist_ok=True)
-    chapters = re.findall(r"^## (.+?)\n(.*?)(?=^## |\Z)", pathlib.Path(script_md).read_text(), re.S | re.M)
+    chapters = re.findall(r"^## (.+?)\n(.*?)(?=^## |\Z)", pathlib.Path(script_md).read_text(encoding="utf-8"), re.S | re.M)
     parts, srt, chap_lines, clock = [], [], [], 0.0
     for i, (title, body) in enumerate(chapters):
         wav = work / f"ch{i:02}.wav"; mp4 = work / f"ch{i:02}.mp4"; png = work / f"ch{i:02}.png"
@@ -225,7 +227,7 @@ def build(script_md, visuals, out_mp4, title_font=64):
             safe = title.replace("'", "’").replace(":", "\\:")
             dx = 1 if i % 2 == 0 else -1
             vf = (f"crop={CW}:{CH}:x='(iw-{CW})/2+{dx}*(iw-{CW})/2*(2*t/{dur:.2f}-1)':y='(ih-{CH})/2+40*sin(t/40)',"
-                  f"drawtext=fontfile={SERIF}:text='{safe}':fontsize={title_font}:fontcolor=white@0.85:"
+                  f"drawtext=fontfile={ffpath(SERIF)}:text='{safe}':fontsize={title_font}:fontcolor=white@0.85:"
                   f"x=(w-text_w)/2:y=h*0.80:alpha='if(lt(t,1),0,if(lt(t,3),(t-1)/2,if(lt(t,9),1,if(lt(t,11),(11-t)/2,0))))',"
                   f"fade=t=in:st=0:d=2,fade=t=out:st={dur-2:.2f}:d=2")
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", str(FPS), "-i", str(png),
@@ -233,21 +235,21 @@ def build(script_md, visuals, out_mp4, title_font=64):
                             "-tune", "stillimage", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
                             "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-af", "apad", str(mp4.with_suffix(".part.mp4"))], check=True)
             mp4.with_suffix(".part.mp4").rename(mp4)  # atomic: a killed render never leaves a half-written chapter
-            (work / f"ch{i:02}.times").write_text("\n".join(f"{a}\t{b}\t{p}" for a, b, p in times))
+            (work / f"ch{i:02}.times").write_text("\n".join(f"{a}\t{b}\t{p}" for a, b, p in times), encoding="utf-8")
         dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
                                    capture_output=True, text=True).stdout)
-        for line in (work / f"ch{i:02}.times").read_text().splitlines():
+        for line in (work / f"ch{i:02}.times").read_text(encoding="utf-8").splitlines():
             a, b, p = line.split("\t", 2); srt.append((clock + float(a), clock + float(b), p))
         chap_lines.append(f"{yt_ts(clock)} {title}"); parts.append(mp4); clock += dur
         print(f"chapter {i+1}/{len(chapters)} {title}: {dur/60:.1f} min", flush=True)
-    lst = work / "parts.txt"; lst.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
+    lst = work / "parts.txt"; lst.write_text("".join(f"file '{p.resolve().as_posix()}'\n" for p in parts), encoding="utf-8")
     joined = work / "joined.mp4"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(joined)], check=True)
     pad = work / "pad.wav"; ambient_pad(str(pad), clock + 5)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(joined), "-i", str(pad), "-filter_complex",
                     "[0:a]loudnorm=I=-19:TP=-2[v];[1:a]volume=0.55,aresample=48000[m];[v][m]amix=inputs=2:normalize=0:duration=first[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", str(out_mp4)], check=True)
-    with open(work / "captions.srt", "w") as fh:
+    with open(work / "captions.srt", "w", encoding="utf-8") as fh:
         for n, (a, b, p) in enumerate(srt, 1): fh.write(f"{n}\n{ts(a)} --> {ts(b)}\n{p}\n\n")
-    (work / "chapters.txt").write_text("\n".join(chap_lines) + "\n")
+    (work / "chapters.txt").write_text("\n".join(chap_lines) + "\n", encoding="utf-8")
     return clock

@@ -1,10 +1,11 @@
 """Self-made plates for EP022s (Nibiru vs WISE). python3 episodes/plates/ep022s_plates.py"""
+import sys as _s, pathlib as _p; _s.path.insert(0, str(_p.Path(__file__).resolve().parents[2] / "pipeline")); from fonts import font_path as _font
 import numpy as np, math
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from pathlib import Path
 W, H = 1188, 2112
 OUT = Path(__file__).resolve().parents[2] / "assets/pd"
-F = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+F = _font("DejaVuSans-Bold.ttf")
 g = np.random.default_rng(22)
 
 # 1 infrared all-sky survey look: false-colour dust + point sources on an oval grid

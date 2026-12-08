@@ -47,7 +47,7 @@ def norm(t):
 PHONETIC = {"de morphos": "dimorphos", "demorphos": "dimorphos", "dimorphous": "dimorphos"}
 
 def script_text(p):
-    s = pathlib.Path(p).read_text()
+    s = pathlib.Path(p).read_text(encoding="utf-8")
     if p.endswith(".py"):  # pull narration strings out of SCENES
         s = " ".join(re.findall(r'text="([^"]+)"', s))
     return re.sub(r"^## .*$", "", s, flags=re.M)
