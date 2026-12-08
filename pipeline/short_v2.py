@@ -11,6 +11,7 @@ CACHE = ROOT / "assets" / "cache"; CACHE.mkdir(parents=True, exist_ok=True); SR 
 NUM = re.compile(r"\d|\b(hundred|thousand|million|billion|trillion|octaves?|light years?)\b", re.I)
 HEDGE = re.compile(r"\b(in a way|sort of|kind of|maybe|perhaps|might)\b", re.I)
 def sh(*a): subprocess.run(a, check=True, capture_output=True)
+from fonts import QSV
 
 def validate(sb):
     errs, b = [], sb["beats"]
@@ -137,7 +138,7 @@ def shots(beats, al, dur, work):
             vf = (f"scale=1188:2112:force_original_aspect_ratio=increase,crop=1188:2112,"
                   f"zoompan=z='{z0}+{dz}*on':x='iw/2-(iw/zoom/2)+{(-1) ** k * 18}*on/{fr}':y='ih/2-(ih/zoom/2)':d={fr}:s=1080x1920:fps={FPS},"
                   f"vignette=PI/4.5,noise=alls=7:allf=t,eq=contrast=1.05:saturation=1.08")
-            sh("ffmpeg", "-y", "-loop", "1", "-i", str(src), "-vf", vf, "-frames:v", str(fr), "-pix_fmt", "yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", str(out))
+            sh("ffmpeg", "-y", "-loop", "1", "-i", str(src), "-vf", vf, "-frames:v", str(fr), *QSV, str(out))
             clips.append(out)
     (work / "v.txt").write_text("".join(f"file '{c.resolve().as_posix()}'\n" for c in clips), encoding="utf-8")
     sh("ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(work / "v.txt"), "-c", "copy", str(work / "video.mp4"))
@@ -197,6 +198,6 @@ if __name__ == "__main__":
     mix(sb["beats"], al, dur, v, sb.get("key", "D"), work)
     from fonts import ffpath, FONT_DIR
     sh("ffmpeg", "-y", "-i", str(work / "video.mp4"), "-i", str(work / "master.wav"), "-vf", f"ass={ffpath(work / 'caps.ass')}:fontsdir={ffpath(FONT_DIR)}",
-       "-c:v", "libx264", "-preset", "slow", "-crf", "22", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p", "-movflags", "+faststart", "-c:a", "aac", "-b:a", "192k", "-shortest", str(out))
+       *QSV, "-movflags", "+faststart", "-c:a", "aac", "-b:a", "192k", "-shortest", str(out))
     json.dump(dict(alignment=al, duration=dur), open(work / "alignment.json", "w", encoding="utf-8"), indent=1)
     print(json.dumps(checks(work, out, sum(1 for b in sb["beats"] if b.get("cue")))))

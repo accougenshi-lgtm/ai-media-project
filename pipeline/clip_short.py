@@ -87,10 +87,10 @@ def make(epdir, ch, idx, out, speed=1.08, kind=None, hook=None):
         se.OW, se.OH = 1188, 2112; se.paint(kind, seed=ch * 100 + idx).save(tmp / "bg.png"); png = tmp / "bg.png"
     vf = (f"scale=w='trunc(1188*(1+0.09*t/{dur:.2f})/2)*2':h=-2:eval=frame:flags=bicubic,crop=1080:1920:(iw-1080)/2:(ih-1920)/2," if kind else
           f"crop=760:1350:x='(iw-760)*(0.25+0.5*t/{dur:.2f})':y=0,scale=1080:1920:flags=lanczos,")
-    from fonts import ffpath, FONT_DIR
+    from fonts import ffpath, FONT_DIR, QSV
     vf += (f"ass={ffpath(tmp/'caps.ass')}:fontsdir={ffpath(FONT_DIR)},fade=t=in:st=0:d=0.25,fade=t=out:st={dur-0.4:.2f}:d=0.4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", "30", "-i", str(png), "-i", str(tmp / "audio.wav"),
-                    "-vf", vf, "-t", f"{dur:.2f}", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p",
+                    "-vf", vf, "-t", f"{dur:.2f}", *QSV,
                     "-c:a", "aac", "-b:a", "192k", "-shortest", str(out)], check=True)
     u = used(); u.append(f"{epdir.name}:{ch}:{idx}"); USED.write_text(json.dumps(u))
     print(json.dumps(dict(out=str(out), dur=round(dur, 1), hook=hook)))

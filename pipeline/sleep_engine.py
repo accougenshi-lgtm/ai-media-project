@@ -8,7 +8,7 @@ from PIL import Image, ImageFilter, ImageDraw, ImageFont
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OW, OH, CW, CH, FPS = 2400, 1350, 1920, 1080, 24
 import sys; sys.path.insert(0, str(ROOT / "pipeline"))
-from fonts import font_path, ffpath
+from fonts import font_path, ffpath, QSV
 SERIF = font_path("DejaVuSerif.ttf")
 
 # ---------------- procedural painting ----------------
@@ -231,8 +231,7 @@ def build(script_md, visuals, out_mp4, title_font=64):
                   f"x=(w-text_w)/2:y=h*0.80:alpha='if(lt(t,1),0,if(lt(t,3),(t-1)/2,if(lt(t,9),1,if(lt(t,11),(11-t)/2,0))))',"
                   f"fade=t=in:st=0:d=2,fade=t=out:st={dur-2:.2f}:d=2")
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", str(FPS), "-i", str(png),
-                            "-i", str(wav), "-vf", vf, "-t", f"{dur:.2f}", "-c:v", "libx264", "-preset", "veryfast",
-                            "-tune", "stillimage", "-crf", "20", "-pix_fmt", "yuv420p", "-r", str(FPS),
+                            "-i", str(wav), "-vf", vf, "-t", f"{dur:.2f}", *QSV, "-r", str(FPS),
                             "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-af", "apad", str(mp4.with_suffix(".part.mp4"))], check=True)
             mp4.with_suffix(".part.mp4").rename(mp4)  # atomic: a killed render never leaves a half-written chapter
             (work / f"ch{i:02}.times").write_text("\n".join(f"{a}\t{b}\t{p}" for a, b, p in times), encoding="utf-8")

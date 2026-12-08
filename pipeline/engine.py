@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 W, H, FPS = 1080, 1920, 30
 import sys; sys.path.insert(0, str(ROOT / "pipeline"))
-from fonts import font_path
+from fonts import font_path, QSV
 FONT_B = font_path("DejaVuSans-Bold.ttf")
 FONT_R = font_path("DejaVuSans.ttf")
 ACCENT, WHITE, DIM, BG = (255, 186, 73), (245, 245, 240), (150, 160, 175), (8, 10, 20)
@@ -101,7 +101,7 @@ def build(scenes, out_path, voice="dark", speed=1.0, music=None):
     sf.write(work / "narration.wav", np.concatenate(audio), sr)
     # encode frames
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                           "-i", str(work / "narration.wav"), "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+                           "-i", str(work / "narration.wav"), *QSV,
                            "-c:a", "aac", "-b:a", "192k", "-af", "loudnorm=I=-14:TP=-1.5", "-shortest", str(out_path)], stdin=subprocess.PIPE)
     sec = 0.0
     for s, d in zip(scenes, durs):
