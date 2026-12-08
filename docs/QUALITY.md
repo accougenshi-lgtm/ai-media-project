@@ -32,6 +32,11 @@ Score 1–10 and log it in `docs/qc_log.md`.
 | EP004 Moon leaving (Short) | 5 | 5 (2D motion graphics) | 8 | 7 | 7 | 6 (no music/SFX) | 6 | 7 | 8 | 9 |
 Weakest areas: **animation and visual quality**, then **audio** (no SFX/music in Shorts).
 
+## Owner direction on visuals (2026-12-08)
+- Simple or cartoonish visuals are fine **as long as real footage is cut in between** (NASA/ESA-PD photos and video, mission imagery), plus standard editing craft (motion, cuts on purpose, captions, sound design).
+- No graphics card / paid render power until growth makes visuals the actual bottleneck. Production now runs on the owner's PC (i5-10500, Intel UHD 630 Quick Sync): a 60-min sleep video renders in ~35 min, so Blender shots are affordable in time, not just money.
+- Priority order for visual upgrades: more real footage per video > editing tricks/pacing > 3D hero shots.
+
 ## Upgrade roadmap (free tools only)
 1. **Blender 3D hero shots** (installed 2026-11-22, `pipeline/blender/space_shot.py`): Cycles on CPU ≈ 12 s/frame at 540×960
    while sharing the CPU → a 4 s shot ≈ 20 min. Plan 1–2 hero shots per Short, rendered ahead in the 10 AM session.
