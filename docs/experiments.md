@@ -253,3 +253,7 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
 - Tooling: short_v2 storyboards accept `"bg": {"clip": "<repo-relative mp4>", "ss", "x", "fit"}` for self-made animated shots; example episodes/ep032s_clips.py.
 - Caption trap: Whisper homophones ("brake"/"break") and words next to a hyphenated number ("spin sixty-four" → "spins 64") slip through the caption spelling fix. Reword the line, and read caps.ass before upload.
 - Public counts recorded (13:33 PT): EP024s Moon 851 views at 6.1 h; EP023s CERN 326 at 24 h; EP015 rock rain 207 at 7 d.
+
+## 2026-12-09 EP033s showpiece Short (owner request)
+- **Hypothesis:** cinematic ray-traced visuals cut to a real music drop beat recent Shorts on 72 h public views. Several things change at once (music, 60 fps, 3D visuals, dark grade, 22.7 s), so a win only says the style works; then test music and visuals separately. Result: pending (not yet published).
+- Tools: pipeline/blackhole.py (CPU black hole ray tracer), episodes/ep033s_fall_in.py + ep033s_audio.py (hand-cut to the music; not short_v2).

@@ -815,5 +815,29 @@
   "used_in": "EP032s",
   "source": "https://images.nasa.gov/details/GSFC_20170822_Total_m12690_Eclipse",
   "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/s84-27017.jpg",
+  "nasa_id": "s84-27017",
+  "title": "STS-41B untethered EVA with the Manned Maneuvering Unit, 1984",
+  "credit": "NASA",
+  "used_in": "EP033s",
+  "source": "https://images.nasa.gov/details/s84-27017",
+  "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/evil-approach.wav",
+  "title": "Evil Approach",
+  "credit": "nene (OpenGameArt)",
+  "used_in": "EP033s",
+  "source": "https://opengameart.org/content/evil-approach",
+  "license": "CC0 as stated on the page; fetched 2026-12-09"
+ },
+ {
+  "file": "output/ep033s/video.mp4",
+  "title": "Ray-traced Schwarzschild black hole",
+  "credit": "self-made (pipeline/blackhole.py)",
+  "used_in": "EP033s",
+  "license": "self-made"
  }
 ]
