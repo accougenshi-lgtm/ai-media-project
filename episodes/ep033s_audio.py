@@ -70,7 +70,7 @@ sv.sh("ffmpeg", "-y", "-i", str(WK / "premaster.wav"), "-af", f"volume={g:.2f}dB
 r2 = lambda a, b, y: 20 * np.log10(np.sqrt((y[int(a * SR):int(b * SR)] ** 2).mean()) + 1e-9)
 for i, ((t0, s), d) in enumerate(zip(LINES, loc)): print(f"line {i} {t0:.2f}-{t0 + d:.2f}  voice {r2(t0, t0 + d, V * 1.15):.1f} dB vs bed {r2(t0, t0 + d, (M * 1.0 * duck[:, None] + X * .55).mean(1)):.1f} dB")
 # captions: short chunks, one accent word
-AMB, RED, WHT = r"{\c&H3AB0FF&}", r"{\c&H3030FF&}", r"{\c&HF2F2F2&}"; HOT = {"black": AMB, "hole": AMB, "red": RED, "freeze": RED, "falling": AMB, "deeper": AMB, "in": "", "future": AMB}
+AMB, RED, WHT = r"{\c&H3AB0FF&}", r"{\c&H3030FF&}", r"{\c&HF2F2F2&}"; ICE = r"{\c&HFFE08A&}"; HOT = {"black": AMB, "hole": AMB, "red": RED, "freeze": ICE, "falling": AMB, "deeper": AMB, "in": "", "future": AMB}
 CH = [[3, 2, 3, 3], [3, 3, 2, 2, 2], [3, 3], [2, 2], [2, 3, 3], [3, 2, 3], [3]]
 A = ["[Script Info]", "PlayResX: 1080", "PlayResY: 1920", "WrapStyle: 2", "", "[V4+ Styles]", "Format: Name,Fontname,Fontsize,PrimaryColour,OutlineColour,BackColour,Bold,Alignment,MarginL,MarginR,MarginV,BorderStyle,Outline,Shadow,Spacing",
      "Style: Cap,DejaVu Sans,80,&H00F2F2F2,&H00000000,&H96000000,1,2,70,120,520,1,5,2,1", "Style: Head,DejaVu Sans,38,&H00E8E8E8,&H00000000,&H96000000,1,8,90,90,230,1,2,0,10", "Style: Clk,DejaVu Sans,84,&H003AB0FF,&H00000000,&H96000000,1,8,90,90,285,1,3,0,4", "", "[Events]", "Format: Layer,Start,End,Style,Text"]
