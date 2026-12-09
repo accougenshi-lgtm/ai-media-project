@@ -247,3 +247,9 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
 
 ## 2026-12-09 ~11:33 PT work block (PC, scheduled)
 - EP031 sleep finished for Fri 12-11 21:00. Planned variable was the journey with a scene-first opening. **A second change was added on purpose:** real NASA photos on 21 of 28 chapters (owner's 12-08 visual direction: simple visuals only if real imagery is cut in; the paintings repeated Mars x3 and the ice giant x4). So a difference vs EP029 at 7 d can't be pinned on either change alone. Result: pending.
+
+## 2026-12-09 ~13:30 PT work block (PC, scheduled)
+- Open Fri slots already have approved drafts (EP031s, EP031 sleep), so this block built EP032s for Sat 12-12 09:30 from the 11 AM plan. **Variable: length; it came out at 20.3 s** (plan ≤28 s; control 44–50 s). Extra confound to note when scoring: animated shots built on real NASA media, not stills. Result: pending (72 h public views).
+- Tooling: short_v2 storyboards accept `"bg": {"clip": "<repo-relative mp4>", "ss", "x", "fit"}` for self-made animated shots; example episodes/ep032s_clips.py.
+- Caption trap: Whisper homophones ("brake"/"break") and words next to a hyphenated number ("spin sixty-four" → "spins 64") slip through the caption spelling fix. Reword the line, and read caps.ass before upload.
+- Public counts recorded (13:33 PT): EP024s Moon 851 views at 6.1 h; EP023s CERN 326 at 24 h; EP015 rock rain 207 at 7 d.

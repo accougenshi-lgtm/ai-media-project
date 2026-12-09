@@ -143,14 +143,14 @@ def shots(beats, al, dur, work):
                 px.render(ROOT / b["bg"]["parallax"], out, (1080, 1920), max(d, 2 / FPS), FPS, cam)
                 clips.append(out)
             continue
-        if "video" in b["bg"]:   # real NASA footage: "ss" start s, "x" left edge of the crop (0..1 of the spare width), "fit" <1 shrinks onto black
+        if "video" in b["bg"] or "clip" in b["bg"]:   # "clip" = self-made mp4 path under the repo; real NASA footage: "ss" start s, "x" left edge of the crop (0..1 of the spare width), "fit" <1 shrinks onto black
             v = b["bg"]; n = max(1, int(np.ceil((t1 - t0) / 2.4))); d = (t1 - t0) / n; fit = v.get("fit", 1.0)
             for k in range(n):
                 fr = max(1, int(round(d * FPS))); z = 1.07 if k % 2 else 1.0; h = int(1920 * fit * z) // 2 * 2   # punch-in on every other cut
                 out = work / f"s{i}_{k}.mp4"
                 vf = (f"fps={FPS},scale=-2:{h},crop='min(iw,1080)':'min(ih,1920)':'(iw-ow)*{v.get('x', 0.5)}':'(ih-oh)/2',pad=1080:1920:(ow-iw)/2:(oh-ih)/2,"
                       f"setsar=1,vignette=PI/4.5,noise=alls=5:allf=t,eq=contrast=1.05:saturation=1.08")
-                sh("ffmpeg", "-y", "-ss", str(v.get("ss", 0) + k * d), "-i", str(nasa_video(v["video"])), "-an", "-vf", vf, "-frames:v", str(fr), *QSV, str(out))
+                sh("ffmpeg", "-y", "-ss", str(v.get("ss", 0) + k * d), "-i", str(ROOT / v["clip"] if "clip" in v else nasa_video(v["video"])), "-an", "-vf", vf, "-frames:v", str(fr), *QSV, str(out))
                 clips.append(out)
             continue
         if "nasa" in b["bg"]: src = nasa(b["bg"]["nasa"])

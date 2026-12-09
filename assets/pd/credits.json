@@ -27,7 +27,7 @@
   "file": "assets/cache/GSFC_20171208_Archive_e001861.jpg",
   "nasa_id": "GSFC_20171208_Archive_e001861",
   "title": "Full Moon (NASA Goddard)",
-  "used_in": "EP006, EP008",
+  "used_in": "EP006, EP008, EP032s",
   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001861",
   "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-26 unless noted"
  },
@@ -778,6 +778,42 @@
   "credit": "NASA/JPL/University of Arizona",
   "used_in": "EP031 thumbnail",
   "source": "https://images.nasa.gov/details/PIA02873",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/MAF_20230801_SupermoonTL.mp4",
+  "nasa_id": "MAF_20230801_SupermoonTL",
+  "title": "August Full Moon Rises Over City of New Orleans",
+  "credit": "NASA/Michoud",
+  "used_in": "EP032s",
+  "source": "https://images.nasa.gov/details/MAF_20230801_SupermoonTL",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/PIA01912.jpg",
+  "nasa_id": "PIA01912",
+  "title": "Bay of Fundy",
+  "credit": "NASA Terra/ASTER",
+  "used_in": "EP032s",
+  "source": "https://images.nasa.gov/details/PIA01912",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/TIMEWARP_ECLIPSE.mp4",
+  "nasa_id": "TIME WARP TOTAL SOLAR ECLIPSE TIMELAPSE_HD",
+  "title": "Total Solar Eclipse 2024: Official NASA Broadcast, Mazatlan",
+  "credit": "NASA",
+  "used_in": "EP032s",
+  "source": "https://images.nasa.gov/details/TIME WARP TOTAL SOLAR ECLIPSE TIMELAPSE_HD",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/GSFC_20170822_Total_m12690_Eclipse.mp4",
+  "nasa_id": "GSFC_20170822_Total_m12690_Eclipse",
+  "title": "An EPIC View of the 2017 Total Solar Eclipse",
+  "credit": "NASA Goddard / DSCOVR EPIC",
+  "used_in": "EP032s",
+  "source": "https://images.nasa.gov/details/GSFC_20170822_Total_m12690_Eclipse",
   "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-09"
  }
 ]

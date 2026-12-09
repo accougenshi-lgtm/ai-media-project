@@ -1,0 +1,18 @@
+{
+ "key": "D",
+ "loop": true,
+ "beats": [
+  {"text": "If the Moon came twice as close, it would look twice as wide, and shine four times brighter.",
+   "header": "192,200 km away", "bg": {"clip": "output/ep032s_clips/moon.mp4", "ss": 0}, "sfx": "impact", "anchor": "dashed ring = today's Moon"},
+  {"text": "Its pull on our tides would be eight times stronger.",
+   "header": "Today: Bay of Fundy from space", "bg": {"clip": "output/ep032s_clips/tide.mp4", "ss": 0}, "sfx": "whoosh", "anchor": "2 x 2 x 2"},
+  {"text": "A full moon would come around every ten days.",
+   "header": "Three months in one", "bg": {"clip": "output/ep032s_clips/phases.mp4", "ss": 0}, "anchor": "29.5 days today"},
+  {"text": "And when it crossed the Sun, darkness could last half an hour.",
+   "header": "Up to 31 minutes of night", "bg": {"clip": "output/ep032s_clips/swallow.mp4", "ss": 0}, "sfx": "impact", "anchor": "about 31 min at best"},
+  {"text": "Today's limit is about seven and a half minutes.",
+   "header": "Real eclipse, April 2024", "bg": {"clip": "output/ep032s_clips/totality.mp4", "ss": 0}, "anchor": "7 m 29 s in 2186"},
+  {"text": "Even its drag on Earth's spin would be sixty-four times stronger. And that's only",
+   "header": "Simplest tidal model", "bg": {"video": "GSFC_20170822_Total_m12690_Eclipse", "ss": 19.8, "fit": 0.58}, "sfx": "whoosh", "anchor": "2 to the 6th power"}
+ ]
+}
