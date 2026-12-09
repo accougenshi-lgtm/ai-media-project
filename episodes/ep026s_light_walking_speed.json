@@ -1,0 +1,58 @@
+{
+ "key": "E",
+ "loop": true,
+ "beats": [
+  {
+   "text": "If light moved at walking speed, the sunlight on your face right now would have left the Sun back in the Bronze Age.",
+   "header": "Light slowed to 1.4 m/s",
+   "bg": {"file": "assets/pd/ep026s_sun_visible.png"},
+   "sfx": "impact",
+   "anchor": "Sun to you: about 3,400 years"
+  },
+  {
+   "text": "The full moon tonight would really be the Moon from almost nine years ago.",
+   "header": "Moonlight in transit: 8.7 years",
+   "bg": {"nasa": "GSFC_20171208_Archive_e001861"},
+   "anchor": "384,400 km at a stroll"
+  },
+  {
+   "text": "Wave at a friend across a big room, and they would see it five seconds later, long after your hand was down.",
+   "header": "Across the room",
+   "bg": {"file": "assets/pd/ep026s_wave.png"},
+   "sfx": "whoosh",
+   "anchor": "5 s, about one slow breath"
+  },
+  {
+   "text": "Even your mirror would lag. Stand a metre away, and your reflection shows you from almost a second and a half ago.",
+   "header": "Mirror delay",
+   "bg": {"file": "assets/pd/ep026s_mirror.png"},
+   "anchor": "2 m round trip: 1.4 s"
+  },
+  {
+   "text": "Here is the catch. Light speed is the universe's speed limit, so you could never actually reach an average walking pace. Each step closer would cost more energy, forever.",
+   "header": "Nothing outruns light",
+   "bg": {"file": "assets/pd/ep026s_limit.png"},
+   "sfx": "impact",
+   "anchor": "average walk ≈ 1.4 m/s = the limit"
+  },
+  {
+   "text": "Even a slow stroll would make your watch tick almost a third slower than a friend standing still.",
+   "header": "Time dilation at 1 m/s",
+   "bg": {"file": "assets/pd/ep026s_clocks.png"},
+   "anchor": "10 s for them, 7 s for you"
+  },
+  {
+   "text": "And this is not pure fiction. In 1999, physicists slowed real light to seventeen metres per second inside a cloud of atoms chilled to near absolute zero.",
+   "header": "Hau et al., Nature, 1999",
+   "bg": {"nasa": "PIA18786"},
+   "sfx": "whoosh",
+   "anchor": "17 m/s ≈ 38 mph, city traffic"
+  },
+  {
+   "text": "Out here it covers more than a billion kilometres every hour, which is lucky, because",
+   "header": "Real light: 1.08 billion km/h",
+   "bg": {"parallax": "assets/parallax/red_sun.json"},
+   "anchor": "7.5 laps of Earth every second"
+  }
+ ]
+}

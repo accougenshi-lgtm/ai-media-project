@@ -50,6 +50,8 @@ def script_text(p):
     s = pathlib.Path(p).read_text(encoding="utf-8")
     if p.endswith(".py"):  # pull narration strings out of SCENES
         s = " ".join(re.findall(r'text="([^"]+)"', s))
+    elif p.endswith(".json"):  # short_v2 storyboard: only the spoken beat text (not headers, anchors or asset ids)
+        s = " ".join(b["text"] for b in json.loads(s)["beats"])
     return re.sub(r"^## .*$", "", s, flags=re.M)
 
 def audio(video, script):

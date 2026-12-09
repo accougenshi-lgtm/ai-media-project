@@ -321,5 +321,57 @@
   "title": "Lunar crust cross-section, thicker far side (illustration)",
   "used_in": "EP024s",
   "license": "self-made procedural 2026-12-07 (episodes/plates/ep024s_plates.py)"
+ },
+ {
+  "file": "assets/cache/PIA21218.jpg",
+  "nasa_id": "PIA21218",
+  "title": "Spotless February (SDO visible-light Sun, NASA/JPL/SDO)",
+  "used_in": "EP026s",
+  "source": "https://images.nasa.gov/details/PIA21218",
+  "license": "NASA, public domain; fetched 2026-12-08"
+ },
+ {
+  "file": "assets/pd/ep026s_sun_visible.png",
+  "title": "Visible-light Sun shown in warm palette, timestamp removed (from PIA21218)",
+  "used_in": "EP026s",
+  "license": "derived from public-domain NASA image; edits self-made 2026-12-08"
+ },
+ {
+  "file": "assets/cache/PIA18786.jpg",
+  "nasa_id": "PIA18786",
+  "title": "Forming a Bose-Einstein Condensate (NASA/JPL-Caltech Cold Atom Laboratory prototype)",
+  "used_in": "EP026s",
+  "source": "https://images.nasa.gov/details/PIA18786",
+  "license": "NASA, public domain; fetched 2026-12-08"
+ },
+ {
+  "file": "assets/pd/ep026s_wave.png",
+  "title": "EP026s wave plate",
+  "used_in": "EP026s",
+  "license": "self-made procedural 2026-12-08 (episodes/plates/ep026s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep026s_mirror.png",
+  "title": "EP026s mirror plate",
+  "used_in": "EP026s",
+  "license": "self-made procedural 2026-12-08 (episodes/plates/ep026s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep026s_limit.png",
+  "title": "EP026s limit plate",
+  "used_in": "EP026s",
+  "license": "self-made procedural 2026-12-08 (episodes/plates/ep026s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep026s_clocks.png",
+  "title": "EP026s clocks plate",
+  "used_in": "EP026s",
+  "license": "self-made procedural 2026-12-08 (episodes/plates/ep026s_plates.py)"
+ },
+ {
+  "file": "assets/parallax/red_sun.json",
+  "title": "2.5D parallax shot of PIA13994 Planets Under a Red Sun",
+  "used_in": "EP026s",
+  "license": "derived from public-domain NASA/JPL image; layering self-made 2026-12-08"
  }
 ]
