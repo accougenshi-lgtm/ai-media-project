@@ -257,3 +257,6 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
 ## 2026-12-09 EP033s showpiece Short (owner request)
 - **Hypothesis:** cinematic ray-traced visuals cut to a real music drop beat recent Shorts on 72 h public views. Several things change at once (music, 60 fps, 3D visuals, dark grade, 22.7 s), so a win only says the style works; then test music and visuals separately. Result: pending (not yet published).
 - Tools: pipeline/blackhole.py (CPU black hole ray tracer), episodes/ep033s_fall_in.py + ep033s_audio.py (hand-cut to the music; not short_v2).
+
+## 2026-12-09 ~15:33 PT work block (PC, scheduled)
+- All slots through Sat 15:30 have a draft, so this block built EP034s for Sun 12-13 09:30 (idea #29, Voyager). The viral premise is "why has Voyager never hit anything"; our check found the opposite (dust, peak 443 hits/s at Neptune), so the twist is ours. **Variable: none isolated** (30.0 s, animated shots on NASA media like EP032s); it gives a second sub-31 s Short to read alongside EP032s's length test. Confounds: third Voyager upload in four days, weekend slot. Result: pending (72 h public views).

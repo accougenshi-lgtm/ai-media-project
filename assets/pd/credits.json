@@ -839,5 +839,66 @@
   "credit": "self-made (pipeline/blackhole.py)",
   "used_in": "EP033s",
   "license": "self-made"
+ },
+ {
+  "file": "assets/cache/PIA02210.jpg",
+  "nasa_id": "PIA02210",
+  "title": "Neptune (Voyager 2)",
+  "credit": "NASA/JPL-Caltech",
+  "used_in": "EP034s",
+  "source": "https://images.nasa.gov/details/PIA02210",
+  "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/PIA14111.jpg",
+  "nasa_id": "PIA14111",
+  "title": "Model of Voyager, artist concept",
+  "credit": "NASA/JPL-Caltech",
+  "used_in": "EP034s",
+  "source": "https://images.nasa.gov/details/PIA14111",
+  "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/PIA21736.jpg",
+  "nasa_id": "PIA21736",
+  "title": "Voyager 2 Testing, 1977",
+  "credit": "NASA/JPL-Caltech",
+  "used_in": "EP034s",
+  "source": "https://images.nasa.gov/details/PIA21736",
+  "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/PIA01493.jpg",
+  "nasa_id": "PIA01493",
+  "title": "Neptune Rings (Voyager 2)",
+  "credit": "NASA/JPL-Caltech",
+  "used_in": "EP034s",
+  "source": "https://images.nasa.gov/details/PIA01493",
+  "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/PIA19380.jpg",
+  "nasa_id": "PIA19380",
+  "title": "Asteroid Belt diagram",
+  "credit": "NASA/JPL-Caltech",
+  "used_in": "EP034s",
+  "source": "https://images.nasa.gov/details/PIA19380",
+  "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/PIA26353.jpg",
+  "nasa_id": "PIA26353",
+  "title": "NASA's Voyager Probe Speeds Through Space (Artist's Concept)",
+  "credit": "NASA/JPL-Caltech",
+  "used_in": "EP034s",
+  "source": "https://images.nasa.gov/details/PIA26353",
+  "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "output/ep034s/*.mp4",
+  "title": "Dust, antenna trace, gap ruler and star animations",
+  "credit": "self-made (episodes/ep034s_clips.py)",
+  "used_in": "EP034s",
+  "license": "self-made"
  }
 ]

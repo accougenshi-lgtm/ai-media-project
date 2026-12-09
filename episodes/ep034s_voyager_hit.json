@@ -1,0 +1,14 @@
+{
+ "key": "Bb",
+ "loop": true,
+ "beats": [
+  {"text": "Something hit Voyager hundreds of times every second.", "header": "Voyager 2 at Neptune, 1989", "bg": {"clip": "output/ep034s/hail.mp4"}, "sfx": "impact", "anchor": "peak 443 per second"},
+  {"text": "No camera caught it. An antenna heard it.", "header": "Plasma wave instrument", "bg": {"nasa": "PIA21736"}, "sfx": "whoosh"},
+  {"text": "Every crackle was a speck of dust, exploding into a puff of charged gas.", "header": "Thinner than a hair", "bg": {"clip": "output/ep034s/scope.mp4"}, "anchor": "grain radius 5-10 micrometres"},
+  {"text": "Voyager was crossing the plane of Neptune's rings.", "header": "Peak: 443 hits a second", "bg": {"clip": "output/ep034s/ring.mp4"}, "sfx": "impact", "anchor": "Gurnett et al., 1991"},
+  {"text": "Yet it crossed the whole asteroid belt safely.", "header": "No crash there", "bg": {"clip": "output/ep034s/belt.mp4"}, "sfx": "whoosh"},
+  {"text": "Because asteroids sit about a million kilometers apart.", "header": "Movies lied to you", "bg": {"clip": "output/ep034s/gap.mp4"}, "anchor": "2.5x the distance to the Moon"},
+  {"text": "To hit a star, it might have to drift for millions of times the age of the universe.", "header": "Our estimate", "bg": {"clip": "output/ep034s/stars.mp4"}, "sfx": "impact", "anchor": "universe: 13.8 billion years"},
+  {"text": "But dust never stops. Past the Sun's bubble, its twin still took about three hits an hour. Because out there,", "header": "Voyager 1, interstellar space", "bg": {"clip": "output/ep034s/twin.mp4"}, "sfx": "whoosh", "anchor": "Jaynes et al., EGU 2025"}
+ ]
+}
