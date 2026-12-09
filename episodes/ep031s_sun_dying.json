@@ -1,0 +1,24 @@
+{
+ "key": "D",
+ "loop": true,
+ "beats": [
+  {"text": "The Sun is slowly dying, and it's getting brighter as it goes.",
+   "header": "Not fading. Heating up.", "bg": {"video": "GSFC_20140709_SDO_m11605_Firework_Flare", "ss": 29.6, "x": 0.5}, "sfx": "impact", "anchor": "real NASA footage"},
+  {"text": "It already shines about forty percent brighter than the day it was born.",
+   "header": "4.6 billion years old", "bg": {"video": "GSFC_20160426_SDO_m12224_SolarFlare", "ss": 10.5, "x": 0.5, "fit": 0.62}, "anchor": "1 / 0.70 = 1.43x"},
+  {"text": "As hydrogen turns into helium, the core squeezes tighter, gets hotter, and burns faster.",
+   "header": "Why it brightens", "bg": {"video": "GSFC_20160426_SDO_m12224_SolarFlare", "ss": 23, "x": 0.8, "fit": 1.18}, "sfx": "whoosh"},
+  {"text": "The change is tiny. About one percent every hundred and ten million years.",
+   "header": "1% ago, dinosaurs ruled", "bg": {"video": "GSFC_20160426_SDO_m12224_SolarFlare", "ss": 51, "x": 0.5, "fit": 1.18}, "anchor": "110 million years ago = Cretaceous"},
+  {"text": "But in roughly a billion years, Earth could become too hot to keep its oceans.",
+   "header": "The seas go first", "bg": {"nasa": "iss034e048455"}, "sfx": "impact", "anchor": "Sun about 10% brighter"},
+  {"text": "Warm seas make water vapour. Vapour traps heat. And that boils away even more sea.",
+   "header": "The runaway greenhouse", "bg": {"nasa": "iss028e009979"}},
+  {"text": "Then, in about seven and a half billion years, the Sun becomes a red giant, some two hundred and fifty times wider.",
+   "header": "Past where Earth orbits today", "bg": {"video": "GSFC_20160624_SDO_m12292_TwistingSolarMaterial", "ss": 1, "x": 0.42}, "sfx": "impact", "anchor": "256 Suns wide = 1.2x Earth's orbit"},
+  {"text": "And in one leading model, Earth doesn't get away. It's swallowed whole.",
+   "header": "Schröder & Smith, 2008", "bg": {"file": "assets/pd/ep031s_crescent_earth.jpg"}},
+  {"text": "But relax. A billion years is three thousand times longer than humans have existed. So go enjoy the sunshine, while",
+   "header": "You're fine today", "bg": {"video": "GSFC_20150501_SDO_m11864_Phoenix", "ss": 42, "x": 0.5}, "sfx": "whoosh", "anchor": "our species: about 300,000 years"}
+ ]
+}

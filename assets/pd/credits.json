@@ -525,5 +525,61 @@
   "used_in": "EP030s",
   "source": "https://images.nasa.gov/details/PIA21740",
   "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-08"
+ },
+ {
+  "file": "assets/cache/GSFC_20140709_SDO_m11605_Firework_Flare.mp4",
+  "nasa_id": "GSFC_20140709_SDO_m11605_Firework_Flare",
+  "title": "SDO Firework Flare (video)",
+  "used_in": "EP031s",
+  "source": "https://images.nasa.gov/details/GSFC_20140709_SDO_m11605_Firework_Flare",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/GSFC_20160426_SDO_m12224_SolarFlare.mp4",
+  "nasa_id": "GSFC_20160426_SDO_m12224_SolarFlare",
+  "title": "SDO April 17 2016 solar flare (video)",
+  "used_in": "EP031s",
+  "source": "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/GSFC_20160624_SDO_m12292_TwistingSolarMaterial.mp4",
+  "nasa_id": "GSFC_20160624_SDO_m12292_TwistingSolarMaterial",
+  "title": "SDO Twisting Solar Material (video)",
+  "used_in": "EP031s",
+  "source": "https://images.nasa.gov/details/GSFC_20160624_SDO_m12292_TwistingSolarMaterial",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/GSFC_20150501_SDO_m11864_Phoenix.mp4",
+  "nasa_id": "GSFC_20150501_SDO_m11864_Phoenix",
+  "title": "SDO Phoenix Prominence Eruption (video)",
+  "used_in": "EP031s",
+  "source": "https://images.nasa.gov/details/GSFC_20150501_SDO_m11864_Phoenix",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/iss034e048455.jpg",
+  "nasa_id": "iss034e048455",
+  "title": "Earth Observations, Cape Cod sunglint (ISS)",
+  "used_in": "EP031s",
+  "source": "https://images.nasa.gov/details/iss034e048455",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/iss028e009979.jpg",
+  "nasa_id": "iss028e009979",
+  "title": "Earth Observation, Massachusetts coast (ISS)",
+  "used_in": "EP031s",
+  "source": "https://images.nasa.gov/details/iss028e009979",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/pd/ep031s_crescent_earth.jpg",
+  "nasa_id": "art002e004437",
+  "title": "Crescent Earth (Artemis II)",
+  "used_in": "EP031s",
+  "source": "https://images.nasa.gov/details/art002e004437",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-09"
  }
 ]

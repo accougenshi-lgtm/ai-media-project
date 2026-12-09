@@ -47,6 +47,10 @@ then a virtual camera pushes/drifts through them with sun glow, two haze layers,
 - Craft rules: move little and slowly (fg ≤ ~70 px per shot); pick images with clear depth (round bodies, horizon, foreground object);
   check the cut edges at full res; it's a seasoning between real footage, not a replacement for it.
 
+### Real NASA video shots (built 2026-12-09, `pipeline/short_v2.py`)
+- Storyboard: `"bg": {"video": "<images.nasa.gov video id>", "ss": 23, "x": 0.8, "fit": 1.18}`. `ss` = start second, `x` = crop position (0 left, 1 right), `fit` < 1 shrinks the clip onto black, > 1 zooms in (hides letterbox bars).
+- Downloads the ~large.mp4 to assets/cache (large files: don't commit). Check a contact sheet first for burned-in text and title cards, and credit each clip in assets/pd/credits.json.
+
 ## Upgrade roadmap (free tools only)
 1. **Blender 3D hero shots** (installed 2026-11-22, `pipeline/blender/space_shot.py`): Cycles on CPU ≈ 12 s/frame at 540×960
    while sharing the CPU → a 4 s shot ≈ 20 min. Plan 1–2 hero shots per Short, rendered ahead in the 10 AM session.

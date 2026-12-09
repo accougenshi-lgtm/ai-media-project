@@ -2,7 +2,7 @@
 word-level alignment (single source of truth) → shots ≤2.4 s with continuous motion, vignette, grain, real NASA media →
 token-bound captions/headers/counters (ASS) → 5-stem mix (VO, bed, sensory cue, hard SFX, micro SFX) → −14 LUFS / −1 dBTP → checks.
   python pipeline/short_v2.py <storyboard.json> <out.mp4>
-Storyboard: {"key":"Bb","loop":true,"beats":[{"text","header","bg":{"nasa":id}|{"paint":kind}|{"file":path}|{"parallax":spec.json,"camera"?:{...}},"anchor"?,"counter"?:{"to":57,"word":"seven"},
+Storyboard: {"key":"Bb","loop":true,"beats":[{"text","header","bg":{"nasa":id}|{"paint":kind}|{"file":path}|{"parallax":spec.json,"camera"?:{...}}|{"video":nasa_id,"ss":s,"x":0..1,"fit"?:<1},"anchor"?,"counter"?:{"to":57,"word":"seven"},
              "sfx"?:"impact"|"whoosh","cue"?:{"tone_hz":466.16,"ms":2500,"label":"..."}}]}"""
 import os, sys, json, re, pathlib, subprocess, random, numpy as np, soundfile as sf
 os.environ.setdefault("HF_HUB_DISABLE_XET", "1")   # xet CAS downloads fail behind the proxy (2026-11-26)
@@ -32,6 +32,12 @@ def nasa(nid):
         hrefs = [h["href"] for h in meta["collection"]["items"]]   # some assets have no ~large: fall back to ~orig
         href = next(h for suf in ("~large.jpg", "~orig.jpg") for h in hrefs if h.endswith(suf)).replace("http://", "https://")
         sh("curl", "-s", "-m", "120", "-o", str(p), href)
+    return p
+
+def nasa_video(nid):
+    """NASA library video (public domain), cached like the stills. Credit it in assets/pd/credits.json."""
+    p = CACHE / f"{nid}.mp4"
+    if not p.exists(): sh("curl", "-sf", "-m", "300", "-o", str(p), f"https://images-assets.nasa.gov/video/{nid}/{nid}~large.mp4")
     return p
 
 def vo(beats, work):
@@ -111,7 +117,7 @@ def captions(al, beats, dur):
         for j in range(0, len(ws), 3):
             ch = ws[j:j + 3]; txt = re.sub(r"\s+([,.%])", r"\1", " ".join(w for w, _, _ in ch if w)).replace(" -", "-").upper()
             if not txt.strip(): continue   # "300 ,000" → "300,000"
-            nxt = ws[j + 3][1] if j + 3 < len(ws) else ch[-1][2] + 0.04   # never overlap the next chunk
+            nxt = ws[j + 3][1] if j + 3 < len(ws) else end   # never overlap the next chunk
             L.append(f"Dialogue: 0,{ass_t(ch[0][1])},{ass_t(min(ch[-1][2] + 0.04, nxt))},Cap,{{\\fscx92\\fscy92\\t(0,90,\\fscx100\\fscy100)}}{txt}")
         c = b.get("counter")
         if c:   # token-bound: start 600 ms before the target word, land exactly on its end
@@ -135,6 +141,16 @@ def shots(beats, al, dur, work):
                 cam = dict(zoom0=0.0, zoom=0.06, dx=-60, dy=-12, ease="linear") if k % 2 == 0 else                       dict(zoom0=0.06, zoom=0.0, dx=60, dy=12, ease="linear")
                 cam.update(b["bg"].get("camera", {}))
                 px.render(ROOT / b["bg"]["parallax"], out, (1080, 1920), max(d, 2 / FPS), FPS, cam)
+                clips.append(out)
+            continue
+        if "video" in b["bg"]:   # real NASA footage: "ss" start s, "x" left edge of the crop (0..1 of the spare width), "fit" <1 shrinks onto black
+            v = b["bg"]; n = max(1, int(np.ceil((t1 - t0) / 2.4))); d = (t1 - t0) / n; fit = v.get("fit", 1.0)
+            for k in range(n):
+                fr = max(1, int(round(d * FPS))); z = 1.07 if k % 2 else 1.0; h = int(1920 * fit * z) // 2 * 2   # punch-in on every other cut
+                out = work / f"s{i}_{k}.mp4"
+                vf = (f"fps={FPS},scale=-2:{h},crop='min(iw,1080)':'min(ih,1920)':'(iw-ow)*{v.get('x', 0.5)}':'(ih-oh)/2',pad=1080:1920:(ow-iw)/2:(oh-ih)/2,"
+                      f"setsar=1,vignette=PI/4.5,noise=alls=5:allf=t,eq=contrast=1.05:saturation=1.08")
+                sh("ffmpeg", "-y", "-ss", str(v.get("ss", 0) + k * d), "-i", str(nasa_video(v["video"])), "-an", "-vf", vf, "-frames:v", str(fr), *QSV, str(out))
                 clips.append(out)
             continue
         if "nasa" in b["bg"]: src = nasa(b["bg"]["nasa"])

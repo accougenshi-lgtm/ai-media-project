@@ -241,3 +241,6 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
   5. "It would even brake Earth's spin sixty-four times harder. And that's only" → loops into line 1. (NASA rotating Earth)
 - Math for docs/factcheck_ep032s.md (extends factcheck_ep001.md): d = 192,200 km; tide 2³ = 8; area and full-moon light 2² = 4; sidereal 27.32/2^1.5 = 9.66 d, synodic 9.92 d; braking 2⁶ = 64 (simplified tidal theory: caption it "in the simplest model"). Eclipse: umbra at Earth ≈ 3,475 − 185,800 × 0.00931 ≈ 1,745 km; shadow 1.41 km/s minus equatorial spin 0.465 km/s → **≈ 31 min max** (idealised, noon at the equator). Today's record 7 m 29 s (2186): eclipse.gsfc.nasa.gov/SEcatmax/SE2001-3000MaxT.html. Don't claim tide heights in metres.
 - Reuse nothing from EP001's wording or scenes.
+
+## 2026-12-09 ~10:50 PT work block (PC, scheduled)
+- EP031s "The Sun Is Slowly Dying, and It Takes Our Oceans First" (idea #15) for Fri 12-11 15:30. **Variable: real moving NASA video (SDO) instead of zoomed stills**, on a topic that already did well for us (the Sun clip got 1.0K). Hypothesis: moving footage raises APV vs the stills-based EP026s-EP030s. Caveat: the topic differs too, so this is suggestive only. Result: pending; measure APV/views at 72 h (credits back 12-22 or an owner Studio screenshot).
