@@ -42,6 +42,7 @@ YouTube channel id UC8BNoObKWQuks2pzVrpHSbg (verified; long uploads allowed). Pu
 4. Keep ≥1 controlled variable per day (hook style, length, voice, structure) and record the hypothesis.
 
 ## 2-hour work blocks (production)
+First (PC only, free): `python pipeline/public_counts.py --record`: snapshots public per-video views and fills 24h/72h/7d checkpoints while they are in window.
 Fill the earliest open slot from `schedule.py need 2`; the steps below apply to every video produced.
 
 ## Production steps

@@ -206,3 +206,38 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
 ## 2026-12-08 ~23:40 PT work block (PC, scheduled)
 - Thu slots are covered by owner-approved drafts (EP028s, EP029), but they were not published in this unattended run (in-session approval needed; draft_get shows scheduledFor null). See docs/pending_posts.md.
 - EP030s Golden Record Short for **Fri 12-11 09:30**, built with short_v2 from EP029's sourced material plus NASA Golden Record pages. **Variable: none new (Real-Question/fact format on our proven Voyager topic, real NASA frame 1).** Side hypothesis, not isolated: a Voyager Short the morning after the Voyager sleep video may send viewers to EP029. Clip_short was rejected: one painting with a zoom fails the QUALITY animation bar, while the owner's direction favours real footage.
+
+## 2026-12-09 11 AM strategy (PC)
+**Data sources:** vidiq_user_channels 18:48 UTC: **18 subs, 19,254 views, 32 videos** (vs 12-08 16:55 UTC: +0 subs, **+1,590 views in ~26 h**). vidIQ credits 0 until 12-22. **New: yt-dlp reads YouTube from this PC** (the cloud server was blocked), so per-video public views and likes are free: `pipeline/public_counts.py`, snapshots in research/public_counts.csv. Not available this way: AVD, APV, subs, CTR.
+- The public per-video counts (18:51 UTC) sum to 19,862, 608 more than the channel counter, so the counter lags. **Correction to 12-08:** the "+20 views, no visible lift" reading was at least partly lag; EP020s/EP021s do have 303 and 373 views.
+- Checkpoints recorded (public views): 24 h: EP022s Nibiru 615. 7 d: EP014 Rhode Island 1,161; EP013 Voyager story 1,704; EP012 Little Green Men 1,047; EP009 exoplanet sleep 8. All other overdue checkpoints were missed and stay empty: a 300 h number is not a 24 h number. Window rule: 1.0–1.25x the checkpoint age.
+- 14-day median (all 24 public uploads, any age): **582 views** vs the ~2,000 investment trigger. Shorts ≥24 h old: 640 (n=20).
+
+**Gaining traction**
+- EP024s "The Moon Has Been Hiding Its Other Face": **537 views at 3.3 h**, already above three of the four Shorts before it. One early reading; Shorts often plateau.
+- Story hooks, 7 d scored: Voyager story 1,704 (channel #1), Little Green Men 1,047, vs pigeons 130 (9 d) and Payne 432 (6 d). Two hits, two misses: topic matters more than the story format.
+
+**Underperforming**
+- Real-Question/news run EP020s–EP023s: 303 / 373 / 615 / 324 at 51 / 45 / 27 / 21 h. The median, 348, is about half the 640 median above, though they are younger.
+- Sleep videos: 8 (EP009, 7.7 d) and 16 (EP020, 16 h). The two older ones have 73–74. No evidence yet that 60-min sleep videos earn their production time; EP029 (Voyager) is the fair test.
+
+**Weakness and fix**
+- Weakness: Shorts have crept from 20–31 s to 35–50 s. At ≥24 h old, ≤31 s: median **954** (n=15); >31 s: **620** (n=11). Suggestive only: the long ones are newer, topics differ, the length/views correlation is just −0.20, and #1 is 35 s.
+- Fix: test length directly (below).
+- Process fix: work blocks run `public_counts.py --record`, because an 11 AM-only check always misses the 24 h window of 15:30 CT posts (added to DAILY_RUN.md).
+
+**Next video: EP032s, idea #6 "What If the Moon Came Twice as Close to Us? 🌕 #shorts"**, for the next unclaimed slot, **Sat 12-12 09:30 CT shortA** (Fri 15:30 = EP031s Sun dying and Fri 21:00 = EP031 sleep, both already in progress).
+- Why: score 4.2; Moon is proven (1,178 for "The Moon Is Leaving Us", 537 at 3.3 h for EP024s). #4 (sound at walking speed, 4.25) is held back: too close to EP026s, and the copies in a YouTube search today had 6–117 views apart from one 696 and one 792.
+- **ONE variable: length, ≤28 s** (about 80 words). Control: EP026s/27s/28s, same scenario-stack format, 44–50 s.
+  - Hypothesis: a ≤28 s scenario stack gets more 72 h views than the 44–50 s ones.
+  - Change: 5 beats instead of 8; same voice, captions, real NASA frame 1, sound design.
+  - Result: pending. Compare 72 h public views with the EP026s–28s median. Don't score on APV: it rises mechanically on shorter videos.
+  - Conclusion: pending. Confounds: weekend slot, topic. One video can't settle it; if ≥1.5x, repeat on 2 more before adopting; if ≤1.0x, drop it.
+- Script draft (check word count and loop after TTS):
+  1. "If the Moon came twice as close, it would look twice as wide, and shine four times brighter." (real NASA full Moon, push-in to 2x; impact)
+  2. "Its pull on our tides would be eight times stronger." (NASA ocean/Earth from orbit; counter to 8)
+  3. "A full moon would come around every ten days." (phase strip; anchor "now: 29.5 days")
+  4. "And when it crossed the Sun, darkness could last half an hour. Today's limit is about seven and a half minutes." (real NASA totality image; impact)
+  5. "It would even brake Earth's spin sixty-four times harder. And that's only" → loops into line 1. (NASA rotating Earth)
+- Math for docs/factcheck_ep032s.md (extends factcheck_ep001.md): d = 192,200 km; tide 2³ = 8; area and full-moon light 2² = 4; sidereal 27.32/2^1.5 = 9.66 d, synodic 9.92 d; braking 2⁶ = 64 (simplified tidal theory: caption it "in the simplest model"). Eclipse: umbra at Earth ≈ 3,475 − 185,800 × 0.00931 ≈ 1,745 km; shadow 1.41 km/s minus equatorial spin 0.465 km/s → **≈ 31 min max** (idealised, noon at the equator). Today's record 7 m 29 s (2186): eclipse.gsfc.nasa.gov/SEcatmax/SE2001-3000MaxT.html. Don't claim tide heights in metres.
+- Reuse nothing from EP001's wording or scenes.
