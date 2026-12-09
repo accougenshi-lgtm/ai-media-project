@@ -244,3 +244,6 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
 
 ## 2026-12-09 ~10:50 PT work block (PC, scheduled)
 - EP031s "The Sun Is Slowly Dying, and It Takes Our Oceans First" (idea #15) for Fri 12-11 15:30. **Variable: real moving NASA video (SDO) instead of zoomed stills**, on a topic that already did well for us (the Sun clip got 1.0K). Hypothesis: moving footage raises APV vs the stills-based EP026s-EP030s. Caveat: the topic differs too, so this is suggestive only. Result: pending; measure APV/views at 72 h (credits back 12-22 or an owner Studio screenshot).
+
+## 2026-12-09 ~11:33 PT work block (PC, scheduled)
+- EP031 sleep finished for Fri 12-11 21:00. Planned variable was the journey with a scene-first opening. **A second change was added on purpose:** real NASA photos on 21 of 28 chapters (owner's 12-08 visual direction: simple visuals only if real imagery is cut in; the paintings repeated Mars x3 and the ice giant x4). So a difference vs EP029 at 7 d can't be pinned on either change alone. Result: pending.

@@ -73,8 +73,9 @@ How checked, on 2026-12-09:
 | Pluto | Weight 1/16; Charon half as wide, fixed in sky, 7× Moon's width | FS 0.6 ÷ 9.8; NASA; Skies 3.8° ÷ 0.52 = 7.3 [read + math] |
 | Pluto | Nitrogen glacier slowly overturning; layered blue haze | Wikipedia Pluto, Skies [read] |
 
-## [standard] rows to open before upload
-Green airglow band · Phobos 22 km · Mercury day side ~430 °C · Ceres size, gravity, salt · Enceladus gravity · Juno ammonia-water lightning · double sunset · slow Venus ground wind.
+## [standard] rows re-checked by the 12-09 11:33 PT work block: all hold
+- Read on the page: green airglow band (Wikipedia Airglow: "yellow, green and red bands along Earth's limb"); Phobos mean radius 11.08 km = 22 km across (Wikipedia Phobos; NASA 27 x 22 x 18 km); Mercury day 430 °C (NASA); Ceres radius 476 km, 0.029 g = 1/35 (NASA, Wikipedia), bright salts mainly sodium carbonate; Enceladus 0.0116 g (Wikipedia); slow winds near Venus' surface (Wikipedia Atmosphere of Venus).
+- [search] results only, page not opened: Juno shallow ammonia-water lightning (NASA/JPL, missionjuno.swri.edu); Mercury double sunset.
 
 ## Non-factual
-The cabin, all "imagine" passages, the relaxation chapters, "The Long Way Home" (restates rows above) and the last two chapters. Visuals: self-made procedural paintings, illustrations only. No third-party assets.
+The cabin, all "imagine" passages, the relaxation chapters, "The Long Way Home" (restates rows above) and the last two chapters. Visuals: real NASA photos on 21 chapters (nasa_visuals.py, credits.json), self-made paintings on 7.
