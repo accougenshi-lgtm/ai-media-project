@@ -171,3 +171,38 @@ Takeaways for us: (1) build a series identity (e.g. "things moving that you neve
 - Gaia DR4 **verified on esa.int**: released 2 Dec 2026, covers the first 66 months (5.5 yr) of data, ~1.5 trillion observations of ~2 billion stars and other objects. Archive tables list 2,793,009,568 sources with all-sky photometry; documentation lists 27 million variable stars in 36 types, ~281 million flagged variable. Sources: https://www.cosmos.esa.int/web/gaia/dr4 · https://www.cosmos.esa.int/web/gaia/dr4-stars · https://www.esa.int/media/about-us/directorates/science/watch-live-gaia-s-biggest-data-release-yet
 - Short candidate (proven "huge number" lane): "We Just Mapped 2 Billion Stars, and Saw the Milky Way Move" (agency + mystery). Needs our own visuals, or ESA imagery only if its licence allows (ESA/Gaia/DPAC images are usually CC BY-SA 3.0 IGO: check, then credit in assets/pd/credits.json). Not added as an idea row: no outlier view count yet.
 - YouTube is still blocked from the server; no new outlier data.
+
+## 2026-12-09 10 AM research (PC; ran late, 10:48 PT)
+**Outlier data is back:** yt-dlp reads YouTube from this PC. 403 search rows (niche `sleep_space`: 12 queries, this-week and this-month filters) and 10 competitor-channel rows are in research/research.db, fetched 2026-12-09 18:49–18:55 UTC. Own-channel counts: see experiments.md 12-09. The old Shorts search returned almost nothing in-niche, so **there is no new Shorts outlier evidence today** beyond channel pages.
+
+### Sleep outliers (all counts fetched 2026-12-09; views ÷ subs is the breakout measure)
+| Video | Channel (subs) | Uploaded | Length | Views | ÷ subs |
+|---|---|---|---|---|---|
+| [The Complete History of Pangea to Fall Asleep To](https://youtu.be/aKui3akfcaE) | Quiet Science (6,450) | 10-23 | 3:09 | 897,266 | 139x |
+| [Calming Theories About the Universe…](https://youtu.be/VQONIC3LSJQ) | Beyond the Starlight (53) | 12-04 | 1:02 | 4,384 | 83x |
+| [8 hours of the universe's strangest mysteries](https://youtu.be/UNL8X_ICaRs) | the sleepy observatory (755) | 11-24 | 8:57 | 29,344 | 39x |
+| [From Mercury to Neptune… EVERY Planet](https://youtu.be/RLO4TWPvQk8) | The Drowsy Astronaut (4,980) | 09-23 | 4:17 | 132,689 | 27x |
+| [What Happens When an Alien Civilization Finds Voyager 1?](https://youtu.be/nGLB9n61Dzs) | Calm Space (120K) | 12-06 | 2:07 | 154,526 in 3 d | 1.3x |
+| [What Happens If You Travel Forever in One Direction…](https://youtu.be/Gh2k-pJXmTg) | The Sleepy Scientist (218K) | 11-18 | 2:27 | 122,747 | 0.6x |
+
+Ours for comparison: 74, 73, 16 and 8 views.
+
+### Why they work (from the transcripts of four: Drowsy Astronaut x2, Sleepy Scientist, sleepy observatory; the reasons are our reading, not measured)
+- **Hook:** two styles win. Drowsy Astronaut starts inside the scene in sentence one ("You are closer to the Sun than any human has ever been"), with the channel name only after about 1 min. Sleepy Scientist spends about 90 s settling in, then asks the title question out loud. Ours open with the welcome and no scene or question.
+- **Structure:** a journey with a fixed order (planet by planet) or one open question. Not a list of unrelated facts. The sleepy observatory previews its five stops in the first minute.
+- **Pacing:** 122, 127, 138 and 156 words/min. Ours is 129 (narration_study.md), so pace isn't the problem.
+- **Packaging:** the outcome ("to fall asleep to") plus a complete object ("EVERY planet", "complete history"), or a what-happens question. Short titles.
+- **Length:** 5 of these 6 run 2–9 h; ours run 28–61 min. But the 53-sub channel's 1:02 video got 4,384 views, and many 2–8 h uploads this week have under 400, so **length alone doesn't explain our 8–74**. Search results also favour winners, so treat this as a lead.
+- **Subject:** the biggest one isn't space at all (Pangea), on a channel whose 30-video median is 26,000.
+
+### Shorts and news
+- **Voyager is very hot:** AP's one-light-day video 1.24M; BRIGHT SIDE "Why Voyager 1 Has Never Crashed Into Anything in 49 Years" 576,030 since 11-29 ([TXvdKP9KVfw](https://youtu.be/TXvdKP9KVfw)), though on a 44.5M-sub channel. Good timing for EP029/EP030s. Our own Voyager results split: 1,704 and 1,111 vs 124 and 116 for the plain "one light-day" titles.
+- **Gaia DR4:** ESA's map video 962,985, Chris Pattison 470,192 in a week. Demand confirmed; still needs all-self-made visuals.
+- **Avoid:** much of this week's 3I/ATLAS and "James Webb TERRIFYING" search is invented claims. High views, but against our rules.
+
+### For the 11 AM / work-block sessions
+1. Sleep test order: first EP031 (journey + question opening), then length (2 h+). One change at a time, scored on 7 d public views against EP029.
+2. Scene-first opening is the cheapest change to try on every next sleep script.
+
+### EP031 sleep (Fri 12-11 21:00 CT)
+"One night on every planet", from the Drowsy Astronaut planet-tour evidence. Our angle is our own: each world's *night* (length, weight, window view), no fact list, no reused wording. About 7,600 words, 28 chapters. **Variable: journey with a scene-first opening instead of numbered facts**; same voice, paintings and channel length band. Title options for the owner: "What Is Night Like on Every Planet? 🌙 Fall Asleep Across the Solar System" / "One Quiet Night on Every Planet 🌙 Space to Fall Asleep To".
