@@ -198,3 +198,7 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
 ## 2026-12-08 night work block (PC, scheduled)
 - EP028s "Spin Earth Backwards and the Sahara Turns Green" (idea #8) for Thu 12-10 15:30. **Variable: none new (scenario-stack what-if, n=3 with EP026s/EP027s).** New angle on a proven-demand premise (BioChok 1.3M): a real published climate model (Mikolajewicz et al. 2018) plus our own day-length math, so the video is not a rehash. Same frame-1 rule (real NASA image: Apollo 17 Blue Marble). Measure with EP026s/EP027s at 72 h.
 - Clip-Short option checked: the only sleep video with fact timings on the PC is EP025 (far side), whose topic was just covered by EP024s, so an original Short won.
+
+## 2026-12-08 late work block (PC, scheduled ~21:25 PT)
+- Both Thu Shorts (EP027s, EP028s) already sit as drafts awaiting owner approval, so this block took the next open slot: **Thu 12-10 21:00 CT sleep**.
+- EP029 sleep "The Spacecraft That Won't Stop Calling Home 📡 Voyager Facts to Fall Asleep To" (idea #11). **Variable: topic = our best-proven Short topic (Voyager: EP013 1,253 views at 9 h) carried into long-form**, with the same sleep format as EP020/EP025 (dark_sleep voice, procedural paintings, ~60 min). Hypothesis: a proven Short topic lifts sleep-video impressions/CTR vs EP020/EP025. Measure views and CTR at 7 d against EP020/EP025 (credits back 12-22 or owner Studio screenshot).
