@@ -1,0 +1,63 @@
+{
+ "key": "Bb",
+ "loop": true,
+ "beats": [
+  {
+   "text": "A golden record is drifting through interstellar space, carrying Earth's voice.",
+   "header": "Bolted to Voyager 1 and 2",
+   "bg": {"nasa": "PIA14113"},
+   "sfx": "impact",
+   "anchor": "launched 1977"
+  },
+  {
+   "text": "It's twelve inches of copper, plated with gold, the size of an old vinyl album.",
+   "header": "Gold over copper",
+   "bg": {"nasa": "PIA21741"},
+   "anchor": "30 cm, like an LP"
+  },
+  {
+   "text": "It says hello in fifty-five languages, from ancient Akkadian to a modern Chinese dialect.",
+   "header": "Greetings from Earth",
+   "bg": {"nasa": "PIA17035"},
+   "sfx": "whoosh",
+   "anchor": "55 spoken greetings"
+  },
+  {
+   "text": "Twelve minutes of Earth itself: wind, rain, thunder, crickets, a heartbeat, a kiss.",
+   "header": "Our planet, in a montage",
+   "bg": {"nasa": "iss072e001650"},
+   "anchor": "12-minute montage"
+  },
+  {
+   "text": "Ninety minutes of music, and a hundred and fifteen pictures hidden in the grooves.",
+   "header": "The whole playlist",
+   "bg": {"nasa": "PIA21740"},
+   "sfx": "whoosh",
+   "anchor": "90 min music, 115 images"
+  },
+  {
+   "text": "And on the cover, a tiny spot of uranium. Half of it decays every four and a half billion years.",
+   "header": "A radioactive clock",
+   "bg": {"nasa": "PIA14113"},
+   "sfx": "impact",
+   "anchor": "uranium-238 half-life: 4.51 billion yr"
+  },
+  {
+   "text": "So whoever finds it can measure what's left, and work out how long ago we sent it.",
+   "header": "A date stamp from 1977",
+   "bg": {"paint": "deepfield"}
+  },
+  {
+   "text": "They'll have to wait. It won't come close to another planetary system for forty thousand years.",
+   "header": "Next stop: very far away",
+   "bg": {"nasa": "PIA17049"},
+   "anchor": "NASA: ~40,000 years"
+  },
+  {
+   "text": "Carl Sagan called it a bottle launched into the cosmic ocean. Because somewhere out there,",
+   "header": "Still travelling tonight",
+   "bg": {"nasa": "PIA00452"},
+   "anchor": "a message in a bottle"
+  }
+ ]
+}

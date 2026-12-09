@@ -99,7 +99,7 @@
   "file": "assets/cache/PIA17049.jpg",
   "nasa_id": "PIA17049",
   "title": "Voyager in Space Artist Concept (NASA/JPL-Caltech)",
-  "used_in": "EP010, EP013",
+  "used_in": "EP010, EP013, EP030s",
   "source": "https://images.nasa.gov/details/PIA17049",
   "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-27"
  },
@@ -115,7 +115,7 @@
   "file": "assets/cache/PIA00452.jpg",
   "nasa_id": "PIA00452",
   "title": "Solar System Portrait - Earth as Pale Blue Dot (NASA/JPL)",
-  "used_in": "EP010, EP013",
+  "used_in": "EP010, EP013, EP030s",
   "source": "https://images.nasa.gov/details/PIA00452",
   "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-11-27"
  },
@@ -440,7 +440,7 @@
   "file": "assets/cache/iss072e001650.jpg",
   "nasa_id": "iss072e001650",
   "title": "Hurricane Helene pictured from the space station",
-  "used_in": "EP028s",
+  "used_in": "EP028s, EP030s",
   "source": "https://images.nasa.gov/details/iss072e001650",
   "license": "NASA, public domain; fetched 2026-12-08"
  },
@@ -493,5 +493,37 @@
   "title": "EP028s desert plate",
   "used_in": "EP028s",
   "license": "self-made procedural 2026-12-08 (episodes/plates/ep028s_plates.py)"
+ },
+ {
+  "file": "assets/cache/PIA21741.jpg",
+  "nasa_id": "PIA21741",
+  "title": "Voyager: Preparing the Golden Record (NASA/JPL)",
+  "used_in": "EP030s",
+  "source": "https://images.nasa.gov/details/PIA21741",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-08"
+ },
+ {
+  "file": "assets/cache/PIA14113.jpg",
+  "nasa_id": "PIA14113",
+  "title": "Voyager Special Cargo: The Golden Record (NASA/JPL)",
+  "used_in": "EP030s",
+  "source": "https://images.nasa.gov/details/PIA14113",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-08"
+ },
+ {
+  "file": "assets/cache/PIA17035.jpg",
+  "nasa_id": "PIA17035",
+  "title": "Mementos of Earth (NASA/JPL)",
+  "used_in": "EP030s",
+  "source": "https://images.nasa.gov/details/PIA17035",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-08"
+ },
+ {
+  "file": "assets/cache/PIA21740.jpg",
+  "nasa_id": "PIA21740",
+  "title": "Voyager 1s Launch Vehicle (NASA/JPL)",
+  "used_in": "EP030s",
+  "source": "https://images.nasa.gov/details/PIA21740",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-08"
  }
 ]

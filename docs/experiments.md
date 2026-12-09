@@ -202,3 +202,7 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
 ## 2026-12-08 late work block (PC, scheduled ~21:25 PT)
 - Both Thu Shorts (EP027s, EP028s) already sit as drafts awaiting owner approval, so this block took the next open slot: **Thu 12-10 21:00 CT sleep**.
 - EP029 sleep "The Spacecraft That Won't Stop Calling Home 📡 Voyager Facts to Fall Asleep To" (idea #11). **Variable: topic = our best-proven Short topic (Voyager: EP013 1,253 views at 9 h) carried into long-form**, with the same sleep format as EP020/EP025 (dark_sleep voice, procedural paintings, ~60 min). Hypothesis: a proven Short topic lifts sleep-video impressions/CTR vs EP020/EP025. Measure views and CTR at 7 d against EP020/EP025 (credits back 12-22 or owner Studio screenshot).
+
+## 2026-12-08 ~23:40 PT work block (PC, scheduled)
+- Thu slots are covered by owner-approved drafts (EP028s, EP029), but they were not published in this unattended run (in-session approval needed; draft_get shows scheduledFor null). See docs/pending_posts.md.
+- EP030s Golden Record Short for **Fri 12-11 09:30**, built with short_v2 from EP029's sourced material plus NASA Golden Record pages. **Variable: none new (Real-Question/fact format on our proven Voyager topic, real NASA frame 1).** Side hypothesis, not isolated: a Voyager Short the morning after the Voyager sleep video may send viewers to EP029. Clip_short was rejected: one painting with a zoom fails the QUALITY animation bar, while the owner's direction favours real footage.
