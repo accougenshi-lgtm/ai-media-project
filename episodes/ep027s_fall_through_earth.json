@@ -1,0 +1,58 @@
+{
+ "key": "D",
+ "loop": true,
+ "beats": [
+  {
+   "text": "Thirty-eight minutes. That's how long a jump into a hole straight through the Earth would take.",
+   "header": "Pole to pole, no brakes",
+   "bg": {"nasa": "GSFC_20171208_Archive_e001386"},
+   "sfx": "impact",
+   "anchor": "about one TV episode"
+  },
+  {
+   "text": "Nobody has dug it. The deepest hole ever, Kola in Russia, stopped about twelve kilometres down.",
+   "header": "Kola Superdeep Borehole, 1989",
+   "bg": {"file": "assets/pd/ep027s_kola.png"},
+   "sfx": "whoosh",
+   "anchor": "0.19% of the way to the centre"
+  },
+  {
+   "text": "So imagine the tunnel. Jump in, and gravity speeds you up all the way down. At the centre, you'd outrun the space station.",
+   "header": "Top speed: at the centre",
+   "bg": {"file": "assets/pd/ep027s_iss.png"},
+   "anchor": "ISS 7.7 km/s · you 7.9+ km/s"
+  },
+  {
+   "text": "But the edge of the inner core is about as hot as the surface of the Sun. Your tunnel walls would have to survive that.",
+   "header": "Iron, crushed and glowing",
+   "bg": {"file": "assets/pd/ep027s_heat.png"},
+   "sfx": "impact",
+   "anchor": "6,230 K vs 5,772 K"
+  },
+  {
+   "text": "Earth's spin would shove you into the wall, so the tunnel has to run from pole to pole.",
+   "header": "Spin pushes sideways",
+   "bg": {"file": "assets/pd/ep027s_arctic.png"},
+   "anchor": "only along the axis is the push zero"
+  },
+  {
+   "text": "And it must be airless. With air, you'd never fall faster than a skydiver, about two hundred kilometres an hour.",
+   "header": "Air is the brake",
+   "bg": {"file": "assets/pd/ep027s_air.png"},
+   "sfx": "whoosh",
+   "anchor": "200 km/h ≈ 124 mph"
+  },
+  {
+   "text": "In a vacuum, you'd rise out at the far pole, hang still for an instant, and fall back. There and back every seventy-six minutes, forever.",
+   "header": "A human pendulum",
+   "bg": {"file": "assets/pd/ep027s_forever.png"},
+   "anchor": "2 × 38 min 11 s"
+  },
+  {
+   "text": "Textbooks say forty-two minutes. But Earth's heavy iron core pulls harder on the way down, and that cuts the real trip to",
+   "header": "Klotz, Am. J. Physics, 2015",
+   "bg": {"file": "assets/pd/ep027s_42v38.png"},
+   "anchor": "42 min 12 s → 38 min 11 s"
+  }
+ ]
+}

@@ -373,5 +373,59 @@
   "title": "2.5D parallax shot of PIA13994 Planets Under a Red Sun",
   "used_in": "EP026s",
   "license": "derived from public-domain NASA/JPL image; layering self-made 2026-12-08"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e001386.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e001386",
+  "title": "Blue Marble 2012 (Suomi NPP VIIRS composite), NASA Goddard",
+  "used_in": "EP027s",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001386",
+  "license": "NASA, public domain; fetched 2026-12-08"
+ },
+ {
+  "file": "assets/pd/ep027s_arctic.png",
+  "nasa_id": "GSFC_20171208_Archive_e000613",
+  "title": "Arctic sea ice from space (NASA Goddard visualization), burned-in date painted out",
+  "used_in": "EP027s",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000613",
+  "license": "NASA, public domain; fetched 2026-12-08; crop/cleanup self-made"
+ },
+ {
+  "file": "assets/pd/ep027s_iss.png",
+  "nasa_id": "s114e7235",
+  "title": "View of the ISS taken during flyaround by STS-114 crew",
+  "used_in": "EP027s",
+  "source": "https://images.nasa.gov/details/s114e7235",
+  "license": "NASA, public domain; fetched 2026-12-08; caption strip cropped"
+ },
+ {
+  "file": "assets/pd/ep027s_kola.png",
+  "title": "EP027s kola plate",
+  "used_in": "EP027s",
+  "license": "self-made procedural 2026-12-08 (episodes/plates/ep027s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep027s_heat.png",
+  "title": "EP027s heat plate",
+  "used_in": "EP027s",
+  "license": "self-made procedural 2026-12-08 (episodes/plates/ep027s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep027s_air.png",
+  "title": "EP027s air plate",
+  "used_in": "EP027s",
+  "license": "self-made procedural 2026-12-08 (episodes/plates/ep027s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep027s_forever.png",
+  "title": "EP027s forever plate",
+  "used_in": "EP027s",
+  "license": "self-made procedural 2026-12-08 (episodes/plates/ep027s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep027s_42v38.png",
+  "title": "EP027s 42v38 plate",
+  "used_in": "EP027s",
+  "license": "self-made procedural 2026-12-08 (episodes/plates/ep027s_plates.py)"
  }
 ]
