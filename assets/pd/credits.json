@@ -427,5 +427,71 @@
   "title": "EP027s 42v38 plate",
   "used_in": "EP027s",
   "license": "self-made procedural 2026-12-08 (episodes/plates/ep027s_plates.py)"
+ },
+ {
+  "file": "assets/cache/as17-148-22727.jpg",
+  "nasa_id": "as17-148-22727",
+  "title": "View of the Earth seen by the Apollo 17 crew (Blue Marble)",
+  "used_in": "EP028s",
+  "source": "https://images.nasa.gov/details/as17-148-22727",
+  "license": "NASA, public domain; fetched 2026-12-08"
+ },
+ {
+  "file": "assets/cache/iss072e001650.jpg",
+  "nasa_id": "iss072e001650",
+  "title": "Hurricane Helene pictured from the space station",
+  "used_in": "EP028s",
+  "source": "https://images.nasa.gov/details/iss072e001650",
+  "license": "NASA, public domain; fetched 2026-12-08"
+ },
+ {
+  "file": "assets/pd/ep028s_arabia.jpg",
+  "nasa_id": "as17-148-22718",
+  "title": "View of Saudi Arabia and north eastern Africa from Apollo 17",
+  "used_in": "EP028s",
+  "source": "https://images.nasa.gov/details/as17-148-22718",
+  "license": "NASA, public domain; fetched 2026-12-08; crop self-made"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e001386.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e001386",
+  "title": "Blue Marble 2012 (Western Hemisphere)",
+  "used_in": "EP028s",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001386",
+  "license": "NASA, public domain; fetched 2026-12-08"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e001761.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e001761",
+  "title": "Perpetual Ocean - Gulf Stream",
+  "used_in": "EP028s",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001761",
+  "license": "NASA, public domain; fetched 2026-12-08"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e000772.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e000772",
+  "title": "Snow in southwestern Europe",
+  "used_in": "EP028s",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000772",
+  "license": "NASA, public domain; fetched 2026-12-08"
+ },
+ {
+  "file": "assets/pd/ep028s_day.png",
+  "title": "EP028s day plate",
+  "used_in": "EP028s",
+  "license": "self-made procedural 2026-12-08 (episodes/plates/ep028s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep028s_year.png",
+  "title": "EP028s year plate",
+  "used_in": "EP028s",
+  "license": "self-made procedural 2026-12-08 (episodes/plates/ep028s_plates.py)"
+ },
+ {
+  "file": "assets/pd/ep028s_desert.png",
+  "title": "EP028s desert plate",
+  "used_in": "EP028s",
+  "license": "self-made procedural 2026-12-08 (episodes/plates/ep028s_plates.py)"
  }
 ]

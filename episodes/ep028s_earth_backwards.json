@@ -1,0 +1,64 @@
+{
+ "key": "E",
+ "loop": true,
+ "beats": [
+  {
+   "text": "Spin the Earth backwards, and the Sahara turns green.",
+   "header": "Max Planck climate model, 2018",
+   "bg": {"nasa": "as17-148-22727"},
+   "sfx": "impact",
+   "anchor": "same planet, opposite spin"
+  },
+  {
+   "text": "First, the Sun rises in the west. And a day gets eight minutes shorter: twenty-three hours, fifty-two minutes.",
+   "header": "Sunrise in the west",
+   "bg": {"file": "assets/pd/ep028s_day.png"},
+   "anchor": "23 h 52 min 9 s"
+  },
+  {
+   "text": "So every year gets two extra sunrises. Three hundred sixty-seven, not three hundred sixty-five.",
+   "header": "Two bonus days",
+   "bg": {"file": "assets/pd/ep028s_year.png"},
+   "sfx": "whoosh",
+   "anchor": "366.26 spins + 1"
+  },
+  {
+   "text": "The winds flip too. Trade winds blow from the west, and hurricanes spin the other way.",
+   "header": "Every wind reverses",
+   "bg": {"nasa": "iss072e001650"},
+   "anchor": "real photo: Hurricane Helene, 2024"
+  },
+  {
+   "text": "Those new winds carry ocean moisture into the Sahara and Arabia. In the model, both turn green.",
+   "header": "Rain where the dunes were",
+   "bg": {"file": "assets/pd/ep028s_arabia.jpg"},
+   "sfx": "impact",
+   "anchor": "Sahara + Arabian Desert"
+  },
+  {
+   "text": "But the deserts just move. The southeastern US, Brazil and Argentina dry out.",
+   "header": "New deserts: the Americas",
+   "bg": {"nasa": "GSFC_20171208_Archive_e001386"},
+   "anchor": "S. Brazil + Argentina: the biggest"
+  },
+  {
+   "text": "The Gulf Stream jumps to the far side of the ocean, and the Atlantic's great overturning current shuts down.",
+   "header": "Atlantic conveyor: off",
+   "bg": {"nasa": "GSFC_20171208_Archive_e001761"},
+   "anchor": "it restarts in the Pacific"
+  },
+  {
+   "text": "Northwest Europe gets brutal winters, while eastern Russia warms up.",
+   "header": "Europe freezes",
+   "bg": {"nasa": "GSFC_20171208_Archive_e000772"},
+   "sfx": "whoosh",
+   "anchor": "the cold side swaps"
+  },
+  {
+   "text": "Add it all up, and the world loses about a quarter of its desert. All because you",
+   "header": "42 → 31 million km²",
+   "bg": {"file": "assets/pd/ep028s_desert.png"},
+   "anchor": "−26% desert"
+  }
+ ]
+}

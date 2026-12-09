@@ -194,3 +194,7 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
 ## 2026-12-08 evening work block (PC, scheduled)
 - EP027s "fall through the Earth" (idea #7) for Thu 12-10 09:30. **No new variable: replication of the scenario-stack what-if format** (n=2 after EP026s), so the format comparison against EP021s–EP024s Real-Question Shorts rests on two videos, not one. Same frame-1 rule: real NASA image (Blue Marble). Measure APV/views at 72 h with EP026s once credits return 12-22 or from an owner Studio screenshot.
 - Gaia DR4 Short idea parked: ESA/Gaia imagery is CC BY-SA 3.0 IGO, which is not PD/CC0 under our rules, so it would need all-self-made visuals.
+
+## 2026-12-08 night work block (PC, scheduled)
+- EP028s "Spin Earth Backwards and the Sahara Turns Green" (idea #8) for Thu 12-10 15:30. **Variable: none new (scenario-stack what-if, n=3 with EP026s/EP027s).** New angle on a proven-demand premise (BioChok 1.3M): a real published climate model (Mikolajewicz et al. 2018) plus our own day-length math, so the video is not a rehash. Same frame-1 rule (real NASA image: Apollo 17 Blue Marble). Measure with EP026s/EP027s at 72 h.
+- Clip-Short option checked: the only sleep video with fact timings on the PC is EP025 (far side), whose topic was just covered by EP024s, so an original Short won.
