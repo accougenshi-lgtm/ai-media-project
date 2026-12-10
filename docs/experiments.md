@@ -260,3 +260,6 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
 
 ## 2026-12-09 ~15:33 PT work block (PC, scheduled)
 - All slots through Sat 15:30 have a draft, so this block built EP034s for Sun 12-13 09:30 (idea #29, Voyager). The viral premise is "why has Voyager never hit anything"; our check found the opposite (dust, peak 443 hits/s at Neptune), so the twist is ours. **Variable: none isolated** (30.0 s, animated shots on NASA media like EP032s); it gives a second sub-31 s Short to read alongside EP032s's length test. Confounds: third Voyager upload in four days, weekend slot. Result: pending (72 h public views).
+
+## 2026-12-09 ~17:33 PT work block (PC, scheduled)
+- Nothing to fill inside 48 h (all slots have drafts), so: Shorts outlier research (docs/research_log.md), then EP035s Geminids for Sun 12-13 15:30. **Variable: dated sky-event topic** (new for us). Hypothesis: it beats the 582-view 14-day median at 72 h. Confounds: 20 s length, weekend, perishable demand, a late entry (the big ones were up by 12-03). Result: pending. If ≥2x the median, make "sky events in January 2027" in the last days of December.

@@ -900,5 +900,41 @@
   "credit": "self-made (episodes/ep034s_clips.py)",
   "used_in": "EP034s",
   "license": "self-made"
+ },
+ {
+  "file": "assets/cache/PIA22185.jpg",
+  "nasa_id": "PIA22185",
+  "title": "Arecibo Observatory radar imagery of Phaethon",
+  "credit": "Arecibo Observatory/NASA/NSF",
+  "used_in": "EP035s",
+  "source": "https://images.nasa.gov/details/PIA22185",
+  "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/NHQ202108110001.jpg",
+  "nasa_id": "NHQ202108110001",
+  "title": "Perseid Meteor Shower",
+  "credit": "NASA/Bill Ingalls",
+  "used_in": "EP035s",
+  "source": "https://images.nasa.gov/details/NHQ202108110001",
+  "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/NHQ202108100009.jpg",
+  "nasa_id": "NHQ202108100009",
+  "title": "Perseid Meteor Shower",
+  "credit": "NASA/Bill Ingalls",
+  "used_in": "EP035s",
+  "source": "https://images.nasa.gov/details/NHQ202108100009",
+  "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/as17-148-22727.jpg",
+  "nasa_id": "as17-148-22727",
+  "title": "Apollo 17 Blue Marble",
+  "credit": "NASA",
+  "used_in": "EP035s",
+  "source": "https://images.nasa.gov/details/as17-148-22727",
+  "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
  }
 ]

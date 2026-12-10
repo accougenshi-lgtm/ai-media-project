@@ -206,3 +206,18 @@ Ours for comparison: 74, 73, 16 and 8 views.
 
 ### EP031 sleep (Fri 12-11 21:00 CT)
 "One night on every planet", from the Drowsy Astronaut planet-tour evidence. Our angle is our own: each world's *night* (length, weight, window view), no fact list, no reused wording. About 7,600 words, 28 chapters. **Variable: journey with a scene-first opening instead of numbered facts**; same voice, paintings and channel length band. Title options for the owner: "What Is Night Like on Every Planet? 🌙 Fall Asleep Across the Solar System" / "One Quiet Night on Every Planet 🌙 Space to Fall Asleep To".
+
+## 2026-12-09 evening: Shorts outliers (first real Shorts data; `pipeline/research_shorts.py`, free)
+200 space Shorts uploaded in the last 60 days, from 18 searches; raw rows in research/shorts_outliers_2026-12-09.csv (fetched 2026-12-10 ~02 UTC). Subs are as YouTube shows them now. **Search over-represents winners: this shows what can work, not how often.**
+
+| Pattern | Best examples (views, subs, length) |
+|---|---|
+| **Dated sky events** | [Astronomical Events In December 2026](https://youtu.be/ROb-cdgGzKo) 4.37M, 168 subs, 30 s · [3 Must-See Sky Events](https://youtu.be/ZKEAZOnhnx8) 3.73M, 18.8K, 29 s · [December 2026 is Crazyy](https://youtu.be/WZAdbMR9TG0) 2.84M, 132K, 26 s · [Upcoming Moon Events](https://youtu.be/iblsCkES86E) 122K, 226, 19 s |
+| **One planet fact, 10-15 s** | [How fast does Jupiter spin?](https://youtu.be/kLsDD3MvOWY) 2.73M, 4.5K, 12 s · [Can Jupiter Hold All the Other Planets?](https://youtu.be/N016rMEoEsw) 238K, 282, 12 s · [How Earth Survives Solar Storms](https://youtu.be/vlTyXSrnneA) 510K, 554, 15 s |
+| **Moon/Saturn comes too close** | [What If the Moon Got Too Close?](https://youtu.be/CTDUI1NuBIQ) 2.97M, 13.4K, 20 s · [What If Saturn Fell Toward Earth?](https://youtu.be/NZJBDxvWANk) 764K, 2.9K, 20 s |
+| **Zoom / true scale from a real photo** | [Zooming Into Sun, Mercury...](https://youtu.be/AR0rf5_16R4) 3.84M, 50.6K, 30 s · [Zooming into Mars, real NASA photos](https://youtu.be/4QyNeAoHy0I) 47.6K, 159, 17 s |
+
+- **Length, uploads at least 2 days old:** ≤15 s median 177K (n=12); 16-24 s 33K (20); 25-34 s 82K (22); 35-49 s 26K (14); ≥50 s 94K (11). Not a straight line and winner-biased, so it backs "try ≤15 s", not "shorter always wins".
+- **Not everything posted works:** many sky-event copies uploaded 12-07 to 12-09 sit at 1-37K. The big ones went up **between mid-November and 12-03**: for a monthly calendar, publish before the month starts.
+- **EP032s (Moon twice as close) is on a hot premise;** the same title posted 12-09 by a 4-sub channel has 493.
+- **Do next:** (1) EP035s Geminids; (2) "January 2027 sky events" for 12-28 to 12-31 (Moon/planet dates from JPL Horizons and IMO, facts only); (3) one ≤15 s single-fact test (Jupiter's spin or size); (4) a true-scale zoom using real HiRISE/LRO photos, which fits the owner's real-footage direction.

@@ -1,0 +1,13 @@
+{
+ "key": "D",
+ "loop": true,
+ "beats": [
+  {"text": "Earth is plowing through a river of asteroid rubble.", "header": "Peak: night of December 13-14", "bg": {"clip": "output/ep035s/river.mp4"}, "sfx": "impact"},
+  {"text": "Each crumb hits our air at thirty-five kilometers a second, and dies as a shooting star.", "header": "The Geminids", "bg": {"clip": "output/ep035s/shoot.mp4"}, "sfx": "whoosh", "anchor": "140x a passenger jet"},
+  {"text": "They came off this rock,", "header": "Asteroid 3200 Phaethon", "bg": {"clip": "output/ep035s/radar.mp4"}, "sfx": "impact"},
+  {"text": "which dives closer to the Sun than Mercury.", "header": "A 1.4-year loop", "bg": {"clip": "output/ep035s/orbit.mp4", "ss": 0.6}, "sfx": "whoosh"},
+  {"text": "But today it barely sheds dust. So something violent may have ripped it open.", "header": "Best match to NASA probe data", "bg": {"clip": "output/ep035s/burst.mp4"}, "sfx": "impact"},
+  {"text": "Look up after ten at night. The Moon will be gone.", "header": "Dark sky: up to 150 an hour", "bg": {"clip": "output/ep035s/look.mp4"}, "sfx": "whoosh"},
+  {"text": "Because right now,", "header": "Active until about December 17", "bg": {"clip": "output/ep035s/river.mp4", "ss": 3}, "sfx": "whoosh"}
+ ]
+}
