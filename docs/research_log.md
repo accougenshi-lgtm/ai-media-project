@@ -221,3 +221,32 @@ Ours for comparison: 74, 73, 16 and 8 views.
 - **Not everything posted works:** many sky-event copies uploaded 12-07 to 12-09 sit at 1-37K. The big ones went up **between mid-November and 12-03**: for a monthly calendar, publish before the month starts.
 - **EP032s (Moon twice as close) is on a hot premise;** the same title posted 12-09 by a 4-sub channel has 493.
 - **Do next:** (1) EP035s Geminids; (2) "January 2027 sky events" for 12-28 to 12-31 (Moon/planet dates from JPL Horizons and IMO, facts only); (3) one ≤15 s single-fact test (Jupiter's spin or size); (4) a true-scale zoom using real HiRISE/LRO photos, which fits the owner's real-footage direction.
+
+## 2026-12-10 10 AM research (PC)
+Sources: yt-dlp sleep search (10 queries x week/month; 70 biggest opened; rows in research.db, niche `sleep_space`, fetched 16:01 UTC) and `public_counts.py` (our videos, ~16:00 UTC). **YouTube then asked this IP to prove it isn't a bot, so there are no Shorts numbers and no transcripts today**; view counts in today's `shorts_space` rows came back unreadable and are stored empty. Not bypassed. Run one scan per session from now on. New tool: `pipeline/research_sleep.py`.
+
+### Sleep outliers (fetched 2026-12-10)
+| Video | Channel (subs) | Up | Length | Views | / subs |
+|---|---|---|---|---|---|
+| [Calming Theories About the Universe](https://youtu.be/VQONIC3LSJQ) | Beyond the Starlight (61) | 12-04 | 1.0 h | 7,451 (4,384 yesterday) | 122x |
+| [100 More Oddly Satisfying Science Facts](https://youtu.be/iUPP_iNoHx8) | Science Into Sleep (161) | 11-16 | 2.8 h | 10,539 | 66x |
+| [The Quiet Science of Night](https://youtu.be/EyfNomtPl50) | Universe After Dark (89) | 11-28 | 2.0 h | 5,039 | 57x |
+| [Earth Was Born Without Continents...](https://youtu.be/teA84iDk9s0) | Unhurried Origins (69) | 11-17 | 1.6 h | 3,761 | 55x |
+| [If You Slept for a Billion Years...](https://youtu.be/twjP_K2j9lA) | Science Into Sleep (161) | 12-04 | 2.6 h | 6,677 | 42x |
+| [What Earth Was Like During the Ice Age](https://youtu.be/XpuG3GrZnic) | Quiet Science (6,550) | 11-11 | 2.4 h | 84,800 | 13x |
+
+**Why they work (our reading of titles and numbers; none could be watched today):**
+- **Earth's deep past and future wins on small channels:** continents, ice age, "a billion years", plus Pangaea (897K, yesterday). Four channels, so it isn't one channel's audience. The subject is familiar (the ground you lie on) and the scale is huge.
+- **The best title puts the sleeper in the story:** "If you slept for a billion years, this is the world you'd wake to" makes the product (sleep) the premise.
+- **A 1-hour video can still win:** the top row is 1.0 h on 61 subs. Length alone isn't our problem. Our sleep videos: 74 / 73 / 26 (37 h) / 12 (13 h) / 8 views.
+- Caution: search favours winners, and subs are counted after the hit, so the ratios only say "can work".
+
+### Our own channel: first two Shorts above 1,300 views within about a day
+EP024s Moon's other face **1,403 at 24.5 h**; EP026s walking-speed light **1,385 at 18.5 h** (vs a 582-view 14-day median). EP027s (hole through Earth) had 37 at 0.5 h: too early. Reading: the scenario-stack what-if (EP026s) is promising, and idea #4 (sound at walking speed) is worth un-holding if EP027s/EP028s also clear the median. One or two videos prove nothing yet.
+
+### News worth a Short
+- **Roman Space Telescope first images, 12-07** (NASA, real footage, fresh): the Milky Way core mosaic holds **300 million stars** from 28 fields of view; the Carina mosaic is a billion pixels taken in 9 hours; the largest of the seven images is 10 gigapixels. [NASA page, read](https://science.nasa.gov/mission/roman-space-telescope/first-images/) · [STScI, read](https://www.stsci.edu/roman/news-and-events/roman-first-images). Credit: NASA, STScI, Caltech/IPAC. Added as an idea; it fits the owner's real-footage direction and the "huge number" lane.
+- **Lead, not an idea yet:** three *candidate* moons around STORM 58, a free-floating ~8.5-Jupiter-mass world in Orion (JWST, reported 12-09; search results only, space.com refused our fetch). Must be told as unconfirmed.
+
+### Next sleep video: EP037 "Where Will Your Bed Be in 250 Million Years?" (Sat 12-12 21:00 CT)
+Script (6,644 words, 27 chapters) and fact-check written; rendering. Our own angle (the bed drifts with its plate); nothing taken from the videos above. Title options: "Where Will Your Bed Be in 250 Million Years? 🌍 Fall Asleep as the Continents Drift" / "Your Bed Is Moving Right Now 🌍 250 Million Years to Fall Asleep To".

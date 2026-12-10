@@ -267,3 +267,7 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
 ## 2026-12-09 ~19:33 PT work block (PC, scheduled)
 - Both open slots inside 48 h (Fri 15:30, Fri 21:00) have owner-approved drafts waiting on the vidIQ cap, so this block built EP036s for Mon 12-14 09:30 (idea #33). **Variable: ≤15 s single-fact format** (13.6 s; our past Shorts run 20-54 s). Hypothesis: it beats the 582-view 14-day median at 72 h (outlier evidence: research_log 12-09 evening). Don't score on APV. Confounds: Jupiter is a new topic for us, weekday slot. Result: pending. One video can't settle it; if ≥1.5x the median, make two more before adopting.
 - Public count recorded: EP020 sleep 22 views at 24 h.
+
+## 2026-12-10 10 AM research: EP037 sleep (Sat 12-12 21:00 CT)
+- **Variable: subject (Earth's deep future instead of a space tour).** Kept the same as EP031: voice, journey with a scene-first opening, ~65-70 min. **This moves yesterday's planned length test (2 h+) back one video:** today's top breakout is 1.0 h long, and changing subject and length together would teach nothing.
+- Hypothesis: Earth deep time beats EP031 on 7 d public views. Confound: Saturday slot. Result: pending.

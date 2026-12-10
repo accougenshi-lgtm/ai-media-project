@@ -18,7 +18,7 @@ DAYS = 60
 
 def views_of(text):
     m = re.match(r"([\d.,]+)\s*([KMB]?)", text or "")
-    return int(float(m[1].replace(",", "")) * {"": 1, "K": 1e3, "M": 1e6, "B": 1e9}[m[2]]) if m else 0
+    return int(float(m[1].replace(",", "")) * {"": 1, "K": 1e3, "M": 1e6, "B": 1e9}[m[2]]) if m else None   # None = could not read the count (never store it as 0)
 
 def lockups(node):
     """yt-dlp skips Shorts cards in search results, so read them from the page's own JSON."""

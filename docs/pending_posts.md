@@ -1,5 +1,7 @@
 # Pending posts (drafts awaiting owner approval)
 
+- **CLAIMED Sat 12-12 21:00 CT sleep: EP037 "Where Will Your Bed Be in 250 Million Years?"** (research session 12-10). Script + docs/factcheck_ep037.md done; rendering on the PC since ~08:40 PT 12-10: `python episodes/ep037_drifting_bed_sleep/build.py` (resumable; log output/ep037_render.log). **Still to do:** swap real NASA photos in (as EP031's nasa_visuals.py), QA, thumbnail, vidIQ draft, owner approval. vidIQ cap: Pacific day Fri 12-11 is full (EP033s, EP034s, EP035s), so publish on Sat 12-12 PT before ~18:00 PT (EP036s also goes that day).
+
 
 - Wed 12-09 15:30 shortB (#25) and all daily work: owned by the PC session from 2026-12-08 (see docs/HANDOVER_PC.md).
 - **Sun 12-13 09:30 CT shortA: EP034s "Voyager 2 Was Hit 443 Times a Second. By What? 🛰️ #shorts"** (idea #29): vidIQ draft postId 6491392f-f1ff-41b1-92b7-c0505201f788, revision 160342e7, planned 2026-12-13T15:30:00Z (draft, NOT scheduled until published), public, category 28. File output/ep034s_voyager_hit.mp4 (30.0 s). QA passed, fact-check docs/factcheck_ep034s.md. **Owner approved 2026-12-09 (publishAt saved in the draft); the interactive PC session has a one-shot job Fri 12-11 00:24 PT; if that session was closed, publish by hand.** Check publishAt before publishing; mind the 3/day cap. After publishing: `schedule.py book`, `ideas.py used 29 <videoId>`, creative_log row.
