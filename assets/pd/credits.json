@@ -936,5 +936,32 @@
   "used_in": "EP035s",
   "source": "https://images.nasa.gov/details/as17-148-22727",
   "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e001094.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e001094",
+  "title": "Jupiter full disc, Hubble WFC3, 21 April 2014",
+  "credit": "NASA/ESA/A. Simon (GSFC)",
+  "used_in": "EP036s",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001094",
+  "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/PIA07782.jpg",
+  "nasa_id": "PIA07782",
+  "title": "Cassini Best Maps of Jupiter",
+  "credit": "NASA/JPL/Space Science Institute",
+  "used_in": "EP036s",
+  "source": "https://images.nasa.gov/details/PIA07782",
+  "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
+ },
+ {
+  "file": "assets/cache/PIA00407.jpg",
+  "nasa_id": "PIA00407",
+  "title": "Mars global mosaic (Viking)",
+  "credit": "NASA/JPL/USGS",
+  "used_in": "EP036s",
+  "source": "https://images.nasa.gov/details/PIA00407",
+  "license": "NASA Image and Video Library, public domain per NASA media usage guidelines; fetched 2026-12-09"
  }
 ]

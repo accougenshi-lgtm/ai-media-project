@@ -1,0 +1,11 @@
+{
+ "key": "D",
+ "loop": true,
+ "beats": [
+  {"text": "Jupiter isn't round.", "header": "This is a real photo", "bg": {"clip": "output/ep036s/hook.mp4"}, "sfx": "impact"},
+  {"text": "This circle is. Look at the poles.", "header": "Planet vs. perfect circle", "bg": {"clip": "output/ep036s/pole.mp4"}, "sfx": "whoosh"},
+  {"text": "It spins so fast, a whole day is over in ten hours.", "header": "Shortest day of the 8 planets", "bg": {"clip": "output/ep036s/spin.mp4"}, "sfx": "whoosh"},
+  {"text": "So its waist bulges out, wider than it is tall, by more than all of Mars.", "header": "The spin stretches it", "bg": {"clip": "output/ep036s/bulge.mp4"}, "sfx": "impact"},
+  {"text": "So if you ever draw it, remember,", "header": "Squash it by 6%", "bg": {"clip": "output/ep036s/draw.mp4"}, "sfx": "whoosh"}
+ ]
+}

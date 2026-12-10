@@ -263,3 +263,7 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
 
 ## 2026-12-09 ~17:33 PT work block (PC, scheduled)
 - Nothing to fill inside 48 h (all slots have drafts), so: Shorts outlier research (docs/research_log.md), then EP035s Geminids for Sun 12-13 15:30. **Variable: dated sky-event topic** (new for us). Hypothesis: it beats the 582-view 14-day median at 72 h. Confounds: 20 s length, weekend, perishable demand, a late entry (the big ones were up by 12-03). Result: pending. If ≥2x the median, make "sky events in January 2027" in the last days of December.
+
+## 2026-12-09 ~19:33 PT work block (PC, scheduled)
+- Both open slots inside 48 h (Fri 15:30, Fri 21:00) have owner-approved drafts waiting on the vidIQ cap, so this block built EP036s for Mon 12-14 09:30 (idea #33). **Variable: ≤15 s single-fact format** (13.6 s; our past Shorts run 20-54 s). Hypothesis: it beats the 582-view 14-day median at 72 h (outlier evidence: research_log 12-09 evening). Don't score on APV. Confounds: Jupiter is a new topic for us, weekday slot. Result: pending. One video can't settle it; if ≥1.5x the median, make two more before adopting.
+- Public count recorded: EP020 sleep 22 views at 24 h.
