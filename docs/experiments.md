@@ -271,3 +271,38 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
 ## 2026-12-10 10 AM research: EP037 sleep (Sat 12-12 21:00 CT)
 - **Variable: subject (Earth's deep future instead of a space tour).** Kept the same as EP031: voice, journey with a scene-first opening, ~65-70 min. **This moves yesterday's planned length test (2 h+) back one video:** today's top breakout is 1.0 h long, and changing subject and length together would teach nothing.
 - Hypothesis: Earth deep time beats EP031 on 7 d public views. Confound: Saturday slot. Result: pending.
+
+## 2026-12-10 11 AM strategy (PC)
+**Data:** vidiq_user_channels ~17:06 UTC: **21 subs, 20,390 views, 35 videos** (vs 12-09 18:48 UTC, ~22 h: +3 subs, +1,136 views; the video count includes private scheduled ones). vidIQ credits 0 until 12-22, so no AVD/APV/CTR/per-video subs. Public counts at 17:06 UTC: 35 public videos sum to 22,642 (the channel counter lags). Checkpoints already filled at 16:01 UTC: EP024s 24 h 1,403; EP020s 72 h 304; EP016 7 d 432. Nothing new in window at 17:06; the remaining overdue ones were missed and stay empty.
+- **14-day median: 620 views** (25 public uploads, any age), 669.5 for Shorts only (n=22), vs the ~2,000 trigger.
+
+**Gaining traction**
+- EP024s Moon's other face **1,403** (25.6 h) and EP026s walking-speed light **1,385** (19.6 h): about 2x the 14-day median. EP022s Nibiru had a second wave, 786 at 36 h → 1,004 at 48.5 h.
+- EP024s had 1,367 of its 1,403 views by 10 h, so most of its run was over the same day. EP022s shows later waves happen, so keep 72 h as the scoring point.
+
+**Underperforming**
+- EP020s / EP021s / EP023s: 304 / 373 / 327 at 74 / 68 / 44 h, all flat.
+- Sleep: EP020 26 views at 38 h, EP025 12 at 14 h. Five sleep videos, best 74. EP029 (tonight), EP031 and EP037 are the remaining fair tests.
+- EP027s hole through Earth: 136 at 1.6 h; too early. **Length is not obviously the problem:** both new hits run 45-50 s. ≤31 s still leads at ≥24 h old (954, n=15 vs 620, n=13), but the groups differ in age and topic. EP032s remains the test.
+
+**Weakness and fix**
+- **Weakness: views don't become subscribers.** 21 subs on 20,390 views is about 1 per 970. It went 14 → 21 between 12-03 and 12-10, about 1 a day; at that pace 500 subs is ~16 months away. No Short's storyboard or the docs' Short scripts ask for a subscribe or give a reason to.
+- **Fix (its own test, EP039s, not mixed into EP038s):** end one Short on a spoken, specific reason to come back ("Tomorrow: ..." or "Subscribe for the next impossible number", one line, replacing the loop line). Hypothesis: more subs per 1,000 views, with no fall in views. Needs per-video subs, so score after 12-22 or from an owner Studio screenshot.
+
+**Next video: EP038s, idea #35 (Roman), Mon 12-14 15:30 CT shortB** (first slot no draft claims). Title: **"A Monster Is Hiding Among 300 Million Stars 🕳️ #shorts"** (true: the black hole is there but unseen; answered in the video).
+- Why #35 (4.4): #31, #32, #33, #36, #29 are claimed or date-locked. It beats #34 (same score) because the news is fresh (12-07), the footage is real NASA imagery (owner's direction) and it has a huge number plus black hole, a lane that already worked (humming black hole, 1,524). #4 (sound at walking speed) stays held until EP027s/EP028s have 72 h counts (12-13); un-hold if both clear the median.
+- **ONE variable: a single continuous zoom, no cuts** (control: our usual multi-cut Shorts).
+  - Hypothesis: one unbroken fall from 300 million stars into one orange speck beats our multi-cut Shorts on 72 h public views.
+  - Change: one shot start to end. Same voice, captions, sound design.
+  - Result: pending. Compare 72 h public views with the median of EP031s, EP032s, EP034s, EP036s.
+  - Conclusion: pending. ≥1.5x → repeat on idea #34; ≤1.0x → drop it. Confounds: news topic, Monday slot, n=1.
+- Script draft (~65 words, ≤28 s; check after TTS):
+  1. "There are three hundred million stars in this one picture." (full mosaic, frame 1; header "Real NASA photo"; impact)
+  2. "NASA's new Roman telescope took it in less than a day." (zoom starts)
+  3. "See that tiny orange speck? Keep falling." (thin ring on the speck, then gone; riser)
+  4. "Up close, it's a sea of stars. And hiding in the middle, unseen, is a monster black hole." (NASA galactic-centre close-up; impact)
+  5. "It weighs as much as four million Suns."
+  6. "And this was the blurry version. NASA hadn't finished focusing yet."
+- Facts, read today: 300 million stars, 28 fields, speck and unseen black hole: science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/. Same page: "in under a day" and 10 gigapixels, and taken "before its focus was precisely tuned" (McEnery). **Still to source in docs/factcheck_ep038s.md:** four million Suns (NASA Sgr A* page). Line 6: "blurry" is our word for "bleary-eyed"; soften to "before its focus was fully tuned" if it reads as an overclaim.
+- Media: downloads at science.nasa.gov/asset/roman/galactic-center/ (choose the 25-60 MB jpeg, not the GB ones) + close-up assets.science.nasa.gov/content/dam/science/missions/rst/science/first-images/galactic-center/GalaxyCenter.jpg. Credit "NASA, STScI, Caltech/IPAC" + image processors; **confirm the reuse terms before rendering**, log in assets/pd/credits.json.
+- Build: pre-render one 1080x1920 zoom as a self-made clip (method: episodes/ep036s_clips.py; crop from the source at each step, then register and crossfade into the close-up so it never upscales), geometric zoom rate. short_v2 splits clips every ~2.4 s but plays on from `ss`, so give each beat the same clip with `ss` = the beat's start time, and QA that no frame jumps. No fake stars or added detail.
