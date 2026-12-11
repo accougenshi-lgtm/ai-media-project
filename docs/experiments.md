@@ -310,3 +310,47 @@ All of the top 5 use one concrete, huge, specific number or claim. Space and Voy
 ## 2026-12-10 EP037s first-person fall into Jupiter (owner request)
 - **Hypothesis:** the showpiece style in first person beats the 14-day median at 72 h. Second showpiece after EP033s, so the pair tells us more than one video. Several things differ from older Shorts, so a win only supports the style. Result: pending.
 - Tool: pipeline/storm.py renders 3D clouds, gloves and liquid metal on the PC's Intel graphics (`pip install moderngl`), about 3 s per 1080p frame, so about 90 min per Short.
+
+## 2026-12-11 11 AM strategy (PC)
+**Data (17:06 UTC):** vidiq_user_channels: **23 subs, 23,899 views, 38 videos** (24 h earlier: 21 subs, 20,390 views, so +2 subs and +3,509 views on that counter, which lags). Public counts: 38 public videos, 24,319 views. vidIQ credits 0 until 12-22, so no AVD/APV/CTR/per-video subs. No new checkpoint was in window (the 16:00 session recorded EP027s 24 h and EP022s 72 h); older "due" rows were missed and stay empty.
+- **14-day median: 426.5 views** (26 uploads, any age), 635 for Shorts only (n=22), vs the ~2,000 trigger. Yesterday: 620 / 669.5. Much of the drop is today's hours-old uploads and low-view sleep videos entering the window; Shorts at least 24 h old are unchanged at 669.5 (n=20).
+
+**Gaining traction**
+- EP026s walking-speed light **1,503** (43.6 h) and EP024s Moon **1,499** (49.6 h): best recent Shorts, both nearly flat now. EP027s hole through Earth **893** at 25.6 h.
+- "You, inside an impossible scene" (EP026s, EP027s) beats the same week's news and history Shorts: EP020s 309, EP021s 377, EP023s 331. Not isolated: topics, ages and lengths differ.
+
+**Underperforming**
+- EP028s backwards Earth: 421 at 19.6 h. EP030s golden record: 184 at 1.6 h (too early).
+- Sleep: EP029 17 (14 h), EP025 18 (38 h), EP020 28 (62 h). Best of six ever is 74.
+
+**Weakness and fix**
+- **Weakness: sleep videos take the most work and get the fewest views**, and we can't tell whether YouTube isn't showing them (impressions) or people aren't clicking (CTR).
+- **Fix: a stopping rule set before the results.** Air EP031 (tonight) and EP037 (Mon 12-14) as planned. If neither passes our best, 74 public views, at 7 d (12-18 and 12-21), recommend the owner pause sleep videos. No new sleep script until then, unless Studio impressions/CTR point to a fix. The owner's every-3-days cadence stands until the owner changes it.
+
+**Order of Shorts (one a day):** Mon 12-14 EP036s · Tue 12-15 EP037s Jupiter if the owner clears it · Wed 12-16 **EP039s cube Earth** · Thu 12-17 EP038s Roman. Roman drops behind because impossible-scene Shorts are outrunning our news ones; cost: it gets staler. #4 (sound) stays held: EP027s clears the median but EP028s doesn't yet, recheck at 72 h on 12-13. The subscribe-line test planned as "EP039s" becomes EP040s.
+
+### Next video: EP039s cube Earth, idea #38, Wed 12-16 09:30 CT
+Title: **"Don't Walk Inland on a Cube-Shaped Earth 🧊 #shorts"**
+- **Why #38 (4.2):** #32 is date-locked; #34 is the same kind of shot as EP038s; #4 is held; #39 overlaps EP032s (Moon twice as close, airs tomorrow). It suits the first-person showpiece style and the storm.py renderer. Our angle is our own: the outside hit is a climb to the corner, ours is a beach walk that ends in space.
+- **ONE variable: an on-screen progress gauge** (altitude readout, next mark hidden as "?"). Control: the same showpiece style without a gauge (EP033s, EP037s).
+  - Hypothesis: a visible countdown to the next mark keeps people watching, so it beats the mean of EP033s and EP037s on 72 h public views.
+  - Change: thin gauge at the left edge: "SEA LEVEL → 8.8 km EVEREST → ? → 100 km SPACE". Nothing else new in style.
+  - Result: pending.
+  - Conclusion: pending. ≥1.25x → use it again on #39 (day counter); ≤1.0x → drop it. Confounds: topic, weekday, n=1; score APV after 12-22.
+- **Script draft (~70 words, ≤30 s; check after TTS):**
+  1. "Earth is a cube now. You're on the beach." (frame 1: first-person boots, round sea behind, dead-flat plain; gauge at sea level)
+  2. "The whole ocean is one round puddle on each side, eighty-five kilometres deep." (look back)
+  3. "Ahead, the ground is perfectly flat. So why does it feel uphill?" (gauge starts)
+  4. "Sixty-five kilometres in, you're as high as Everest." (breath fogs; gauge 8.8; impact)
+  5. "Keep walking. The sky goes black." (music drop)
+  6. "Six hundred kilometres in, you just walked into space." (curved shell of air behind you; gauge 100 km)
+  7. "And the edge is still three thousand kilometres away." (slow reveal of the cube)
+  8. "Real planets can't do this. This much rock crushes itself round." (cube slumps into Earth)
+- **Numbers (`python pipeline/cube_earth.py`, exact cube gravity, matches a brute-force sum):** edge 10,270 km; ocean 85 km deep at face centre, shore 1,282 km out; Everest height (8.849 km) 65 km inland; 100 km 606 km inland; edge 3,247 km beyond that; slope feel 8° at the beach, 44° near the edge midpoint.
+  - Assumptions to show on screen or in the description: same mass and volume as Earth, uniform density, smooth flat faces, not spinning, all ocean water split over six faces, and it somehow doesn't collapse. "Space" = 100 km-equivalent height by gravity. Distances run straight at an edge.
+  - Still to source in docs/factcheck_ep039s.md: ocean volume (NOAA), Everest 8.849 km, the 100 km line, why large bodies go round.
+- **Build:** copy the approach of episodes/ep037s_into_jupiter.py; new moderngl scene (flat plain + sea + a spherical shell of air around the planet's centre; a wide cube shot for beats 7-8). Budget ~90 min GPU. Text above the Shorts UI zone. QA: gauge values must match the voice.
+- **Blocker:** no session is scheduled to build it (2-hour work block paused 12-10 at the owner's request).
+
+**Renders:** none running and none queued; EP037 sleep still needs its NASA photos, which is production work.
+**Tooling:** fixed `ideas.py` crashing on emoji in the Windows console, which hid most of the due/report/rank output.

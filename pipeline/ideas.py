@@ -9,6 +9,7 @@ Videos:  python pipeline/ideas.py video <videoId> <format> "<title>" <published_
          python pipeline/ideas.py report          # every video with its checkpoints vs channel baseline
 """
 import sqlite3, sys, datetime, pathlib, statistics as st
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # Windows consoles default to cp1252
 DB = pathlib.Path(__file__).resolve().parent.parent / "research" / "research.db"
 W = dict(demand=0.35, originality=0.25, feasibility=0.2, appeal=0.2)
 
