@@ -1,6 +1,6 @@
 """Shorts outliers in our niche, free via yt-dlp. Stores raw rows in research.db search_results (niche shorts_space).
 
-  python pipeline/research_shorts.py     # ~8 min; prints views / subs for Shorts uploaded in the last 60 days
+  python pipeline/research_shorts.py     [max pages=110]; prints views / subs for Shorts uploaded in the last 60 days
 
 Search results over-represent winners, so read this as "what can work", never as a hit rate.
 Only videos of 3 min or less are kept; subs and upload date come from each video's own page.
@@ -56,7 +56,7 @@ def main():
             seen[e["id"]] = e
         c.commit(); print(f"{q}: {len(es)}", flush=True)
     cut = (datetime.date.today() - datetime.timedelta(days=DAYS)).strftime("%Y%m%d")
-    top = sorted(seen.values(), key=lambda e: -(e.get("view_count") or 0))[:260]
+    top = sorted(seen.values(), key=lambda e: -(e.get("view_count") or 0))[:int(sys.argv[1]) if len(sys.argv) > 1 else 110]   # keep page loads low: 260 got this IP bot-checked on 2026-12-10
     rows = []
     with yt_dlp.YoutubeDL({**base, "skip_download": True, "ignore_no_formats_error": True}) as y:
         for e in top:

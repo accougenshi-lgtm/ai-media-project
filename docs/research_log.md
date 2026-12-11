@@ -250,3 +250,43 @@ EP024s Moon's other face **1,403 at 24.5 h**; EP026s walking-speed light **1,385
 
 ### Next sleep video: EP037 "Where Will Your Bed Be in 250 Million Years?" (Sat 12-12 21:00 CT)
 Script (6,644 words, 27 chapters) and fact-check written; rendering. Our own angle (the bed drifts with its plate); nothing taken from the videos above. Title options: "Where Will Your Bed Be in 250 Million Years? 🌍 Fall Asleep as the Continents Drift" / "Your Bed Is Moving Right Now 🌍 250 Million Years to Fall Asleep To".
+
+## 2026-12-11 10 AM research (PC)
+Sources: `pipeline/research_shorts.py` (17 of 18 searches returned results; the 110 most-viewed results opened; 88 rows kept in research/shorts_outliers_2026-12-11.csv, fetched ~16:00-16:10 UTC), captions of 4 winners, public thumbnail frames, `public_counts.py` (16:00 UTC), web search. vidIQ credits 0 until 12-22. **YouTube rate-limited the caption fetches (HTTP 429), so channel medians are missing;** stopped there. The scan now opens 110 pages by default, not 260. Frames and captions only; no video was watched in full.
+
+### Small-channel Shorts winners (views / subs as YouTube shows them)
+| Video | Views | Subs | Up | Length |
+|---|---|---|---|---|
+| [What If Earth Was Flat?](https://youtu.be/B6fXAJeZQB8) | 32,512 | 89 | 12-09 | 24 s |
+| [What If Earth Became a Perfect Cube?](https://youtu.be/2pjBlEVVjaU) | 31,862 | 133 | 12-07 | 65 s |
+| [What If Earth Got A New Moon Every Day?](https://youtu.be/FXgOx7gAXWw) | 21,671 | 85 | 12-09 | 59 s |
+| [If You Fell Into Jupiter, You'd Never Land](https://youtu.be/WMiVGFNgLP0) | 16,958 | 71 | 12-08 | 41 s |
+| [Can 3 places cover Mercury?](https://youtu.be/doFYdaLOc04) | 33,434 | 269 | 12-07 | 14 s |
+
+### Why they work (our reading; not measured)
+- **Hook:** the impossible object is on screen and named in line one (cube Earth, flat Earth). No preamble.
+- **Story: what it does to YOU.** "The farther you walk, the more it feels like climbing a mountain"; "Where would you stop?"; "Which day would be your last?". A body in the scene rather than a list of facts.
+- **Progress device:** a Day 2 to Day 31 counter (moons) and a depth/temperature gauge with a "?" at the bottom (Jupiter) show the viewer that more is coming. A cheap thing to copy as a technique.
+- **Payoff turns back to reality:** both shape videos end with gravity squashing Earth back into a ball; the cube one adds "which is why every planet is round". The premise teaches something true.
+- **Visuals are simple:** stick figures and flat 3D. High polish isn't required to win, but the premise is.
+- **Short and wordless also wins:** "How fast does Jupiter spin?" had 2,732,941 on 12-10 (UTC) and 2,868,729 now (+5%), so its big run is over; EP036s isn't riding a live wave.
+- **Not proof:** 24 "What If" titles uploaded 12-10/11 in this sample have a median of 1,338 views and a best of 6,968, though many are hours old and these are the most-viewed results. The premise alone doesn't carry a video.
+
+### What it means for us
+- **EP037s (fall into Jupiter) is on a proven premise,** and "you'd never land" matches its ending ("there is no ground... and you're still falling"). That supports releasing it. For a later fall video, test an on-screen depth gauge.
+- **Geminids (EP035s, Sun 15:30 CT): crowded.** The 8 Geminid titles in the sample: median 14,844, range 527 to 87,545; the 112K-sub channel got 87,545 on 12-07 but 13,209 on 12-11. Keep it: the peak is that night and ours has the origin story, but a soft result says little about the sky-event topic.
+- **2027 lists have started:** Kronos Space "Biggest Sky Events Of 2027" went up 12-11 (12,666 so far). Idea #32 stays at 12-28 to 12-31. Leads, not checked: Quadrantids Jan 3-4 with a thin Moon, full Moon Jan 22 ([sterngucker.de](https://www.sterngucker.de/en/?p=16503), search summary). Use Horizons/IMO.
+
+### Our channel (16:00 UTC)
+- EP026s walking-speed light 1,503 at 42.5 h; EP024s Moon 1,499 at 48.5 h: both flattening, still our best recent. EP027s hole through Earth **894 at 24.5 h**; EP028s backwards Earth 421 at 18.5 h; EP030s golden record 104 at 0.5 h.
+- Recorded: EP027s 24 h 894, EP022s 72 h 1,013, EP018 7 d 620, EP017 7 d 650. Sleep: EP029 17 at 13 h; best of six is 74.
+- "You, inside an impossible scene" (EP026s, EP027s) is doing better than our history or news Shorts of the same week. Small sample, but it agrees with the outside winners.
+
+### Ideas added
+Cube Earth walk (first person) and "Moon 10% closer every day" (day counter); see `ideas.py rank`. Derivations to check: an equal-volume cube has edge 6,371 x (4pi/3)^(1/3) = **10,270 km** (one site's 9,340 km is wrong for that), so corners sit about 3,760 km further out than face centres. Moon at 0.9^n x 384,400 km crosses a ~18,400 km fluid Roche limit on about day 29. Physics leads: [arXiv 1206.3857](https://arxiv.org/pdf/1206.3857).
+
+### News
+Nothing newer than Roman (12-07) found; the three-exomoon-candidates paper is still candidates only ([phys.org](https://phys.org/news/2026-12-webb-survey-unexpected-flares-young.html), search summary). EP038s Roman stays the news pick, but loses freshness each day. YouTube: no December change found; secondary blogs report original content favoured since 10-01 and first-frame view counting since August (unverified).
+
+### Schedule check
+No sleep video is due within 2 days (`schedule.py need 2` is empty): EP031 airs tonight, so under the 12-10 cadence the next is **Mon 12-14 21:00 CT = EP037** (already rendered; not Sat 12-12 as first claimed). Two Shorts are claimed for Mon 12-14 (EP036s, owner-approved, and EP038s): move EP038s to a later day.
