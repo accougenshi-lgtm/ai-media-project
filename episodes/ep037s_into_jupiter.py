@@ -18,9 +18,9 @@ def wob(t, f, p=0.): return np.sin(t * f * 6.283 + p) * .6 + np.sin(t * f * 2.37
 def whip(t, a, b, x, y): u = np.clip((t - a) / (b - a), 0, 1); return x + (y - x) * (1 - (1 - u) ** 3 * (1 + 0 * u)) if t >= a else x
 
 # lightning: (time, yaw deg relative to camera, distance, height offset, strength, seed, draw the bolt?)
-STRIKES = [(3.25, 40, 13, -6, .5, 21, 0), (3.74, 28, 26, -10, 1.1, 1, 1), (4.98, -28, 24, -12, .9, 22, 1), (6.2, 60, 24, -10, .5, 23, 0), (7.48, 24, 15, -2, 1.5, 2, 1), (8.10, -70, 24, -8, .6, 3, 0), (8.72, 4, 19, -5, 1.5, 4, 1), (12.95, 20, 34, -30, .45, 5, 0), (13.70, -24, 30, -26, .6, 6, 1), (14.65, 30, 24, -30, .45, 7, 0),
-           (DROP, 5, 24, -22, 3.2, 8, 1), (16.83, -75, 22, -30, 1.4, 9, 1), (17.45, 110, 34, -60, 1.0, 10, 0), (18.07, 20, 30, -36, 2.0, 11, 1), (18.70, -130, 30, -70, 1.0, 12, 0), (19.32, 170, 24, -40, 1.8, 13, 1), (20.0, -20, 30, -55, 1.1, 14, 1)]
-def flick(d): return 0 if d < 0 or d > .75 else np.exp(-d * 6.5) * (1 if d < .05 else (.35 if d < .09 else (.95 if d < .15 else (.55 if d < .20 else .8)))) + .10 * np.exp(-d * 3)
+STRIKES = [(3.25, 40, 13, -6, .5, 21, 0), (3.74, 28, 26, -10, 1.1, 1, 1), (4.98, -28, 24, -12, .9, 22, 1), (6.2, 60, 24, -10, .5, 23, 0), (7.48, 24, 15, -2, 1.5, 2, 1), (8.10, -70, 24, -8, .6, 3, 0), (8.72, 4, 19, -5, 1.5, 4, 1), (12.95, 20, 30, -30, .8, 5, 0), (13.70, -24, 30, -26, .9, 6, 1), (14.32, 50, 26, -30, .6, 15, 0), (14.95, -8, 24, -34, .8, 7, 1),
+           (DROP, 5, 24, -22, 2.4, 8, 1), (16.83, -75, 22, -30, 1.4, 9, 1), (17.45, 110, 34, -60, 1.0, 10, 0), (17.45, 60, 30, -50, 1.3, 24, 1), (18.07, 20, 30, -36, 2.0, 11, 1), (18.70, -130, 30, -70, 1.0, 12, 0), (19.32, 170, 24, -40, 1.8, 13, 1), (20.0, -20, 30, -55, 1.1, 14, 1)]
+def flick(d, k=5.0): return 0 if d < 0 or d > 1.6 else np.exp(-d * k) * (1 if d < .05 else (.35 if d < .09 else (.95 if d < .15 else (.55 if d < .20 else .8)))) + .10 * np.exp(-d * 3)
 
 def fall(t):  # camera height: integral of the fall speed
     ks = [(0, 22), (1.6, 14), (2.9, 4), (3.0, -10), (3.72, -32), (4.9, -62), (6.85, -112), (9.6, -175), (12.4, -235), (15.5, -330), (15.58, -400), (20.5, -640), (24, -860), (26.6, -1060)]
@@ -53,9 +53,9 @@ def state(t):
     elif t < 20.55:                                          # THE DROP: no ground
         yaw = -20 + 26 * (t - DROP); pitch = float(key(t, [(DROP, -62), (16.6, -74), (20.5, -80)])); roll = float(key(t, [(DROP, -24), (17, 10), (20.5, 46)])); P.update(eyeR=lerp(15, 11, ss(t, 16, 20)), wallW=4, spin=1.6, swirl=1.5, scale=18, dens=1.3, haze=.0045, tanf=lerp(1.35, 1.05, ss(t, DROP, DROP + 1.1)), maxD=230); lit(1)
         P["alb"] = (.80, .84, .95); P["albD"] = (.46, .46, .62); h = ss(t, 17.6, 20.5); P["glow"] = .02 + .5 * h; P["ambB"] = mix3((.004, .003, .004), (.03, .006, .002), h); P["skyB"] = mix3((.004, .004, .008), (.30, .07, .015), h); P["hazeC"] = mix3((.004, .004, .009), (.085, .017, .004), h); P["haze"] = .0045 + .010 * h
-        X.update(exp=1.35, shake=2.6 * np.exp(-(t - DROP) * 2) + .9, zoom=.10 * np.exp(-(t - DROP) * 5) + .008, streak=("wind", .5), fog=.3, warm=h)
+        X.update(exp=1.35 - .55 * ss(t, 18.6, 20.2), shake=2.6 * np.exp(-(t - DROP) * 2) + .9, zoom=.10 * np.exp(-(t - DROP) * 5) + .008, streak=("wind", .5), fog=.3, warm=h)
     else:                                                    # thicker, hotter, liquid metal
-        yaw = 109 + 30 * (t - 20.55); pitch = float(key(t, [(20.55, -80), (23, -56), (24.9, -70), (26.4, -84)])); roll = 46 + 24 * (t - 20.55); m = ss(t, 21.0, 21.9); P.update(eyeR=lerp(8, 4.6, ss(t, 20.6, 22.5)), wallW=4, spin=1.0, swirl=1.5, scale=16, dens=1.1, haze=lerp(.02, .012, m) + .10 * np.exp(-((t - 21.15) / .35) ** 2), tanf=lerp(1.05, 1.25, ss(t, 22, 26)), metal=float(m)); lit(1)
+        yaw = 109 + 30 * (t - 20.55); pitch = float(key(t, [(20.55, -80), (23, -56), (24.9, -70), (26.4, -84)])); roll = 46 + 24 * (t - 20.55); m = ss(t, 20.6, 21.3); P.update(eyeR=lerp(8, 4.6, ss(t, 20.6, 22.5)), wallW=4, spin=1.0, swirl=1.5, scale=16, dens=1.1, haze=lerp(.02, .012, m) + .10 * np.exp(-((t - 20.75) / .22) ** 2), tanf=lerp(1.05, 1.25, ss(t, 22, 26)), metal=float(m)); lit(1)
         P.update(glow=.5, ambB=(.06, .014, .004), ambT=(.012, .004, .003), skyB=(.35, .08, .018), skyT=(.03, .006, .003), hazeC=mix3((.13, .028, .007), (.06, .013, .004), m)); X.update(exp=1.1 + .5 * ss(t, 24.6, 26), shake=1.0, streak=("ember", .9), fog=.15, warm=1, zoom=.02 + .10 * ss(t, 24.4, 26.1))
     k = X["shake"]; yaw += wob(t, .9, 1) * .9 * k; pitch += wob(t, 1.1, 2) * .9 * k; roll += wob(t, .7, 3) * 1.5 * k
     if k > .9: yaw += wob(t, 5.5) * .35 * k; pitch += wob(t, 6.7, 1) * .35 * k
@@ -63,11 +63,16 @@ def state(t):
     P["sunD"] = P["sunD"] / np.linalg.norm(P["sunD"]); B = basis(yaw, pitch, roll); P["view"] = B; X.update(yaw=yaw, B=B)
     lp, lc = [], []; X["bolts"] = []
     for (t0, dy, dist, dh, g, sd, draw) in STRIKES:
-        f = flick(t - t0)
-        if f > .004:
+        f = flick(t - t0, 3.3 if t0 >= DROP else (3.4 if t0 > 12.4 else 5.0))
+        if f > .02:
             y0 = yaw0(t0); a = np.radians(y0 + dy); pos = np.array([np.sin(a) * dist * .8, fall(t0 + .1) + dh, np.cos(a) * dist * .8]); col = np.array([.62, .68, 1.0]) * g * f
-            lp.append((*pos, .012 if t0 < DROP else .005)); lc.append(col * (1.25 if t0 < DROP else 1.9))
+            lp.append((*pos, .012 if t0 < DROP else .005)); lc.append(col * (1.25 if t0 < DROP else 1.25))
             X["bolts"].append((pos, g * f, sd, draw))
+    if t >= DROP - 3.1:   # a storm far below you (dark fall), then a raging electric core under the drop that turns to fire
+        v = t - DROP; h = ss(t, 18.6, 20.6); pul = .55 + .30 * abs(wob(t, 1.7)) + .25 * abs(wob(t, 4.3, 2)); hb = np.exp(-((v % BEAT) / BEAT) * 2.2)
+        a = (.05 + .05 * max(0, wob(t, .8)), (.30, .42, 1.0)) if v < 0 else ((.55 + .75 * hb) * pul * (1 - ss(t, 20.6, 21.4)), mix3((.42, .55, 1.25), (1.3, .34, .07), h)); pos = (6 * np.sin(t * .9), y - (30 if v < 0 else 34), 6 * np.cos(t * .8))
+        lp.insert(0, (*pos, .006 if v < 0 else .009)); lc.insert(0, np.array(a[1]) * a[0] * (2.0 if v < 0 else .75))
+        if v >= 0: lp.insert(1, (-14, y - 8, 10, .010)); lc.insert(1, mix3((.10, .13, .30), (.22, .06, .02), h) * pul * .35)
     while len(lp) < 4: lp.append((0, 1e4, 0, 1)); lc.append((0, 0, 0))
     P["lp"], P["lc"] = lp[:4], lc[:4]; return P, X
 def yaw0(t0):  # heading at strike time, without recursion
@@ -158,7 +163,7 @@ def frame(i):
     if b is not None: x = x + b
     # gloves: lit by the scene (sample the sky for ambient)
     B = X["B"]; avg = x[::16, ::16].mean((0, 1)); top = x[:H // 3:16, ::16].mean((0, 1)); fl = sum((np.array(c) for c in P["lc"]), np.zeros(3)); flp = np.array(P["lp"][0][:3]) - np.array(P["cam"]); flp = flp / (np.linalg.norm(flp) + 1e-6); a, pose = arms(X, P, t)
-    hb = STORM.hands(dict(tanf=1.0, arm=a, pose=pose, sunV=B @ P["sunD"], sunC=np.array(P["sunC"]) * .22, ambT=avg * .55 + top * .3 + .012, ambB=avg * .30 + .004, upV=B @ np.array([0, 1., 0]), flD=B @ flp, flC=fl * 1.1, glowV=B @ np.array([0, -1., 0]), glowC=np.array(P["glowC"]) * P["glow"] * .8, frost=X["frost"]))
+    hb = STORM.hands(dict(tanf=1.0, arm=a, pose=pose, sunV=B @ P["sunD"], sunC=np.array(P["sunC"]) * .22, ambT=avg * .55 + top * .3 + .012 + .05 * ss(t, 12.2, 13) * (t < DROP), ambB=avg * .30 + .004, upV=B @ np.array([0, 1., 0]), flD=B @ flp, flC=fl * 1.1, glowV=B @ np.array([0, -1., 0]), glowC=np.array(P["glowC"]) * P["glow"] * .8, frost=X["frost"]))
     ha = hb[..., 3]; x = x * (1 - ha[..., None]) + hb[..., :3]
     st = streaks(X, P, t, ha)
     if st is not None: x = x + st
@@ -171,13 +176,13 @@ def frame(i):
     e = helmet(X); rim = np.clip((e - .86) / .22, 0, 1); rim = rim * rim * (3 - 2 * rim); edge = np.exp(-((e - .90) / .035) ** 2); x = x * (1 - rim[..., None] * .97) + (avg * .20 + fl * .05)[None, None] * (edge * (.35 + .65 * np.clip(-VV + .3 * U, 0, 1)))[..., None] + .004 * rim[..., None]
     # grade
     x *= X["exp"]; s = cv2.resize(x, (W // 8, H // 8), interpolation=cv2.INTER_AREA); hi = np.maximum(s - .9, 0); hi = hi / (1 + hi * .12); bl = cv2.GaussianBlur(hi, (0, 0), 4) * .5 + cv2.GaussianBlur(hi, (0, 0), 14) * .35 + cv2.GaussianBlur(hi, (0, 0), 36) * .2; x = x + cv2.resize(bl, (W, H)) * .55
-    y = aces(x * .78).astype(np.float32); lum = y.mean(-1, keepdims=True); y = np.clip(lum + (y - lum) * 1.14, 0, 1); y = np.where(y < .5, 2 * y * y, 1 - 2 * (1 - y) ** 2) * .30 + y * .70; w = X["warm"]; y = y + (1 - y) * (np.array([-.006, .004, .016]) * (1 - w) * (1 - lum) ** 2); y = np.clip(y, 0, 1) ** (1 / 2.2)
+    y = aces(x * .78).astype(np.float32); lum = y.mean(-1, keepdims=True); y = np.clip(lum + (y - lum) * 1.14, 0, 1); y = np.where(y < .5, 2 * y * y, 1 - 2 * (1 - y) ** 2) * .30 + y * .70; w = X["warm"]; y = y + (1 - y) * (np.array([-.006, .004, .016]) * .35 * (1 - w) * (1 - lum) ** 2); y = np.clip(y, 0, 1) ** (1 / 2.2)
     y *= (1 - .22 * np.clip(U * U * .6 + VV * VV * .75, 0, 1.4))[..., None]
     ca = 2.2 + 6 * z * 10 * .3; R = cv2.warpAffine(y[..., 0], np.float32([[1 + ca / W, 0, -ca / 2], [0, 1 + ca / W, -ca / 2 * H / W]]), (W, H), borderMode=cv2.BORDER_REPLICATE); y = np.dstack([R, y[..., 1], y[..., 2]])
     g = np.roll(NOI, (i * 37 % 331, i * 91 % 277), (0, 1)); y = y + cv2.resize(g, (W, H), interpolation=cv2.INTER_LINEAR)[..., None] * .011
     if t < .25: y = y * (.55 + .45 * ss(t, 0, .25)) + (1 - ss(t, 0, .25)) * .35
     if DROP <= t < DROP + .3: y = y + (1 - ss(t, DROP, DROP + .3)) * .55
-    if t > 25.7: y = y + ss(t, 25.7, 26.2) ** 2 * np.array([1.0, .85, .62])
+    if t > 25.7: u_ = ss(t, 25.75, 26.22) ** 2; y = np.clip(y, 0, 1) * (1 - u_) + u_ * np.array([1.0, .90, .74])
     return (np.clip(y, 0, 1)[..., ::-1] * 255 + .5).astype(np.uint8)
 
 if __name__ == "__main__":
