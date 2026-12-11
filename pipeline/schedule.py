@@ -7,7 +7,7 @@ import sqlite3, sys, datetime, pathlib
 from zoneinfo import ZoneInfo
 DB = pathlib.Path(__file__).resolve().parent.parent / "research" / "research.db"; TZ = ZoneInfo("America/Chicago")
 SLOTS = {"shortA": "09:30", "shortB": "15:30", "sleep": "21:00"}
-SLEEP_EVERY = 1  # minimum days between sleep posts (owner: ultra-long videos alongside 2 Shorts/day)
+SLEEP_EVERY = 3  # minimum days between sleep posts (owner 2026-12-10: long-form once every 3 days, at most one high-quality Short a day)
 
 def db():
     c = sqlite3.connect(DB)
@@ -19,7 +19,7 @@ def publish_at(day, slot):
     return datetime.datetime.combine(datetime.date.fromisoformat(day), datetime.time(h, m), TZ).isoformat()
 
 def need(days=2):
-    c = db(); now = datetime.datetime.now(TZ); out = []
+    c = db(); now = datetime.datetime.now(TZ); out = []; seen = set()
     booked = {(d, s) for d, s in c.execute("select day, slot from slots")}
     sleep_days = sorted(d for d, s in booked if s == "sleep")
     for i in range(days + 1):
@@ -27,6 +27,8 @@ def need(days=2):
         for slot in SLOTS:
             if datetime.datetime.fromisoformat(publish_at(day, slot)) < now + datetime.timedelta(minutes=45): continue  # too late to schedule
             if (day, slot) in booked: continue
+            if slot.startswith('short') and ({(day, 'shortA'), (day, 'shortB')} & booked or (day, 'short') in seen): continue  # one Short a day
+            if slot.startswith('short'): seen.add((day, 'short'))
             if slot == "sleep":
                 last = max([d for d in sleep_days if d <= day], default=None)
                 if last and (datetime.date.fromisoformat(day) - datetime.date.fromisoformat(last)).days < SLEEP_EVERY: continue

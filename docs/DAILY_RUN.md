@@ -4,6 +4,7 @@ Owner's standing rules: **post at least one video every day**, learn and improve
 ask the owner only for what is truly needed. The owner has handed over the channel and given standing approval to publish.
 Schedule (America/Chicago), owner update 2026-11-23: **work ahead and schedule**. Posting slots (never two at once):
 **Short A 09:30 · Short B 15:30 (6 h apart) · Sleep 21:00** (ultra-long; whenever a render is ready, min 1 day apart).
+**Owner update 2026-12-10 (replaces the cadence above): at most ONE high-quality Short a day (EP033s/EP037s showpiece style: first person, music drop, camera moves, SFX), fewer is fine; long-form once every 3 days. The 2-hour work block is paused at the owner's request.**
 Sessions: 10 AM research · 11 AM strategy · **work block every 2 h at :23** (fills open slots up to 48 h ahead, else learns) · Sunday weekly review.
 Planner: `pipeline/schedule.py need|book|show`. Clip Shorts from our own sleep videos: `pipeline/clip_short.py rank|make` (owner OK'd clipping).
 Full brief: `docs/MISSION.md`; SOP + adaptations: `docs/SOP.md`. Idea database + per-video tracker: `pipeline/ideas.py` (tables ideas / videos / checks).
