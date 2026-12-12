@@ -1,6 +1,6 @@
 # Pending posts (drafts awaiting owner approval)
 
-- **12-11 strategy order (supersedes older dates below):** Mon 12-14 09:30 EP036s + 21:00 EP037 sleep · Tue 12-15 09:30 EP037s Jupiter Short (owner approved 12-11; draft below) · Wed 12-16 EP039s cube Earth (idea #38, plan in docs/experiments.md 12-11) · Thu 12-17 EP038s Roman. Nothing here is uploaded or scheduled by this note.
+- **12-11 strategy order (supersedes older dates below):** Mon 12-14 09:30 EP036s + 21:00 EP037 sleep · Tue 12-15 09:30 EP037s Jupiter Short (published, NducdDbsLWI) · Wed 12-16 EP039s cube Earth (idea #38, plan in docs/experiments.md 12-11) · Thu 12-17 EP038s Roman. Nothing here is uploaded or scheduled by this note.
 - **12-11 research note (12-10 cadence: sleep every 3 days, one Short a day):** EP037 sleep moves from Sat 12-12 to **Mon 12-14 21:00 CT**; EP038s should leave Mon 12-14 (EP036s has that day). Supersedes the dates in the two CLAIMED lines.
 
 
@@ -10,4 +10,3 @@
 - **CLAIMED Thu 12-17 09:30 CT shortA (moved off Mon 12-14, owner OK 12-11; one Short a day): EP038s Roman "A Monster Is Hiding Among 300 Million Stars 🕳️ #shorts"** (idea #35). Nothing rendered yet; plan, script draft and sources in docs/experiments.md (12-10 11 AM). Needs fact-check, render, QA, vidIQ draft, owner approval.
 
 - Wed 12-09 15:30 shortB (#25) and all daily work: owned by the PC session from 2026-12-08 (see docs/HANDOVER_PC.md).
-- **Tue 12-15 09:30 CT shortA: EP037s "Fall Into Jupiter and You'd Never Hit the Ground 🌪️ #shorts"**: vidIQ draft postId 6cf7ce0d-92dd-48b4-9e87-7fa06bba2f4a, revision 0ed7f551, planned 2026-12-15T15:30:00Z, public, category 28. File output/ep037s_into_jupiter.mp4 (26.3 s). QA passed, fact-check docs/factcheck_ep037s.md. Owner approved video, title and slot 12-11; description shown 12-11, awaiting OK to publish. Publish on a Pacific day with a free upload (Sat 12-12 has 2 left after EP036s). Re-check publishAt before publishing.
