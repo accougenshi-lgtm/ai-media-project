@@ -290,3 +290,41 @@ Nothing newer than Roman (12-07) found; the three-exomoon-candidates paper is st
 
 ### Schedule check
 No sleep video is due within 2 days (`schedule.py need 2` is empty): EP031 airs tonight, so under the 12-10 cadence the next is **Mon 12-14 21:00 CT = EP037** (already rendered; not Sat 12-12 as first claimed). Two Shorts are claimed for Mon 12-14 (EP036s, owner-approved, and EP038s): move EP038s to a later day.
+
+## 2026-12-12 10 AM research (PC)
+Sources: `pipeline/research_shorts.py 90` (fetched ~15:55-16:05 UTC, rows in research.db niche shorts_space), `pipeline/research_sleep.py` (fetched 2026-12-12T16:07 UTC, niche sleep_space), `public_counts.py --record` (~15:55 UTC), auto-captions of 3 winners (yt-dlp), web search. `study_video.py` failed (Gemini HTTP 400: no key on this PC), so **no video was watched**; captions and numbers only. vidIQ credits 0 until 12-22. Views / subs below are as YouTube showed them at fetch time; search over-represents winners.
+
+### Shorts winners on tiny channels (new since 12-11)
+| Video | Views | Subs | Up | Length |
+|---|---|---|---|---|
+| [What If Mars Crashed Into Earth?](https://youtu.be/1FzJidPi85M) (Orbiton) | 42,098 | 43 | 12-11 | 30 s |
+| [He Almost Drowned in Space 😨](https://youtu.be/WRB6sIogz7o) (Sclips) | 5,908 | 12 | 12-11 | 52 s |
+| [Why Astronauts Come Back Taller](https://youtu.be/VU0dL0A0HUM) (Ink and Ask) | 937 | 2 | 12-12 | 43 s |
+| [What If Earth Had Rings Like Saturn?](https://youtu.be/zCvxp7ZgOFE) (Split Second What If) | 1,369 | 13 | 12-12 | 38 s |
+Also: Kronos Space "Biggest Sky Events Of 2027" **1,021,713** at ~1 day (12,666 yesterday): the year-ahead list is live now, a week+ before our planned 12-28 slot for idea #32.
+
+### Why they work (our reading of captions; not measured)
+- **Drowning Short = a true survival story told as a thriller.** Line 1 is a sensation ("The water touches the back of his neck"), not a fact. Then an escalation ladder, one beat per sentence: ears → eyes → nose → sunset/darkness → radio gone → can't find the airlock → the cable saves him. The science (water clings in zero g) is the villain, not a lecture. Ends on a reframing line ("you can drown without ever seeing an ocean"). We have told true stories (Voyager plea 1,704; pulsar 1,047) but never with a ticking-danger ladder: worth testing.
+- **"Taller" Short = question-in-the-title, myth-kill, then "you do this too".** "Bones don't grow, legs don't stretch, so where does it come from?" removes the obvious answers before revealing the spine discs, then turns it back on the viewer (taller in the morning). Three separate channels uploaded the same topic on 12-12; small numbers so far, likely a template wave, so we skip the topic but keep the structure.
+- **What-if variety is saturated at the bottom:** ~15 "Earth stopped spinning / rings / no tilt" uploads from 12-12 sit at 200-2,600 views. The premise alone doesn't carry a video (same as 12-11). Winners add a person in danger or a payoff.
+
+### Sleep outliers
+- [We Can't Be Alone in the Universe… So Where Is Everybody](https://youtu.be/TH76wg4PbPk) (Sleepy Planet Show): **32,506 views on 131 subs**, 2.5 h, up 11-11. Captions: opens with a settling instruction, then one question "that fits in four words", then scale told in second person ("You are on a planet… you have been traveling through the dark for 4 and 1/2 billion years"), then the chain of "only a tiny fraction" factors. One question held for 2.5 h; the arithmetic is the spine. Same reading as 12-10: one big question + the listener inside it.
+- [Calming Theories About the Universe to Help You Sleep](https://youtu.be/VQONIC3LSJQ) 11,733 on 77 subs (1.0 h) keeps growing (seen 12-10).
+- Calm Space Voyager-aliens: 195,928 (was 154,526 on 12-09).
+
+### Our channel (public counts ~15:55 UTC)
+- **EP031s Sun dying: 1,493 at 18.5 h**, our fastest Short so far (EP026s had 1,385 at 18.5 h). EP032s Moon twice as close: 180 at 0.5 h. EP030s golden record: 585 at 24.5 h (recorded). EP028s backwards Earth: 420 at 42.5 h (weak). EP027s hole: 1,303 at 48.5 h.
+- Recorded checkpoints: EP030s 24h 585, EP024s 72h 1,504, RZII9kBGjIA 7d 699, sleep 6LCvxjyOAfc 72h 32.
+- Sleep: EP031 night on every planet **22 views at 13 h**; six sleep videos, best 74. The 12-11 stopping rule stands; EP037 (bed drift) airs Mon.
+- Reading: the two biggest early Shorts (Sun dying, walking-speed light) both put the viewer's own world at stake. One or two data points, not proof.
+
+### News
+- **TOI-2535 b, the "disappearing planet"** (UCLA, *ApJL* 1011 L60, ScienceDaily 12-10, read): hot Jupiter ~1,000 ly away, 8.25-day orbit; TESS saw transits from Apr 2019 to Mar 2026, drifting up to 6 h early/late and shortening, then stopping; an unseen neighbour tilts its orbit; transits may return in 30 to 50 years. Added as an idea (demand unproven). [ScienceDaily](https://www.sciencedaily.com/releases/2026/12/261209060225.htm)
+- YouTube: no December 2026 algorithm change found; the October 2026 reupload/originality update is the latest reported ([Android Headlines](https://www.androidheadlines.com/2026/10/youtube-cuts-reach-reuploaded-shorts-originality-push.html)).
+
+### Ideas added
+Parmitano drowning-in-space Short (true story + surface-tension physics; facts from [NASA mishap report](https://www.nasa.gov/sites/default/files/files/Suit_Water_Intrusion_Mishap_Investigation_Report.pdf): EVA 23 on 2013-07-16, about 1 to 1.5 L of water, clogged filter; report not opened yet, search excerpts only), Fermi-paradox sleep video with honest Drake ranges, TOI-2535 b news Short.
+
+### Schedule check
+`schedule.py need 2`: Mon 12-14 21:00 CT sleep is open; **EP037 (bed drift) is already rendered** (output/ep037_drifting_bed_sleep.mp4, 62.8 min) with docs/factcheck_ep037.md, so nothing new to write; the work block should upload/book it. Strategy session: consider moving idea #32 (2027 sky events) earlier, since the top competitor's 2027 list is already at 1M.
