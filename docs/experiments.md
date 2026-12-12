@@ -354,3 +354,45 @@ Title: **"Don't Walk Inland on a Cube-Shaped Earth 🧊 #shorts"**
 
 **Renders:** none running and none queued; EP037 sleep still needs its NASA photos, which is production work.
 **Tooling:** fixed `ideas.py` crashing on emoji in the Windows console, which hid most of the due/report/rank output.
+
+## 2026-12-12 11 AM strategy (PC)
+**Data (17:07 UTC):** vidiq_user_channels: **27 subs, 26,557 views, 41 videos** (12-11 17:06 UTC: 23 subs, 23,899, so +4 subs, +2,658 views on that lagging counter). `public_counts.py --record` at 17:07 UTC: 41 public videos sum to 27,046 views. vidIQ credits 0 until 12-22, so no AVD/APV/CTR/per-video subs. **No checkpoint was in window** (EP031s turns 24 h at ~21:30 UTC; the 10 AM session recorded EP030s 24h, EP024s 72h, RZII 7d, 6LCv 72h). Older "due" rows were missed and stay empty.
+- **14-day median: 420 views** (27 uploads, any age); **602.5 for Shorts** (n=22; also 602.5 for the 20 Shorts ≥24 h old), vs the ~2,000 trigger. 12-11: 426.5 / 635.
+
+**Gaining traction**
+- **EP031s Sun dying: 1,495 at 19.6 h**, our fastest Short (35 likes, the most of any Short at that age). EP026s walking-speed light 1,512 at 67.6 h; EP027s hole through Earth 1,303 at 49.6 h.
+- The three are all "your own world / your own body in an impossible situation". The 12-11 reading holds with one more data point, still not isolated (topics and lengths differ).
+- Sleep: **EP029 Voyager sleep 67 views at 38 h**, best early pace of any sleep video (best ever 74, at 7 d+). The Voyager subject also carries our best story Short (1,704). Not yet a pass of the stopping rule; watch its 7 d on 12-17.
+
+**Underperforming**
+- EP028s backwards Earth 420 at 43.6 h (0.7x Shorts median). EP032s Moon twice as close: 373 at 1.6 h, too early to judge.
+- EP031 sleep (night on every planet): 22 at 14 h. Stopping rule from 12-11 unchanged.
+
+**Weakness and fix**
+- **Weakness: production has stalled behind the plans.** Since the 2-hour work blocks paused on 12-10 nothing builds Shorts: the Wed 12-16 and Thu 12-17 Short slots are open and their planned videos (EP039s cube Earth, EP038s Roman) are not rendered. EP037 sleep for Mon 12-14 21:00 is rendered but not booked (`schedule.py need` shows the slot OPEN). From 12-16 on, the daily Short stops, and the plan works around our two best levers (daily cadence and the fast impossible-scene Shorts).
+- **Fix:** the owner restarts one work block a day (or tells us which session may build). Without that, the 10 AM and 11 AM sessions only write plans. Order for a single build slot: (1) book EP037 sleep for Mon (rendered, only upload left), (2) EP039s cube Earth (plan done, own renderer), (3) EP040s below, (4) EP038s Roman, which keeps getting staler and should be dropped if not built by 12-18.
+
+**Calendar recommendation for the Sunday review:** idea #32 (January 2027 sky events, slotted 12-28) has competition now: Kronos Space's "Biggest Sky Events Of 2027" is at 1,021,713 views after ~1 day (research_log 12-12). Consider a year-ahead version (2027 total eclipse of 2 Aug etc., to be sourced) around 12-19 to 12-22 rather than waiting. Not decided here: it needs a build slot that doesn't exist yet.
+
+### Next video: EP040s Parmitano, idea #40, Fri 12-18 09:30 CT (shortA, first open Short slot after EP038s)
+Title draft: **"He Started Drowning. In Space. 💧 #shorts"** (true: water filled his helmet on a spacewalk; answered in the video).
+- **Why #40 (3.95), not the higher scores:** #32 (4.5) is date-locked (see above); #34 is the same shot type as EP038s; #4 is still held (EP028s 72 h comes 12-13); #38 is EP039s; #39 overlaps EP032s, which airs today. #40 is fresh evidence (Sclips 5,908 on 12 subs, 1 day), a true story with **real NASA EVA footage** (the owner's direction: real footage over 3D), and its physics is ours to explain (why water clings instead of falling).
+- The subscribe-line test (planned 12-11 as "EP040s") becomes EP041s; it needs per-video subs, which come back on 12-22 anyway.
+- **ONE variable: danger-ladder story structure.** Line 1 is a sensation, not a fact; then one rising danger per sentence (neck → ears → eyes → nose → dark → radio dead) before the save. Control: our earlier story Shorts, which open on the twist and explain (EP011s 130, EP012s 1,047, EP013s 1,704, EP016s 432; median 739.5).
+  - Hypothesis: the ladder holds people longer, so EP040s beats the 739.5 story median and the 602.5 Shorts median at 72 h public views.
+  - Change: structure only. Same voice, caption style, sound design, length band (40-50 s).
+  - Result: pending (72 h = Mon 12-21).
+  - Conclusion: pending. ≥1.5x story median (≥1,110) → do the ladder on the next true story; ≤1.0x → drop it. Confounds: topic is new for us, Friday slot, n=1; APV after 12-22.
+- **Script draft (~95 words, ≤48 s; check after TTS):**
+  1. "Something cold is touching the back of his neck. He's in space." (NASA EVA 23 still, close on the helmet; impact)
+  2. "It's water. Inside his helmet." (slow push)
+  3. "On Earth it would just drip down. Up here, nothing falls. So it clings." (simple self-made diagram: droplet hugging a curved surface)
+  4. "It creeps over his ears. Now he can't hear well." (radio crackle drops out)
+  5. "It covers his eyes. Then his nose." (darken frame edges)
+  6. "And then the Sun sets. Total darkness."
+  7. "He can't see the way back. So he follows the cable, by feel, to the airlock." (EVA footage of the tether / airlock)
+  8. "He made it. The cause: a clogged filter in his suit's cooling system." (NASA report cover; release)
+  9. "Since then, spacewalkers carry a snorkel and an absorbent pad in the helmet." (only if the report or NASA confirms; else end on beat 8. Don't reuse the competitor's "drown without an ocean" close.)
+- **Facts to source in docs/factcheck_ep040s.md (none written here as confirmed):** astronaut Luca Parmitano (ESA), EVA 23 on 2013-07-16; volume of water (~1-1.5 L per search excerpts); hearing and sight impaired; sunset during the return; tether/airlock navigation; cause (inlet clog in the fan/pump/separator; check the report's exact wording); the post-incident helmet pad and snorkel fix. Primary source: NASA Suit Water Intrusion Mishap Investigation Report (PDF on nasa.gov) + Parmitano's ESA blog post. Surface-tension line: any physics text (water wets the surface; no weight to pull it off in free fall).
+- **Media:** NASA EVA 23 video/photos (public domain, NASA; ESA material only if its licence allows; log in assets/pd/credits.json). The diagram is self-made. No dramatised fake footage of a drowning face.
+- **Build:** short_v2.py pipeline, footage-led like EP034s; no GPU work. Estimated 1 work block.
