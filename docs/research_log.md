@@ -328,3 +328,39 @@ Parmitano drowning-in-space Short (true story + surface-tension physics; facts f
 
 ### Schedule check
 `schedule.py need 2`: Mon 12-14 21:00 CT sleep is open; **EP037 (bed drift) is already rendered** (output/ep037_drifting_bed_sleep.mp4, 62.8 min) with docs/factcheck_ep037.md, so nothing new to write; the work block should upload/book it. Strategy session: consider moving idea #32 (2027 sky events) earlier, since the top competitor's 2027 list is already at 1M.
+
+## 2026-12-13 10 AM research (PC)
+Sources: `pipeline/research_shorts.py 90` and `pipeline/research_sleep.py` (fetched 2026-12-13 ~14:02-14:05 UTC, rows in research.db), `public_counts.py --record` (14:00 UTC), auto-captions of 6 videos (yt-dlp), web search. No video watched (`study_video.py` still has no Gemini key on this PC); vidIQ credits 0 until 12-22. Views/subs as YouTube showed them at fetch time; search over-represents winners.
+
+### Shorts winners (new since 12-12)
+| Video | Views | Subs | Up | Length |
+|---|---|---|---|---|
+| [STORY OF CASSINI SPACECRAFT](https://youtu.be/0cV09jtdDcI) (ApexTells) | 359,028 | 55,700 | 12-12 | 31 s |
+| [What If You Were in Space Without a Spacesuit?](https://youtu.be/QctVvQKn36c) (Jacob's Clips) | 33,814 | 455 | 12-11 | 79 s |
+| [Why You Can't Burp in Space](https://youtu.be/t9EsdEGJpog) (What If Bytes) | 25,640 | 261 | 12-12 | 32 s |
+| [What If Earth Got A New Moon Every Day?](https://youtu.be/FXgOx7gAXWw) (Biscuit Animations) | 22,307 | 88 | 12-09 | 59 s |
+| [What If You Built a Slide to Space and Rode It Down?](https://youtu.be/nEZNQPia9f0) (Nobby) | 21,771 | 329 | 12-12 | 42 s |
+Follow-ups: Orbiton Mars crash 43,928 (42,098 on 12-12, so stalled); Kronos "Biggest Sky Events Of 2027" **1,169,384** (1,021,713 on 12-12). TOI-2535 b is already covered: The explainer, 1,570 on 19 subs (e2CKD2Agur4). Cube Earth competitor: "What if Earth were a cube?" 2,051 on 91 subs (a7yrGw_Ofe8).
+
+### Why they work (our reading of captions; not measured)
+- **Counter structure wins twice.** Slide: "Km 1 ... Km 3 ... Km 9 ... Km 100, now you jump ... Km 90 ... Km 50 ... Km 20", then a hard pay-off ("water hits like concrete"). New moon: "Day 2 ... Day 4 ... Day 7 ... Day 31, another moon rises." Each number is a reset that promises the next escalation, so the viewer stays for the next step; both put **you** inside (you jump, you race for a bunker). This backs idea #39 (Moon 10% closer per day, day counter) and suggests a km counter for #38 (cube Earth walk).
+- **Your body in space, myth first, then a real person.** Spacesuit Short opens on the myth ("eyes pop, blood boils ... NASA says none of that happens"), then one body event per sentence, and ends on a true incident (a 1960s NASA test subject). Burp Short: one gross, relatable fact in line 1, the gravity explanation, then a named astronaut's trick (Jim Newman). Same shape as our EP040s Parmitano plan, which gains support.
+- **Cassini = emotional spacecraft personification** ("all alone for 13 years", "sacrificed itself"), 99 words, plus like/comment bait we won't copy. It never says *why* NASA crashed it: to keep Saturn's moons, especially Enceladus, free of Earth microbes (planetary protection; Titan flyby kick on 2017-04-22, plunge 2017-09-15: [JPL](https://www.jpl.nasa.gov/news/nasas-cassini-spacecraft-ends-its-historic-exploration-of-saturn/), [ESA](https://www.esa.int/ESA_Multimedia/Images/2017/09/Cassini_grand_finale2), search excerpts). That missing "why" is our angle, and it fits our best format (Voyager story 1,704).
+
+### Sleep outliers
+- [Earth Was Born Without Continents… So Where Did They Come From?](https://youtu.be/teA84iDk9s0) (Unhurried Origins): **8,478 on 83 subs**, 1.6 h, up 11-17. Line 1: "Wherever you are lying tonight, there is ground somewhere beneath you", then down through the rock under the bed, then 4 billion years back, and it ends "250 million years from now, when the continents may gather together once again". **That is nearly our EP037 premise (where your bed will be in 250 My) told by a small channel that worked**; good sign for EP037 (Mon 21:00), and support for idea #27 Pangea. It also previews the people in the story (a zircon crystal, Wegener, a woman at a drafting table = Marie Tharp) before starting: a promise of characters, not facts.
+- Ice World "How 100 People Sleep at -58°F Inside a Ship Frozen in the Arctic Ocean" 10,011 on 793 subs in ~1 day, 0.5 h (4Dt8SR5hO-c): a real place with people in it. Off-niche; noted only.
+- the sleepy observatory: 8 h "strangest mysteries" 30,816 and 8 h "true scale" 22,715 on 938 subs: very long runtimes keep appearing among small-channel sleep winners.
+
+### Our channel (public counts 14:00 UTC)
+- EP031s Sun dying **1,524 at 40.5 h** (1,493 at 18.5 h): it flattened early, like EP026s (1,525 at 88.5 h, 72 h recorded). EP032s Moon twice as close (20 s length test) 479 at 22.5 h; EP033s black hole 491 at 16.5 h; EP030s golden record 636 at 46.5 h. Recorded: EP026s 72 h 1,525; EP025 sleep 72 h 40.
+- Sleep: EP029 Voyager 90 at 59 h, **now our best sleep video ever** (old best 74, at 7 d+); EP031 34 at 35 h. The 12-11 stopping rule asks for >74 at 7 d; EP029's 7 d is 12-16/17 and is on track. EP034s/EP035s are due public today (09:30/15:30 CT) and were not public at 14:00 UTC: the work block should confirm.
+
+### News
+Nothing new found for 12-11 to 12-13 in a general search (ScienceDaily astronomy last updated 12-07). EP038s Roman stays the news pick with fading freshness.
+
+### Ideas added
+Cassini "crashed on purpose" Short (true story, real NASA images, the why the winner skipped); 90 seconds in a vacuum + the 1966 NASA test subject (topic common, only with our own numbers). See `ideas.py rank`.
+
+### Schedule check
+`schedule.py need 2` shows open sleep slots Mon 12-14 and Tue 12-15. Mon is EP037 (rendered, factchecked, still needs NASA photo swap/QA/upload). Tue is not a sleep day under the owner's every-3-days cadence (next after Mon = Thu 12-17), and the 12-11 stopping rule says no new sleep script before EP031/EP037 reach 7 d. **No sleep video written today.**
