@@ -396,3 +396,49 @@ Title draft: **"He Started Drowning. In Space. 💧 #shorts"** (true: water fill
 - **Facts to source in docs/factcheck_ep040s.md (none written here as confirmed):** astronaut Luca Parmitano (ESA), EVA 23 on 2013-07-16; volume of water (~1-1.5 L per search excerpts); hearing and sight impaired; sunset during the return; tether/airlock navigation; cause (inlet clog in the fan/pump/separator; check the report's exact wording); the post-incident helmet pad and snorkel fix. Primary source: NASA Suit Water Intrusion Mishap Investigation Report (PDF on nasa.gov) + Parmitano's ESA blog post. Surface-tension line: any physics text (water wets the surface; no weight to pull it off in free fall).
 - **Media:** NASA EVA 23 video/photos (public domain, NASA; ESA material only if its licence allows; log in assets/pd/credits.json). The diagram is self-made. No dramatised fake footage of a drowning face.
 - **Build:** short_v2.py pipeline, footage-led like EP034s; no GPU work. Estimated 1 work block.
+
+## 2026-12-13 11 AM strategy (PC)
+**Data (15:08 UTC):** vidiq_user_channels: **26 subs, 27,203 views, 42 videos** (12-12 17:07 UTC: 27 subs, 26,557). The sub count is one lower than yesterday on a lagging counter; read it as flat, not as a loss, until Studio confirms. `public_counts.py --record` at 15:08 UTC: 42 public videos sum to 27,819 views. vidIQ credits 0 until 12-22 (checked), so no AVD/APV/CTR/per-video subs. **No checkpoint was in its window at 15:08**; **Recorded at 15:36 UTC (`--record`): EP027s 72 h 1,320 (1.1x the 72 h median in `ideas.py report`); EP032s 24 h 479 (0.8x the 24 h median), with no gain since 22.5 h.** EP034s Voyager 443 hits went public on time (16 views at 0.1 h). Older "due" rows were missed and stay empty.
+- **14-day median: 479 views** (27 uploads, any age); **632 for Shorts** (n=22), 647 for the 20 Shorts ≥24 h old, vs the ~2,000 trigger. 12-12: 420 / 602.5. EP034s/EP035s were not yet public at 15:08 (slots 09:30/15:30 CT).
+- No background renders running or queued (the only python.exe on the PC is an unrelated script). Nothing has been built since 12-12: no EP038s/EP039s/EP040s files exist. Shorts are booked through Tue 12-15; Wed 12-16 onward is open.
+
+**Gaining traction**
+- Impossible-scene / your-body Shorts keep their lead and hold it: EP031s Sun dying 1,524 (41.6 h), EP026s light 1,525 (89.6 h), EP024s Moon 1,505 (95.6 h), EP027s hole through Earth 1,320 (71.6 h).
+- **Sleep: EP029 Voyager 90 views at 60 h is our best sleep video ever** (old best 74 at 7 d+). The 12-11 stopping rule named EP031 and EP037, but EP029 is the same format: it already clears 74 before its 7 d mark (12-17). So the rule's "pause sleep" outcome is off the table unless EP029 is somehow an exception; the Voyager subject is the common thread with our best story Short (1,704).
+
+**Underperforming**
+- **The two Shorts that went up 12-12 both sit near 480:** EP032s Moon twice as close 479 at 23.6 h (20 s length test) and EP033s black-hole showpiece 491 at 17.6 h, vs EP031s 1,495 at 19.6 h. Too early to call (72 h), but EP033s is the first 3D showpiece and cost ~90 min GPU; EP037s (Tue) is the second. If both end below the Shorts median at 72 h, the showpiece style costs more and earns less than the footage-led impossible-scene Shorts.
+- EP028s backwards Earth 422 at 65.6 h (420 at 43.6 h, flat). Its 72 h comes ~21:30 UTC; at this pace it misses the median, so **idea #4 (sound at walking speed) stays held** (the 12-11 rule needed both EP027s and EP028s to clear it).
+- EP031 sleep 34 at 36 h; EP025 sleep 40 at 84 h.
+
+**Weakness and fix**
+- **Weakness: a hit ends where it started.** Every strong Short stops gaining by ~40 h (EP031s +29 views between 19.6 h and 41.6 h; EP024s and EP026s flat after day 2), and nothing sends those ~1,500 viewers to another of our videos. EP025 sleep (far side of the Moon) sits at 40 views while the Short on the same subject (EP024s, the Moon's hidden face) has 1,505.
+- **Fix, as its own clean test:** in Studio, set EP024s's **Related video** link to EP025 sleep (one link, no other change to either video). EP025 is nearly flat, so a rise is easy to see.
+  - Hypothesis: the link moves EP025 from ~0 to ≥10 new views a day.
+  - Change: one Related video link on one old Short. Nothing new published.
+  - Result: pending; read EP025 in `public_counts.csv` 3 and 7 days after the link goes on.
+  - Conclusion: pending. Clear rise → link every hit Short to its closest long video; none → drop it.
+  - Who: needs Studio (the Shorts "Related video" field); vidIQ's update tool may not expose it. For the owner or the next build session; this session does not touch videos.
+
+**Production (unchanged problem, carried from 12-12):** the Wed 12-16 slot is three days out with nothing built. Build order if one slot appears: EP039s cube Earth (Wed) → EP040s Parmitano (Fri) → EP038s Roman (drop if not built by 12-18) → EP041s Cassini (below).
+
+### Next video: EP041s Cassini, idea #43, Sat 12-19 09:30 CT (first open Short slot after EP040s)
+Title draft: **"NASA Crashed a Working Spacecraft On Purpose 🪐 #shorts"** (true; the why is answered in the video).
+- **Why #43 (4.2):** #32 is date-locked (12-12 note on moving it earlier still stands, still no build slot); #34 is the same kind of shot as EP038s; #4 is held; #38 is EP039s; #39 is a Moon-closer premise right after EP032s (479, below median), so it waits. #43 is a true spacecraft story, our best lane (Voyager story 1,704; Voyager sleep is our best sleep video), with real NASA Cassini images (owner's direction: real footage first), and fresh outside proof: ApexTells 359,028 views (12-12). Our angle is the reason the winner skipped: protect Enceladus's ocean from Earth microbes.
+- **ONE variable: the why is held to the last line.** Line 1 states the puzzle ("on purpose"), and the answer (planetary protection) comes only in the final beat; every middle line raises the stakes without giving it away. Control: our story Shorts that open on the twist and explain it straight away (EP011s 130, EP012s 1,047, EP013s 1,704, EP016s 432; median 739.5). EP040s tests a different structure (danger ladder), so the two must not be scored against each other as if they were the same change.
+  - Hypothesis: holding the answer keeps people to the end, so EP041s beats the 739.5 story median and the Shorts median at 72 h public views (APV after 12-22).
+  - Change: structure only. Same voice, captions, sound, length band (35-45 s), footage-led like EP034s.
+  - Result: pending (72 h = Tue 12-22).
+  - Conclusion: pending. ≥1.5x story median (≥1,110) → hold the answer on the next true story; ≤1.0x → drop it. Confounds: Saturday slot, topic, n=1.
+- **Script draft (~85 words, ≤42 s; check after TTS):**
+  1. "In 2017, NASA flew a working spacecraft into Saturn. On purpose." (real Cassini grand-finale image; impact)
+  2. "Cassini had spent thirteen years there. It still worked." (Saturn rings mosaic)
+  3. "But it was almost out of fuel. Soon, nobody could steer it." (fuel gauge drawn by us, simple)
+  4. "And drifting, it could one day hit one of Saturn's moons." (orbit diagram, self-made)
+  5. "One moon especially: Enceladus. Cassini had found it spraying water into space, from an ocean under the ice." (real Enceladus plume image)
+  6. "An ocean that might hold life." (slow push on the plumes)
+  7. "If Earth germs riding on Cassini landed there, we'd never know if life we found was theirs or ours." (release)
+  8. "So NASA burned it up in Saturn's sky, to keep that ocean clean." (final signal-loss image/graphic; end)
+- **Facts to source in docs/factcheck_ep041s.md (none written here as confirmed):** plunge date 2017-09-15 and the Titan flyby that set it up (2017-04-22) per JPL/ESA search excerpts in research_log 12-13; arrival at Saturn 2004 and "thirteen years" there; fuel nearly spent as the reason the mission had to end; Enceladus plumes and subsurface ocean (Cassini findings); planetary protection as NASA's stated reason (Enceladus and Titan). Primary: NASA/JPL Cassini end-of-mission pages. Line 7 must match NASA's wording on contamination; soften if NASA only says "potentially habitable".
+- **Media:** NASA/JPL-Caltech Cassini images and the end-of-mission animation if its terms allow (NASA material is generally not copyrighted; confirm per asset, log in assets/pd/credits.json). Diagrams self-made. No fake Saturn renders.
+- **Build:** short_v2.py, footage-led like EP034s; no GPU. About one work block.
