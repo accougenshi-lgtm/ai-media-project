@@ -45,3 +45,4 @@ How checked, 2026-12-10: **[read]** = page text downloaded and matched (Wikipedi
 
 ## Non-factual
 All "imagine" passages, the parrots, "The Way Back" (restates rows above) and the last two chapters.
+Visuals (2026-12-13): real NASA photos on 24 of 27 chapters (episodes/ep037_drifting_bed_sleep/nasa_visuals.py, credited in assets/pd/credits.json); self-made paintings on 3 (Quarter of a Hair, Beneath the Bed, Small Star). Pictures are mood, not evidence: e.g. the coral-reef coast, Richat Structure and Lake Turkana photos are real places used to illustrate the chapter's idea. Non-photos named in the description: Blue/Black Marble globes are satellite composites, the San Andreas view is a computer perspective from SRTM shuttle radar (PIA02786), the Milky Way centre is Spitzer infrared in false colour (PIA13932). An ESA/Hubble image (CC BY) was swapped out before render: CC BY is not allowed here.

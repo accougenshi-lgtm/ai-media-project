@@ -992,8 +992,233 @@
   "nasa_id": null,
   "title": "Breathing Tired",
   "credit": "Phani29",
-  "used_in": "EP037s",
+  "used_in": "EP037s + EP039s",
   "source": "https://opengameart.org/content/breathing-tired",
   "license": "CC0 (audio); fetched 2026-12-10"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e001587.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e001587",
+  "title": "Black Marble - Americas",
+  "credit": "NASA Earth Observatory/NOAA NGDC (NASA Goddard Space Flight Center)",
+  "used_in": "EP037 ch1",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001587",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/iss068e004262.jpg",
+  "nasa_id": "iss068e004262",
+  "title": "Earth observation (coral reefs off a coast)",
+  "credit": "NASA",
+  "used_in": "EP037 ch4",
+  "source": "https://images.nasa.gov/details/iss068e004262",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/iss069e003192.jpg",
+  "nasa_id": "iss069e003192",
+  "title": "The Himalayas and Mount Everest in Nepal",
+  "credit": "NASA",
+  "used_in": "EP037 ch5",
+  "source": "https://images.nasa.gov/details/iss069e003192",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/iss040e080833.jpg",
+  "nasa_id": "iss040e080833",
+  "title": "Earth Observation (sunrise over Earth's limb)",
+  "credit": "NASA",
+  "used_in": "EP037 ch6",
+  "source": "https://images.nasa.gov/details/iss040e080833",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/jsc2012e065057.jpg",
+  "nasa_id": "jsc2012e065057",
+  "title": "Expedition 31 star trail composite",
+  "credit": "NASA",
+  "used_in": "EP037 ch7",
+  "source": "https://images.nasa.gov/details/jsc2012e065057",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/iss069e005526.jpg",
+  "nasa_id": "iss069e005526",
+  "title": "The \"Eye of the Sahara\" in the African nation of Mauritania",
+  "credit": "NASA",
+  "used_in": "EP037 ch8",
+  "source": "https://images.nasa.gov/details/iss069e005526",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/sts060-06-037.jpg",
+  "nasa_id": "sts060-06-037",
+  "title": "Buffalo, Toronto and Niagara Falls at night as seen from STS-60",
+  "credit": "NASA",
+  "used_in": "EP037 ch9",
+  "source": "https://images.nasa.gov/details/sts060-06-037",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e000909.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e000909",
+  "title": "Thurston Island Calving (Operation IceBridge)",
+  "credit": "NASA/Jim Yungel",
+  "used_in": "EP037 ch10",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000909",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/iss074e0521637.jpg",
+  "nasa_id": "iss074e0521637",
+  "title": "The Milky Way rises above Earth's atmospheric glow",
+  "credit": "NASA",
+  "used_in": "EP037 ch11",
+  "source": "https://images.nasa.gov/details/iss074e0521637",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/iss072e421839.jpg",
+  "nasa_id": "iss072e421839",
+  "title": "Hawaii, the largest island in the chain of the Hawaiian Islands",
+  "credit": "NASA",
+  "used_in": "EP037 ch12",
+  "source": "https://images.nasa.gov/details/iss072e421839",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/iss072e421838.jpg",
+  "nasa_id": "iss072e421838",
+  "title": "Lake Turkana and Mount Kulal Biosphere Reserve in Kenya",
+  "credit": "NASA",
+  "used_in": "EP037 ch14",
+  "source": "https://images.nasa.gov/details/iss072e421838",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/PIA02786.jpg",
+  "nasa_id": "PIA02786",
+  "title": "San Andreas Fault in the Carrizo Plain",
+  "credit": "NASA/JPL",
+  "used_in": "EP037 ch15",
+  "source": "https://images.nasa.gov/details/PIA02786",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/as11-40-5878.jpg",
+  "nasa_id": "as11-40-5878",
+  "title": "Close-up view of astronauts footprint in lunar soil (Apollo 11)",
+  "credit": "NASA",
+  "used_in": "EP037 ch16",
+  "source": "https://images.nasa.gov/details/as11-40-5878",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/PIA10368.jpg",
+  "nasa_id": "PIA10368",
+  "title": "Phobos from 6,800 Kilometers Color",
+  "credit": "NASA/JPL-Caltech/University of Arizona",
+  "used_in": "EP037 ch17",
+  "source": "https://images.nasa.gov/details/PIA10368",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/iss074e0425752.jpg",
+  "nasa_id": "iss074e0425752",
+  "title": "The Strait of Gibraltar separates Europe from Africa",
+  "credit": "NASA",
+  "used_in": "EP037 ch18",
+  "source": "https://images.nasa.gov/details/iss074e0425752",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e002130.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e002130",
+  "title": "NASA Blue Marble 2007 East",
+  "credit": "NASA/Goddard Space Flight Center/Reto Stöckli",
+  "used_in": "EP037 ch19",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002130",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/PIA14934.jpg",
+  "nasa_id": "PIA14934",
+  "title": "A Splendor Seldom Seen",
+  "credit": "NASA/JPL-Caltech/Space Science Institute",
+  "used_in": "EP037 ch20",
+  "source": "https://images.nasa.gov/details/PIA14934",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/as17-152-23272.jpg",
+  "nasa_id": "as17-152-23272",
+  "title": "Apollo 17, Earthrise over Moon",
+  "credit": "NASA",
+  "used_in": "EP037 ch21",
+  "source": "https://images.nasa.gov/details/as17-152-23272",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e002131.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e002131",
+  "title": "NASA Blue Marble 2007 West",
+  "credit": "NASA/Goddard Space Flight Center/Reto Stöckli",
+  "used_in": "EP037 ch22 + EP037 thumbnail",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002131",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e000678.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e000678",
+  "title": "NASA Captures 'EPIC' Earth Image (DSCOVR)",
+  "credit": "NASA",
+  "used_in": "EP037 ch23 + EP039s end shot",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000678",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/PIA13932.jpg",
+  "nasa_id": "PIA13932",
+  "title": "Stars Gather in Downtown Milky Way",
+  "credit": "NASA/JPL-Caltech",
+  "used_in": "EP037 ch24",
+  "source": "https://images.nasa.gov/details/PIA13932",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/iss039e009160.jpg",
+  "nasa_id": "iss039e009160",
+  "title": "Earth Observations taken by the Expedition 39 Crew",
+  "credit": "NASA/Rick Mastracchio",
+  "used_in": "EP037 ch25",
+  "source": "https://images.nasa.gov/details/iss039e009160",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/iss072e147691.jpg",
+  "nasa_id": "iss072e147691",
+  "title": "Streaks of city lights, star trails, an aurora, and Earth's atmospheric glow",
+  "credit": "NASA",
+  "used_in": "EP037 ch26",
+  "source": "https://images.nasa.gov/details/iss072e147691",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/GSFC_20171208_Archive_e001593.jpg",
+  "nasa_id": "GSFC_20171208_Archive_e001593",
+  "title": "Black Marble - City Lights 2012",
+  "credit": "NASA Earth Observatory/NOAA NGDC (NASA Goddard Space Flight Center)",
+  "used_in": "EP037 ch27",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001593",
+  "license": "NASA Image and Video Library (images.nasa.gov), public domain per NASA media usage guidelines; fetched 2026-12-13"
+ },
+ {
+  "file": "assets/cache/ep037/m_trailer.mp3",
+  "nasa_id": null,
+  "title": "Generic Trailer Music",
+  "credit": "Emma_MA",
+  "used_in": "EP039s",
+  "source": "https://opengameart.org/content/generic-trailer-music",
+  "license": "CC0 (audio; page says released into the public domain as of January 2017); md5 c7ced73a9c57f2579a3bd342b55006ce matches the OpenGameArt download; fetched 2026-12-13"
  }
 ]
