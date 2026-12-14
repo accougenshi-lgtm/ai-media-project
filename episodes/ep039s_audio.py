@@ -39,8 +39,8 @@ M = np.zeros((N, 2)); X = np.zeros((N, 2))
 # ---- music: the track's own hit at 82.13 s lands on DROP; its quiet bar before the hit sits under "the sky goes black"
 HIT = 82.132; m = load(ROOT / "assets/cache/ep037/m_trailer.mp3", "m_trailer.wav"); off = HIT - DROP
 a = m[int(off * SR):int(off * SR) + N].copy(); a[:len(a)] *= fade(len(a), .01, 1.2)[:, None]; M[:len(a)] += a
-M *= np.interp(T, [0, 1.6, 3.3, 3.9, 11.5, CUTS[0][0] - .1, CUTS[0][0], 19.6, DROP - .2, DROP, 27, 29.2, 29.25, 33.2, DUR - 1, DUR],
-               [.55, .62, .55, .34, .34, .40, .62, .86, .86, 1.15, 1.0, .9, 1.0, 1.0, .8, 0])[:, None]
+M *= np.interp(T, [0, 1.6, 3.3, 3.9, 11.5, CUTS[0][0] - .1, CUTS[0][0], 19.6, DROP - .2, DROP, 22.75, 27, 29.2, 29.25, 33.6, 34.0, DUR - .6, DUR],
+               [.55, .62, .55, .34, .34, .40, .62, .86, .86, 1.15, .62, .58, .50, .55, .50, .8, .7, 0])[:, None]   # under the voice after the drop: keep >= 8 dB of room
 # ---- the dive: rush of air, then the sea
 add(X, st(sweep(1.4, 200, 6500)), 1.5, .45); add(X, st(sweep(.9, 5000, 300, False)), 2.9, .35)
 wv = np.zeros(N); w = rng.normal(0, 1, N); surf = band(w, 250, 2600); swell = .55 + .45 * np.sin(2 * np.pi * T / 6.3 - 1.2) ** 3; crash = np.zeros(N)
@@ -62,9 +62,9 @@ ris = sweep(2.0, 150, 7500); add(X, st(ris), DROP - .12 - 2.0, .30)
 add(X, st(nm(boom(4.0, 95, 22))), DROP, 1.0); add(X, st(sweep(2.0, 7000, 110, False)), DROP, .32)
 hum = lowpass(rng.normal(0, 1, N), 90); X += np.stack([hum, hum], 1) * (np.interp(T, [DROP, DROP + .5, 27.3, 27.8], [0, 1, 1, 0]) * .10)[:, None]
 add(X, st(sweep(.45, 300, 6000)), 25.85 - .2, .3); add(X, st(sweep(.45, 6000, 300, False)), 26.1, .22)
-add(X, st(sweep(1.95, 120, 6000)), 27.3, .40); add(X, st(nm(boom(2.5, 80, 26))), 29.25, .65)
+add(X, st(sweep(1.95, 120, 6000)), 27.3, .30); add(X, st(nm(boom(2.5, 80, 26))), 29.25, .45)
 t = np.arange(int(2.3 * SR)) / SR; grind = lowpass(rng.normal(0, 1, len(t)), 220) * (1 + .6 * np.sin(2 * np.pi * 7 * t)) + .5 * np.sign(np.sin(2 * np.pi * np.cumsum(55 - 25 * t / 2.3) / SR))
-add(X, st(lowpass(nm(grind), 400) * fade(len(t), .4, .5)), 31.3, .40); add(X, st(nm(boom(2.0, 60, 24))), 33.2, .35)
+add(X, st(lowpass(nm(grind), 400) * fade(len(t), .4, .5)), 31.3, .22); add(X, st(nm(boom(2.0, 60, 24))), 33.2, .35)
 t = np.arange(int(2.0 * SR)) / SR; sh = sum(np.sin(2 * np.pi * f * t) for f in (880, 1318.5, 1760, 2637)) * np.exp(-t * 1.3) * fade(len(t), .3, .3); add(X, st(nm(sh)), 33.2, .10)
 X[int((DROP - .12) * SR):int(DROP * SR)] = 0; M[int((DROP - .12) * SR):int(DROP * SR)] = 0
 # ---- voice, light reverb, ducking

@@ -4,7 +4,7 @@
 - **12-11 research note (12-10 cadence: sleep every 3 days, one Short a day):** EP037 sleep moves from Sat 12-12 to **Mon 12-14 21:00 CT**; EP038s should leave Mon 12-14 (EP036s has that day). Supersedes the dates in the two CLAIMED lines.
 
 
-- **CLAIMED Wed 12-16 09:30 CT short: EP039s "Don't Walk Inland on a Cube-Shaped Earth 🧊 #shorts"** (idea #38, PC session 12-13). Script, VO, fact-check (docs/factcheck_ep039s.md), audio and gauge done; video rendering (episodes/ep039s_cube_earth.py render, then ep039s_audio.py). Still to do: QA, preview, vidIQ draft, owner approval. (EP037 sleep left this list: published 12-13, ptNsnfhXI0A, private until Mon 12-14 21:00 CT.)
+- **DRAFT Wed 12-16 09:30 CT short: EP039s "Don't Walk Inland on a Cube-Shaped Earth 🧊 #shorts"** (idea #38, PC session 12-13). vidIQ draft 3038805f (rev 004fd976), public at 2026-12-16T15:30:00Z, category 28; output/ep039s_cube_earth.mp4 (35.2 s, QA pass); preview sent 12-13. **Awaits owner approval.** Before publishing: draft_get and re-set publishAt. (EP037 sleep left this list: published 12-13, ptNsnfhXI0A, private until Mon 12-14 21:00 CT.)
 
 
 - **CLAIMED Thu 12-17 09:30 CT shortA (moved off Mon 12-14, owner OK 12-11; one Short a day): EP038s Roman "A Monster Is Hiding Among 300 Million Stars 🕳️ #shorts"** (idea #35). Nothing rendered yet; plan, script draft and sources in docs/experiments.md (12-10 11 AM). Needs fact-check, render, QA, vidIQ draft, owner approval.

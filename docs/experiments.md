@@ -75,6 +75,7 @@ Title: **"Don't Walk Inland on a Cube-Shaped Earth 🧊 #shorts"**
   - Change: thin gauge at the left edge: "SEA LEVEL → 8.8 km EVEREST → ? → 100 km SPACE". Nothing else new in style.
   - Result: pending.
   - Conclusion: pending. ≥1.25x → use it again on #39 (day counter); ≤1.0x → drop it. Confounds: topic, weekday, n=1; score APV after 12-22.
+  - Built 12-13 (PC session): gauge at the left edge, square-root scale, SEA LEVEL / ? / ? marks; the "?" turns into EVEREST at 8.8 km and SPACE at 100 km as you reach them; readout "HEIGHT ABOVE SEA LEVEL" counts 7 m → 100 km. The "black sky" mark was left out (no clean altitude for it). Opening differs from the draft above: frame 1 is the cube from space, then a dive to the beach (not boots). Draft 3038805f for Wed 12-16 09:30 CT awaits owner approval.
 - **Script draft (~70 words, ≤30 s; check after TTS):**
   1. "Earth is a cube now. You're on the beach." (frame 1: first-person boots, round sea behind, dead-flat plain; gauge at sea level)
   2. "The whole ocean is one round puddle on each side, eighty-five kilometres deep." (look back)
