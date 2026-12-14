@@ -62,3 +62,25 @@ Data: vidiq_user_channels (free) at 2026-12-07 02:20 UTC: **17 subs, 17,629 view
 3. Full QA chain before upload: every Short this week passed WER ≤5%, loudness and motion.
 
 **Progress toward YPP** (1,000 subs + 4,000 watch hours): **17 subs (1.7%)**, 17,629 lifetime views. Watch hours: not reported (no Studio access).
+
+## Week ending 2026-12-13 (written 2026-12-13 evening CT)
+Data: vidiq_user_channels 12-13 15:08 UTC: **26 subs, 27,203 views, 42 videos** (the counter lags; 42 public videos summed 27,819 in `public_counts.py` at 15:08). vs 12-06 review (17 subs, 17,629): **+9 subs, +9,574 views in the week**. Per-video public views come from yt-dlp (`research/public_counts.csv`, new 12-09). Retention, CTR and per-video subs: **insufficient data** (vidIQ credits 0 until 12-22, no Studio screenshot). 14-day median 479 views (all uploads) / 632 (Shorts, n=22) vs the ~2,000 trigger.
+
+**STOP**
+1. Bottom topics: news/Real-Question and history Shorts. EP020s Hera 304 (72 h), EP021s "living in a black hole" 377 (68 h), EP023s CERN 326 (24 h), EP028s backwards Earth 422 (65.6 h), all under the 632 Shorts median. Sleep: 7 videos, best 90 views (EP029). One news idea (EP038s Roman) is still queued; drop it if it isn't built by 12-18, as already planned.
+2. Recurring QA failure: placing text by eye. Text collided with the header, caption band or frame edge in **8 of the week's 17 QC rows** (EP021s, 22s, 26s, 27s, 28s ×3, 32s, 33s, 36s). Second most common: Whisper spelling/merging words, which forced a reworded line (EP022s, 24s, 32s, 34s). Each fix costs a re-render.
+3. Wasted work pattern: **plans with no build slot**. Since the work blocks paused 12-10, the 11 AM sessions planned EP038s, EP039s, EP040s and EP041s; **0 of them rendered**, and Wed 12-16 onward has no Short. Also watch the 3D showpiece cost (~90 min GPU each): EP033s had 491 views at 17.6 h, below the Shorts median. That's n=1 and too early (72 h pending; EP037s is the second test).
+
+**START**
+1. Single-variable experiment: **Related-video link** from EP024s (Moon's hidden face, 1,505) to EP025 sleep (same subject, 40 views). One Studio field, nothing new published; read EP025 at 3 d and 7 d (plan in experiments.md 12-13). It needs the owner's Studio access, or a tool that exposes the field.
+2. New modular asset: a **text safe-zone guard**. A shared layout module that every plate/label/chart drawer calls, which rejects any text box overlapping the header band, caption band or Shorts UI zone before rendering. It goes after STOP #2.
+3. New series: **"Spacecraft stories"** (true missions with real NASA footage): Voyager is our best story Short (EP013, 1,704) and best sleep video (EP029, 90). Next: Cassini (EP041s plan) and Parmitano (EP040s plan).
+
+**CONTINUE**
+1. "You / your world in an impossible scene" Shorts: EP026s light at walking speed 1,525 (72 h), EP024s Moon 1,504 (72 h), EP031s Sun dying 1,524 (41.6 h), EP027s hole through Earth 1,320 (72 h): about 2.1-2.4x the Shorts median. Not isolated (topics and lengths differ). Velocity: they reach ~90% of their views by ~20 h, then stay flat.
+2. Daily uploads. Channel views fell to ~25/day with no new public video (12-05 → 12-07) and came back to +1,100 to +3,500/day on the lagging counter once Shorts went up daily. Channel totals only: correlation.
+3. Real footage plus a fact-check per video and the full QA chain: every Short this week passed WER ≤5%, loudness and motion before upload.
+
+Insufficient data this week: retention patterns (no APV), the EP032s ≤28 s length test (479 at 24 h = 0.8x; 72 h pending), and the showpiece-style test (EP033s/EP037s).
+
+**Progress toward YPP** (1,000 subs + 4,000 watch hours): **26 subs (2.6%)**, 27,203 lifetime views (counter). Watch hours: not reported (no Studio access; Shorts views don't count toward the 4,000 anyway). Pace: ~9 subs/week, so ~2 years to 1,000 at this rate; the subs-per-view weakness (12-10) is the gap to close.

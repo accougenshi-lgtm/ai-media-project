@@ -41,6 +41,7 @@ YouTube channel id UC8BNoObKWQuks2pzVrpHSbg (verified; long uploads allowed). Pu
    Name what is gaining traction and what is underperforming; log one concrete weakness + fix in `docs/experiments.md`.
 3. `ideas.py rank`; pick today's video by expected performance, originality, feasibility, appeal; write a short production plan in `docs/experiments.md`.
 4. Keep ≥1 controlled variable per day (hook style, length, voice, structure) and record the hypothesis.
+5. **Plan cap (weekly review 2026-12-13):** if 2 or more planned Shorts are still unbuilt, write no new "Next video" plan. List the build queue and the first empty slot instead (4 plans piled up unbuilt 12-10 → 12-13).
 
 ## 2-hour work blocks (production)
 First (PC only, free): `python pipeline/public_counts.py --record`: snapshots public per-video views and fills 24h/72h/7d checkpoints while they are in window.
